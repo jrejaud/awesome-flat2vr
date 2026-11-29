@@ -1,0 +1,33 @@
+name: Star Wars Episode I Racer PCVR
+games:
+  - "Star Wars Episode I: Racer"
+category: mod
+authors:
+  - name: GameOrDie007
+    url: https://github.com/GameOrDie007
+platform: pcvr
+controls: mixed
+status: stable
+version: "v1.5.1"
+version_date: "2026-10-28"
+download_url: https://github.com/GameOrDie007/Star-Wars-Episode-I-Racer-PC/releases/latest
+source_url: https://github.com/GameOrDie007/Star-Wars-Episode-I-Racer-PC
+license: AGPL-3.0
+required_files: "Star Wars Episode I: Racer (1999 PC release, Steam or GOG)"
+known_bugs: []
+notes: Built on tim-tim707/SW_RACER_RE via a hook DLL; includes one-click installer, stereo rendering and head tracking.
+images:
+  - game: "Star Wars Episode I: Racer"
+    file: images/star-wars-episode-i-racer-pcvr/star-wars-episode-i-racer.png
+    credit: "Star Wars Episode I: Racer grid by traintrash (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/714416
+reviews:
+  - title: Star Wars Episode I Racer in VR (I can look out of the cockpit)
+    channel: Game Or Die
+    url: https://www.youtube.com/watch?v=1uRlI-jZroA
+  - title: STAR WARS Episode I Racer - VR Mod - Gameplay & Commentary - Meta Quest 3 (PCVR)
+    channel: FastLawyer
+    url: https://www.youtube.com/watch?v=Lp3JhDTsSlA
+added_by: bot
+discovered_via: https://discord.gg/flat2vr
+last_checked: "2026-11-29"

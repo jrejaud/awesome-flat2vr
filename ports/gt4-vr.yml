@@ -11,7 +11,7 @@ headsets:
   - Pico
 controls: mixed
 status: beta
-version: "v0.3.2-beta-specii"
+version: "v0.3.2-beta-online"
 version_date: "2026-11-13"
 download_url: https://github.com/SgtBilko76/gt4-vr/releases/latest
 source_url: https://github.com/SgtBilko76/gt4-vr
@@ -28,4 +28,4 @@ images:
 reviews: []
 added_by: bot
 discovered_via: https://github.com/SgtBilko76/gt4-vr
-last_checked: "2026-11-15"
+last_checked: "2026-11-29"

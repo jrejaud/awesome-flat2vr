@@ -1,0 +1,30 @@
+name: Rogue Mansion Demo VR
+games:
+  - Rogue Mansion (Demo)
+category: mod
+authors:
+  - name: King-EJ
+    url: https://github.com/King-EJ
+platform: pcvr
+controls: 6dof
+status: alpha
+version: "RogueMansionDemoVR"
+version_date: "2026-11-13"
+download_url: https://github.com/King-EJ/Rogue-Mansion-demo-VR/releases/latest
+source_url: https://github.com/King-EJ/Rogue-Mansion-demo-VR
+license: unknown
+required_files: Rogue Mansion demo on Steam
+known_bugs: []
+notes: v0.1.11 test build for Unity IL2CPP using BepInEx 6 and Astien's OpenXR bridge; only tested with Virtual Desktop.
+images:
+  - game: Rogue Mansion (Demo)
+    file: images/rogue-mansion-demo-vr/rogue-mansion.png
+    credit: Rogue Mansion grid by riefu24 (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/138684
+reviews:
+  - title: Rogue Mansion (Demo) VR Mod w. 6DOF Motion Controls + Download
+    channel: Press start to begin
+    url: https://www.youtube.com/watch?v=mFEPEg_9bAU
+added_by: bot
+discovered_via: https://discord.gg/flat2vr
+last_checked: "2026-11-29"

@@ -1,0 +1,34 @@
+name: Gander
+games:
+  - Untitled Goose Game
+category: mod
+authors:
+  - name: ernie
+    url: https://github.com/ernie
+platform: pcvr
+controls: 6dof
+status: beta
+version: "v0.7.3"
+version_date: "2026-11-28"
+download_url: https://github.com/ernie/gander-vr/releases/latest
+source_url: https://github.com/ernie/gander-vr
+homepage: https://gander.ernie.io
+license: unknown
+required_files: Untitled Goose Game (Steam preferred) on Windows
+known_bugs: []
+notes: Head and wings are tracked for goose embodiment, with a tabletop view option and local two-player support.
+images:
+  - game: Untitled Goose Game
+    file: images/gander/untitled-goose-game.png
+    credit: Untitled Goose Game grid by JCAMAR0 (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/35679
+reviews:
+  - title: ENDING! Gander at the Bell Thief! - Untitled Goose Game - Gameplay Walkthrough Part 3 (PC)
+    channel: ZackScottGames
+    url: https://www.youtube.com/watch?v=UwJJd2u6vTU
+  - title: 【Untitled Goose Game】Let's take a gander at some CHAOS ft. Gale Galleon!
+    channel: "Rosco Graves【FIRST STAGE PRODUCTION EN】 "
+    url: https://www.youtube.com/watch?v=Sxq30ffHkMg
+added_by: bot
+discovered_via: https://github.com/ernie/gander-vr
+last_checked: "2026-11-29"

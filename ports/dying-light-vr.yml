@@ -8,8 +8,8 @@ authors:
 platform: pcvr
 controls: 6dof
 status: beta
-version: "v1.075"
-version_date: "2026-11-25"
+version: "v1.08"
+version_date: "2026-11-26"
 download_url: https://github.com/bymodify-ux/Dying-Light-VR/releases/latest/download/DyingLightVR_Launcher.exe
 source_url: https://github.com/bymodify-ux/Dying-Light-VR
 license: GPL-3.0
@@ -30,4 +30,4 @@ reviews:
     url: https://www.youtube.com/watch?v=dOZQfSKch1M
 added_by: bot
 discovered_via: https://discord.gg/flat2vr
-last_checked: "2026-11-26"
+last_checked: "2026-11-29"

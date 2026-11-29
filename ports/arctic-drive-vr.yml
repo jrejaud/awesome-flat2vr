@@ -1,0 +1,35 @@
+name: Arctic Drive VR
+games:
+  - Arctic Drive
+category: mod
+authors:
+  - name: King-EJ
+    url: https://github.com/King-EJ
+platform: pcvr
+controls: mixed
+status: alpha
+version: "ArcticDriveVR"
+version_date: "2026-11-29"
+download_url: https://github.com/King-EJ/Arctic-Drive-VR/releases/latest
+source_url: https://github.com/King-EJ/Arctic-Drive-VR
+license: unknown
+required_files: Arctic Drive game install (unzip mod into game folder)
+known_bugs:
+  - "Handbrake: hold A with door open and exit car (B), or point at handbrake, hold LG+RT and move right stick back"
+  - "Craft table: point at yellow dot, press X and get close"
+notes: Only tested with Virtual Desktop XR; uses Astien's OpenXR bridge (free, non-commercial); README shows v0.1.8.
+images:
+  - game: Arctic Drive
+    file: images/arctic-drive-vr/arctic-drive.jpg
+    credit: Arctic Drive store art
+    source_url: https://store.steampowered.com/app/4009490/
+reviews:
+  - title: "Arctic Drive, Traders Life Together, Isle of Food, CloserLook VR: Oldways, Red Titans"
+    channel: TheLabVideoGameTV
+    url: https://www.youtube.com/watch?v=AnlYFEwFZwo
+  - title: Arctic Drive VR
+    channel: KingVR_PC
+    url: https://www.youtube.com/watch?v=WI3s7aBtZjk
+added_by: bot
+discovered_via: https://github.com/King-EJ/Arctic-Drive-VR
+last_checked: "2026-11-29"

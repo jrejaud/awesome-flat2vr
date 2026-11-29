@@ -1,0 +1,33 @@
+name: Crimson Desert VR
+games:
+  - Crimson Desert
+category: mod
+authors:
+  - name: mark-mon
+    url: https://github.com/mark-mon
+platform: pcvr
+controls: mixed
+status: beta
+version: "v1.0rc1"
+version_date: "2026-11-27"
+download_url: https://github.com/mark-mon/crimson-desert-vr/releases/latest
+source_url: https://github.com/mark-mon/crimson-desert-vr
+license: unknown
+required_files: Crimson Desert (Steam, DirectX 12)
+known_bugs: []
+notes: Native stereo rendering with per-eye DLSS fix and foveated rendering; requires a fast NVIDIA RTX GPU and an OpenXR runtime.
+images:
+  - game: Crimson Desert
+    file: images/crimson-desert-vr/crimson-desert.png
+    credit: CRIMSON DESERT grid by r_dsgnd (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/701318
+reviews:
+  - title: I Ran Across Crimson Desert with a VR TREADMILL
+    channel: "GingasVR "
+    url: https://www.youtube.com/watch?v=djEwv0kV7ow
+  - title: Crimson Desert in VR | Are These the Best VR Visuals Yet?
+    channel: Nerd Corner
+    url: https://www.youtube.com/watch?v=XCQJco3Vv7A
+added_by: bot
+discovered_via: https://discord.gg/flat2vr
+last_checked: "2026-11-29"

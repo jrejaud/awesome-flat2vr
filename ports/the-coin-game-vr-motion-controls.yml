@@ -1,0 +1,37 @@
+name: The Coin Game VR Motion Controls
+games:
+  - The Coin Game
+category: mod
+authors:
+  - name: BamaSuperman
+    url: https://github.com/BamaSuperman
+platform: pcvr
+headsets:
+  - Quest 3
+controls: 6dof
+status: stable
+version: "v1.2.3"
+version_date: "2026-11-27"
+download_url: https://github.com/BamaSuperman/The-Coin-Game-VR-Motion-Controls/releases/latest
+source_url: https://github.com/BamaSuperman/The-Coin-Game-VR-Motion-Controls
+license: MIT
+required_files: The Coin Game (Steam) with MelonLoader 0.7.3 installed
+known_bugs:
+  - Some arcade games still use the original aiming controls
+  - Other OpenXR runtimes, a fresh second PC and multiplayer are unverified
+notes: Expands Hoshi82's The Coin Game VR with tracked hands, motion-controlled minigames and controller-driven vehicles.
+images:
+  - game: The Coin Game
+    file: images/the-coin-game-vr-motion-controls/the-coin-game.jpg
+    credit: The Coin Game store art
+    source_url: https://store.steampowered.com/app/598980/
+reviews:
+  - title: The Coin Game VR Mod w. Stereoscopic 3D + Download
+    channel: Press start to begin
+    url: https://www.youtube.com/watch?v=ykcoBBtBbgY
+  - title: The Coin Game New VR Mod w. 6DOF Motion Controls + Download
+    channel: Press start to begin
+    url: https://www.youtube.com/watch?v=ipeJK1eNq4s
+added_by: bot
+discovered_via: https://discord.gg/flat2vr
+last_checked: "2026-11-29"

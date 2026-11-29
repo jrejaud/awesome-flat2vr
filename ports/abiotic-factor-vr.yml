@@ -1,0 +1,33 @@
+name: Abiotic Factor VR
+games:
+  - Abiotic Factor
+category: profile
+authors:
+  - name: Mcgooberston
+    url: https://github.com/Mcgooberston
+platform: pcvr
+controls: 6dof
+status: stable
+version: "VR"
+version_date: "2026-11-28"
+download_url: https://github.com/Mcgooberston/AbioticFactorVR/releases/latest
+source_url: https://github.com/Mcgooberston/AbioticFactorVR
+license: unknown
+required_files: Abiotic Factor on Steam (or Game Pass), plus UEVR (UEVR Deluxe recommended); optional UE4SS companion mod
+known_bugs: []
+notes: UEVR profile adding tracked hands and body, hand-aimed guns, manual reloads, melee, a wrist tablet inventory and multiplayer VR player visibility.
+images:
+  - game: Abiotic Factor
+    file: images/abiotic-factor-vr/abiotic-factor.png
+    credit: Abiotic Factor grid by ReaperZonn (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/614579
+reviews:
+  - title: Abiotic Factor in VR
+    channel: Coach Dorn
+    url: https://www.youtube.com/watch?v=yTaNW5Ku2vY
+  - title: The BEST Horror Survival Game On VR! | Abiotic Factor VR
+    channel: Emo Beemo VR
+    url: https://www.youtube.com/watch?v=m6jepBRpA30
+added_by: bot
+discovered_via: https://github.com/Mcgooberston/AbioticFactorVR
+last_checked: "2026-11-29"

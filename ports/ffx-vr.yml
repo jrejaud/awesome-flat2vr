@@ -1,0 +1,29 @@
+name: FFX VR
+games:
+  - Final Fantasy X/X-2 HD Remaster
+category: mod
+authors:
+  - name: mrpapa987
+    url: https://github.com/mrpapa987
+platform: pcvr
+headsets:
+  - Quest 3
+controls: gamepad
+status: alpha
+version: "test-release"
+version_date: "2026-11-17"
+download_url: https://github.com/mrpapa987/ffx-vr/releases/latest
+source_url: https://github.com/mrpapa987/ffx-vr
+license: MIT
+required_files: Final Fantasy X/X-2 HD Remaster on Steam (current version), Fahrenheit v1.0.0-alpha12, Virtual Desktop with VDXR runtime
+known_bugs: []
+notes: Tested only on Quest 3 via Virtual Desktop; SteamVR is not supported in this alpha.
+images:
+  - game: Final Fantasy X/X-2 HD Remaster
+    file: images/ffx-vr/final-fantasy-x-x-2-hd-remaster.png
+    credit: Final Fantasy X/X-2 HD Remaster grid by Sertyui (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/448701
+reviews: []
+added_by: bot
+discovered_via: https://github.com/mrpapa987/ffx-vr
+last_checked: "2026-11-29"

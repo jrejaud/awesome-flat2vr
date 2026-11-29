@@ -1,0 +1,27 @@
+name: A Monster's Expedition VR
+games:
+  - A Monster's Expedition
+category: mod
+authors:
+  - name: King-EJ
+    url: https://github.com/King-EJ
+platform: pcvr
+controls: gamepad
+status: alpha
+version: "AMonster'sExpeditionVR"
+version_date: "2026-11-29"
+download_url: https://github.com/King-EJ/A-Monster-s-Expedition-VR/releases/latest
+source_url: https://github.com/King-EJ/A-Monster-s-Expedition-VR
+license: unknown
+required_files: A Monster's Expedition (PC install)
+known_bugs: []
+notes: Only tested with Virtual Desktop; offers toggleable 3rd-person model view and 1st-person view; uses Astien's OpenXR bridge.
+images:
+  - game: A Monster's Expedition
+    file: images/a-monsters-expedition-vr/a-monster-s-expedition.jpg
+    credit: A Monster's Expedition grid by Regirako (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/765544
+reviews: []
+added_by: bot
+discovered_via: https://github.com/King-EJ/A-Monster-s-Expedition-VR
+last_checked: "2026-11-29"

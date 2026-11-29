@@ -8,8 +8,8 @@ authors:
 platform: pcvr
 controls: 6dof
 status: stable
-version: "v1.0.0"
-version_date: "2026-11-25"
+version: "v1.1.0"
+version_date: "2026-11-27"
 download_url: https://github.com/Break-Ben/BarnyardVR/releases/latest
 source_url: https://github.com/Break-Ben/BarnyardVR
 license: unknown
@@ -24,4 +24,4 @@ images:
 reviews: []
 added_by: bot
 discovered_via: https://github.com/Break-Ben/BarnyardVR
-last_checked: "2026-11-25"
+last_checked: "2026-11-29"
