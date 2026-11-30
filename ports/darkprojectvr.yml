@@ -9,7 +9,7 @@ authors:
 platform: pcvr
 controls: 6dof
 status: alpha
-version: "b443"
+version: "b450"
 version_date: "2026-11-29"
 download_url: https://github.com/jrubimf/DarkProjectVR/releases/latest
 source_url: https://github.com/jrubimf/DarkProjectVR
@@ -36,4 +36,4 @@ reviews:
     url: https://www.youtube.com/watch?v=vIqK4w58XBM
 added_by: bot
 discovered_via: https://discord.gg/flat2vr
-last_checked: "2026-11-29"
+last_checked: "2026-11-30"
