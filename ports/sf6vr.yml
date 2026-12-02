@@ -1,0 +1,39 @@
+name: SF6VR
+games:
+  - Street Fighter 6
+category: mod
+authors:
+  - name: scubasteve2365
+    url: https://github.com/scubasteve2365
+platform: pcvr
+headsets:
+  - Quest 3 (via Virtual Desktop, untested)
+  - Pimax
+controls: gamepad
+status: stable
+version: "v1.0.2"
+version_date: "2026-12-02"
+download_url: https://github.com/scubasteve2365/SF6VR/releases/latest
+source_url: https://github.com/scubasteve2365/SF6VR
+license: MIT
+required_files: Street Fighter 6 on Steam (Windows); Microsoft Visual C++ x64 runtime
+known_bugs:
+  - Not yet tested on Quest 3 through Virtual Desktop
+  - "Offline only: online features are blocked while installed"
+  - Antivirus may flag dinput8.dll or sf6vr_eyesize.exe
+notes: Native stereo 3D VR mod built on REFramework; seated, gamepad only, no motion controls.
+images:
+  - game: Street Fighter 6
+    file: images/sf6vr/street-fighter-6.jpg
+    credit: Street Fighter 6 grid by Duecys (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/519791
+reviews:
+  - title: Crazy NEW VR MOD for STREET FIGHTER 6! // Quest 2 PC VR Gameplay
+    channel: Beardo Benjo
+    url: https://www.youtube.com/watch?v=r7oNGCMX7Hw
+  - title: Street Fighter 6⚡ MOD VR ⚡ +Tutorial instalación 😁
+    channel: VirtualízateVR
+    url: https://www.youtube.com/watch?v=qUq2RFmZ_nA
+added_by: bot
+discovered_via: https://discord.gg/flat2vr
+last_checked: "2026-12-02"

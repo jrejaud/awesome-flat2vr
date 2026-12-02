@@ -1,0 +1,27 @@
+name: XIris VR
+games:
+  - Final Fantasy XI
+category: mod
+authors:
+  - name: KraturLabs
+    url: https://github.com/KraturLabs
+platform: pcvr
+controls: gamepad
+status: stable
+version: "v1.0.3"
+version_date: "2026-12-02"
+download_url: https://github.com/KraturLabs/XIris-VR/releases/latest
+source_url: https://github.com/KraturLabs/XIris-VR
+license: GPL-3.0
+required_files: Final Fantasy XI installation with Ashita or Windower
+known_bugs: []
+notes: Built on the XIris D3D12 renderer; VR controllers act as a gamepad, and native VR controls are still in development.
+images:
+  - game: Final Fantasy XI
+    file: images/xiris-vr/final-fantasy-xi.png
+    credit: Final Fantasy XI grid by NetJunipyr (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/863408
+reviews: []
+added_by: bot
+discovered_via: https://github.com/KraturLabs/XIris-VR
+last_checked: "2026-12-02"

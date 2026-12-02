@@ -1,0 +1,29 @@
+name: Surgeon Simulator Quest 3 Standalone
+games:
+  - "Surgeon Simulator: Experience Reality"
+category: source-port
+authors:
+  - name: lauti8483
+    url: https://github.com/lauti8483
+platform: standalone
+headsets:
+  - Quest 3
+controls: 6dof
+status: stable
+version: "Surgeonsimulator1.0"
+version_date: "2026-11-30"
+download_url: https://github.com/lauti8483/SURGEON-SIMULATOR-QUEST-3-STANDALONE/releases/latest
+source_url: https://github.com/lauti8483/SURGEON-SIMULATOR-QUEST-3-STANDALONE
+license: unknown
+required_files: "Original copy of Surgeon Simulator: Experience Reality 2.2 game files, transferred to the Quest 3"
+known_bugs: []
+notes: Standalone Android ARM64 port with OpenXR, touch controllers and experimental hand tracking.
+images:
+  - game: "Surgeon Simulator: Experience Reality"
+    file: images/surgeon-simulator-quest-3-standalone/surgeon-simulator-experience-reality.jpg
+    credit: "Surgeon Simulator: Experience Reality store art"
+    source_url: https://store.steampowered.com/app/518920/
+reviews: []
+added_by: bot
+discovered_via: https://github.com/lauti8483/SURGEON-SIMULATOR-QUEST-3-STANDALONE
+last_checked: "2026-12-02"

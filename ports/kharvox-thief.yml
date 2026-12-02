@@ -1,0 +1,33 @@
+name: KHARVOX THIEF
+games:
+  - "UNCHARTED: Legacy of Thieves Collection"
+category: mod
+authors:
+  - name: CactusVRStudios
+    url: https://github.com/CactusVRStudios
+platform: pcvr
+controls: 6dof
+status: stable
+version: "v1.2"
+version_date: "2026-12-01"
+download_url: https://github.com/CactusVRStudios/KHARVOX-THIEF/releases/latest
+source_url: https://github.com/CactusVRStudios/KHARVOX-THIEF
+license: MIT
+required_files: "Legally obtained copy of UNCHARTED: Legacy of Thieves Collection (Steam version; Epic untested)"
+known_bugs: []
+notes: OpenXR mod with first-person Full VR and a 3D Cinema Game virtual-screen mode; launch via ThiefLauncher.exe.
+images:
+  - game: "UNCHARTED: Legacy of Thieves Collection"
+    file: images/kharvox-thief/uncharted-legacy-of-thieves-collection.png
+    credit: "Uncharted: Legacy of Thieves Collection grid by ichigokiller47 (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/868395
+reviews:
+  - title: "UNCHARTED: Legacy of Thieves Collection VR Performance / New VR Mod with 6DOF Motion Control / PCVR"
+    channel: NotAGameAddict
+    url: https://www.youtube.com/watch?v=4HA8whq-Yr0
+  - title: "UNCHARTED: Legacy of Thieves Collection VR  / neue VR Mod mit 6DOF Motion Control / PCVR"
+    channel: Hecktor VA
+    url: https://www.youtube.com/watch?v=m3WWaWn6kDU
+added_by: bot
+discovered_via: https://discord.gg/flat2vr
+last_checked: "2026-12-02"

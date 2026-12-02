@@ -10,8 +10,8 @@ headsets:
   - Quest 3
 controls: 6dof
 status: alpha
-version: "v0.1.0"
-version_date: "2026-11-03"
+version: "v0.2.0"
+version_date: "2026-12-01"
 download_url: https://github.com/DanInDev/bf4-vr/releases/latest
 source_url: https://github.com/DanInDev/bf4-vr
 license: MIT
@@ -32,4 +32,4 @@ reviews:
     url: https://www.youtube.com/watch?v=7dqLbWLsHw0
 added_by: bot
 discovered_via: https://github.com/DanInDev/bf4-vr
-last_checked: "2026-11-21"
+last_checked: "2026-12-02"

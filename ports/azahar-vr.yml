@@ -1,0 +1,61 @@
+name: Azahar VR
+games:
+  - "Kid Icarus: Uprising"
+  - "The Legend of Zelda: Ocarina of Time 3D"
+  - "The Legend of Zelda: Majora's Mask 3D"
+  - Super Mario 3D Land
+  - Mario Kart 7
+category: mod
+authors:
+  - name: simplysanatori
+    url: https://github.com/simplysanatori
+platform: both
+headsets:
+  - Quest 2
+  - Quest 3
+  - Quest 3S
+  - Quest Pro
+  - Steam Frame
+  - VIVE XR Elite
+controls: mixed
+status: stable
+version: "1.5.1"
+version_date: "2026-12-02"
+download_url: https://github.com/simplysanatori/AzaharVR/releases/latest
+source_url: https://github.com/simplysanatori/AzaharVR
+homepage: https://sidequestvr.com/app/64833
+license: GPL-3.0
+required_files: Your own 3DS, DS, GBA or Game Boy game files, placed in AzaharVR/roms
+known_bugs: []
+notes: "VR fork of the Azahar 3DS emulator built on CitraVR's VR modes. It also plays DS (melonDS), GBA and GB/GBC (mGBA) games, and includes the Angel's Aim 6DoF mod for Kid Icarus: Uprising."
+images:
+  - game: "Kid Icarus: Uprising"
+    file: images/azahar-vr/kid-icarus-uprising.png
+    credit: "Kid Icarus: Uprising grid by Sho. (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/263651
+  - game: "The Legend of Zelda: Ocarina of Time 3D"
+    file: images/azahar-vr/the-legend-of-zelda-ocarina-of-time-3d.png
+    credit: "The Legend of Zelda: Ocarina of Time 3D grid by BirdGuy (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/29654
+  - game: "The Legend of Zelda: Majora's Mask 3D"
+    file: images/azahar-vr/the-legend-of-zelda-majora-s-mask-3d.png
+    credit: "The Legend of Zelda: Majora's Mask 3D grid by tinbapakk (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/76054
+  - game: Super Mario 3D Land
+    file: images/azahar-vr/super-mario-3d-land.png
+    credit: Super Mario 3D Land grid by Huegh (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/33861
+  - game: Mario Kart 7
+    file: images/azahar-vr/mario-kart-7.png
+    credit: Mario Kart 7 grid by alberteistein (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/840393
+reviews:
+  - title: "The Legend of Zelda: Ocarina of Time VR (Facing GOHMA in First Person inside the Great DEKU Tree)"
+    channel: Gamertag VR
+    url: https://www.youtube.com/watch?v=dkOR2hiH2j4
+  - title: The Legend of Zelda Majora's Mask VR / New Meta Quest 3 Standalone Mod with 6DOF Motion Controls
+    channel: NotAGameAddict
+    url: https://www.youtube.com/watch?v=ZRu6Zk5BnFY
+added_by: bot
+discovered_via: https://sidequestvr.com/app/64833
+last_checked: "2026-12-02"

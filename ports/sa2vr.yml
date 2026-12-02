@@ -1,0 +1,30 @@
+name: SA2VR
+games:
+  - Sonic Adventure 2
+category: mod
+authors:
+  - name: Project-S
+    url: https://github.com/Smelt1993
+platform: pcvr
+controls: gamepad
+status: beta
+version: "v0.99"
+version_date: "2026-11-28"
+download_url: https://github.com/Smelt1993/SA2VR/releases/latest
+source_url: https://github.com/Smelt1993/SA2VR
+license: unknown
+required_files: Sonic Adventure 2 (PC) with SA2 Mod Loader and SteamVR
+known_bugs: []
+notes: Press F11 in game to enable VR; installation instructions are inside the ZIP.
+images:
+  - game: Sonic Adventure 2
+    file: images/sa2vr/sonic-adventure-2.png
+    credit: Sonic Adventure 2 grid by Mr. Laugh (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/625945
+reviews:
+  - title: Sonic Adventure 2 Oculus Rift Dolphin VR
+    channel: Tiernan McCarthy
+    url: https://www.youtube.com/watch?v=Wfeb1hCyZ5k
+added_by: bot
+discovered_via: https://github.com/Smelt1993/SA2VR
+last_checked: "2026-12-02"

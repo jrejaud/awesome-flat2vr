@@ -1,0 +1,27 @@
+name: The Planet VRafter
+games:
+  - The Planet Crafter
+category: mod
+authors:
+  - name: GetTheNya
+    url: https://github.com/GetTheNya
+platform: pcvr
+controls: 6dof
+status: alpha
+version: "v0.2.0"
+version_date: "2026-12-02"
+download_url: https://github.com/GetTheNya/ThePlanetVRafter/releases/latest
+source_url: https://github.com/GetTheNya/ThePlanetVRafter
+license: MIT
+required_files: The Planet Crafter (PC) and BepInEx 5.x (win_x64) installed in the game folder
+known_bugs: []
+notes: Requires an OpenXR runtime (VDXR, SteamVR or Meta Quest Link); launch with -vr or the included .bat.
+images:
+  - game: The Planet Crafter
+    file: images/the-planet-vrafter/the-planet-crafter.png
+    credit: The Planet Crafter grid by Lone3cho (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/730531
+reviews: []
+added_by: bot
+discovered_via: https://github.com/GetTheNya/ThePlanetVRafter
+last_checked: "2026-12-02"

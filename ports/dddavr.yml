@@ -1,0 +1,30 @@
+name: DDDAVR
+games:
+  - "Dragon's Dogma: Dark Arisen"
+category: mod
+authors:
+  - name: Braxusx
+    url: https://github.com/Braxusx
+platform: pcvr
+controls: gamepad
+status: beta
+version: "v0.8.6"
+version_date: "2026-12-01"
+download_url: https://github.com/Braxusx/DDDAVR/releases/latest
+source_url: https://github.com/Braxusx/DDDAVR
+license: GPL-3.0
+required_files: "Dragon's Dogma: Dark Arisen (Steam or GOG release)"
+known_bugs: []
+notes: Native stereo rendering with head tracking, first-person view, optional DLSS/DXVK, and an OpenXR runtime required.
+images:
+  - game: "Dragon's Dogma: Dark Arisen"
+    file: images/dddavr/dragon-s-dogma-dark-arisen.png
+    credit: "Dragon's Dogma: Dark Arisen grid by Luckspeare (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/200263
+reviews:
+  - title: "Dragon's Dogma: Dark Arisen VR Performance / New VR Mod / Meta Quest 3 + RTX 4080 Super"
+    channel: NotAGameAddict
+    url: https://www.youtube.com/watch?v=3CO1GSLt5fM
+added_by: bot
+discovered_via: https://github.com/Braxusx/DDDAVR
+last_checked: "2026-12-02"

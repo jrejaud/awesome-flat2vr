@@ -1,0 +1,33 @@
+name: Ghost of a Tale VR
+games:
+  - Ghost of a Tale
+category: mod
+authors:
+  - name: Braxus
+    url: https://github.com/Braxusx
+platform: pcvr
+controls: gamepad
+status: beta
+version: "v0.8.0"
+version_date: "2026-12-01"
+download_url: https://github.com/Braxusx/GhostofaTaleVR/releases/latest
+source_url: https://github.com/Braxusx/GhostofaTaleVR
+license: GPL-3.0
+required_files: Ghost of a Tale version 8.33 (Steam or GOG)
+known_bugs: []
+notes: Native OpenXR stereo rendering via BepInEx 5 with a launcher installer; supports DLSS/DLAA; seated play, third or first person.
+images:
+  - game: Ghost of a Tale
+    file: images/ghost-of-a-tale-vr/ghost-of-a-tale.jpg
+    credit: Ghost of a Tale grid by Bohun (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/483802
+reviews:
+  - title: Amazing VR Modded RPG Stealth Adventure Game! | Ghost Of A Tale VR Mod Gameplay & How-To
+    channel: SweViver
+    url: https://www.youtube.com/watch?v=BMiiQgxeMew
+  - title: AMAZING! - GHOST OF A TALE WITH VR TWEAK! // Oculus + Xbox One Gamepad // GTX 1060 (6GB)
+    channel: Paradise Decay
+    url: https://www.youtube.com/watch?v=G6mcuwHpJeE
+added_by: bot
+discovered_via: https://github.com/Braxusx/GhostofaTaleVR
+last_checked: "2026-12-02"

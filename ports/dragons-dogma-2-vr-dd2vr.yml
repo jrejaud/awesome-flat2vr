@@ -1,0 +1,27 @@
+name: Dragon's Dogma 2 VR (DD2VR)
+games:
+  - Dragon's Dogma 2
+category: mod
+authors:
+  - name: BerZerker96
+    url: https://github.com/BerZerker96
+platform: pcvr
+controls: 3dof
+status: beta
+version: "v1.1"
+version_date: "2026-12-01"
+download_url: https://github.com/BerZerker96/Dragons-Dogma-2-VR/releases/latest
+source_url: https://github.com/BerZerker96/Dragons-Dogma-2-VR
+license: unknown
+required_files: Dragon's Dogma 2 (Steam) with the Expansion; REFramework dinput8.dll
+known_bugs: []
+notes: Head-tracked first-person VR with head aim, world-space HUD and in-headset panel; works with any OpenXR headset and requires REFramework's dinput8.dll.
+images:
+  - game: Dragon's Dogma 2
+    file: images/dragons-dogma-2-vr-dd2vr/dragon-s-dogma-2.jpg
+    credit: Dragon's Dogma 2 store art
+    source_url: https://store.steampowered.com/app/2054970/
+reviews: []
+added_by: bot
+discovered_via: https://github.com/BerZerker96/Dragons-Dogma-2-VR
+last_checked: "2026-12-02"
