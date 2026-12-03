@@ -11,8 +11,8 @@ headsets:
   - Quest
 controls: mixed
 status: alpha
-version: "vc3-v0.1.1"
-version_date: "2026-12-01"
+version: "vc3-v0.2.1"
+version_date: "2026-12-02"
 download_url: https://github.com/lialan/vc3-recomp/releases/latest
 source_url: https://github.com/lialan/vc3-recomp
 license: unknown
@@ -33,4 +33,4 @@ reviews:
     url: https://www.youtube.com/watch?v=kLnjFftFwas
 added_by: bot
 discovered_via: https://github.com/lialan/vc3-recomp
-last_checked: "2026-12-02"
+last_checked: "2026-12-03"

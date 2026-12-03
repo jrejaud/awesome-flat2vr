@@ -1,0 +1,33 @@
+name: SyberiaVR
+games:
+  - Syberia – Remastered
+category: mod
+authors:
+  - name: farmerarmor
+    url: https://github.com/farmerarmor
+platform: pcvr
+controls: gamepad
+status: alpha
+version: "v0.1.0"
+version_date: "2026-12-03"
+download_url: https://github.com/farmerarmor/SyberiaVR/releases/latest
+source_url: https://github.com/farmerarmor/SyberiaVR
+license: unknown
+required_files: Syberia – Remastered (tested GOG x64 build, SyberiaHD.exe)
+known_bugs: []
+notes: Native same-frame OpenXR stereo with head tracking, DLSS presets, and keyboard/mouse/gamepad play; limited to the tested GOG x64 build on Direct3D 11.
+images:
+  - game: Syberia – Remastered
+    file: images/syberiavr/syberia-remastered.jpg
+    credit: Syberia - Remastered grid by Bloodhammer (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/843432
+reviews:
+  - title: Syberia VR Could’ve Been Amazing… But It’s Not
+    channel: VR Reviews
+    url: https://www.youtube.com/watch?v=-02D2BPgVU8
+  - title: Syberia VR - (Meta Quest 3 & 3S) - Gameplay - 2K
+    channel: Pixelacos Gameplays and Pixelacos VR
+    url: https://www.youtube.com/watch?v=UdxwSaxy0ts
+added_by: bot
+discovered_via: https://github.com/farmerarmor/SyberiaVR
+last_checked: "2026-12-03"

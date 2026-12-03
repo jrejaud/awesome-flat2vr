@@ -1,0 +1,27 @@
+name: MOLDRISE VR
+games:
+  - MOLDRISE
+category: mod
+authors:
+  - name: King-EJ
+    url: https://github.com/King-EJ
+platform: pcvr
+controls: 6dof
+status: alpha
+version: "MOLDRISE_VR"
+version_date: "2026-12-02"
+download_url: https://github.com/King-EJ/MOLDRISE-VR/releases/latest
+source_url: https://github.com/King-EJ/MOLDRISE-VR
+license: unknown
+required_files: MOLDRISE (Godot 4.7.2 PC game) installed
+known_bugs: []
+notes: Made with UGVR (Universal Godot VR injector by teddybear082); first version made without access to the game's encrypted scripts. README labels it v0.2.0.
+images:
+  - game: MOLDRISE
+    file: images/moldrise-vr/moldrise.jpg
+    credit: MOLDRISE store art
+    source_url: https://store.steampowered.com/app/4519130/
+reviews: []
+added_by: bot
+discovered_via: https://github.com/King-EJ/MOLDRISE-VR
+last_checked: "2026-12-03"

@@ -19,7 +19,7 @@ headsets:
   - VIVE XR Elite
 controls: mixed
 status: stable
-version: "1.5.1"
+version: "v1.5.2"
 version_date: "2026-12-02"
 download_url: https://github.com/simplysanatori/AzaharVR/releases/latest
 source_url: https://github.com/simplysanatori/AzaharVR
@@ -58,4 +58,4 @@ reviews:
     url: https://www.youtube.com/watch?v=ZRu6Zk5BnFY
 added_by: bot
 discovered_via: https://sidequestvr.com/app/64833
-last_checked: "2026-12-02"
+last_checked: "2026-12-03"

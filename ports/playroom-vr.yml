@@ -1,0 +1,33 @@
+name: Playroom VR
+games:
+  - Astro's Playroom
+category: mod
+authors:
+  - name: evertec82
+    url: https://github.com/evertec82
+platform: pcvr
+controls: 3dof
+status: alpha
+version: "v0.1.3"
+version_date: "2026-12-02"
+download_url: https://github.com/evertec82/Playroom-VR/releases/latest
+source_url: https://github.com/evertec82/Playroom-VR
+license: GPL-2.0
+required_files: Your own legally obtained, decrypted PS5 dump of Astro's Playroom (eboot.bin and sce_sys), PPSA01325 version 01.905.000
+known_bugs: []
+notes: Experimental same-frame stereo OpenXR port built on PlayroomNative and AnyKyty with DLSS/DLAA and OFXR frame generation support.
+images:
+  - game: Astro's Playroom
+    file: images/playroom-vr/astro-s-playroom.png
+    credit: Astro's Playroom grid by Kemerax (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/339820
+reviews:
+  - title: The Playroom VR Gameplay - All Games [ PSVR]
+    channel: XCageGame
+    url: https://www.youtube.com/watch?v=rmtcLq1tdMQ
+  - title: ASTRO BOT Playroom VR - All Bosses (No Damage)
+    channel: ProsafiaGaming
+    url: https://www.youtube.com/watch?v=vmOxb62PDJU
+added_by: bot
+discovered_via: https://github.com/evertec82/Playroom-VR
+last_checked: "2026-12-03"

@@ -1,0 +1,33 @@
+name: Guardians of the Galaxy VR (GOTGVR)
+games:
+  - Marvel's Guardians of the Galaxy
+category: mod
+authors:
+  - name: BerZerker96
+    url: https://github.com/BerZerker96
+platform: pcvr
+controls: gamepad
+status: stable
+version: "v1.3"
+version_date: "2026-11-27"
+download_url: https://github.com/BerZerker96/Guardians-of-the-Galaxy-VR/releases/latest
+source_url: https://github.com/BerZerker96/Guardians-of-the-Galaxy-VR
+license: GPL-3.0
+required_files: Marvel's Guardians of the Galaxy (Steam or Epic) installed
+known_bugs: []
+notes: Stereo 3D with head tracking via OpenXR on any headset; includes first-person mode and in-headset VR panel.
+images:
+  - game: Marvel's Guardians of the Galaxy
+    file: images/guardians-of-the-galaxy-vr-gotgvr/marvel-s-guardians-of-the-galaxy.png
+    credit: Marvel's Guardians of the Galaxy grid by kyn (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/208404
+reviews:
+  - title: GUARDIANS OF THE GALAXY VR GAME! | Marvel Powers United VR (Oculus Rift Gameplay)
+    channel: Nathie
+    url: https://www.youtube.com/watch?v=pBY8UQiKGJ8
+  - title: Marvel's Guardians of the Galaxy VR Performance / New Stereo 3D VR Mod / PCVR
+    channel: NotAGameAddict
+    url: https://www.youtube.com/watch?v=E8NPe4x59Yk
+added_by: bot
+discovered_via: https://discord.gg/flat2vr
+last_checked: "2026-12-03"

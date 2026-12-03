@@ -1,0 +1,36 @@
+name: Warzone2100-VR
+games:
+  - Warzone 2100
+category: source-port
+authors:
+  - name: SgtBilko76
+    url: https://github.com/SgtBilko76
+platform: standalone
+headsets:
+  - Quest 2
+  - Quest 3
+  - Quest 3S
+  - Quest Pro
+  - Pico 4
+controls: mixed
+status: beta
+version: "v0.1.1-beta"
+version_date: "2026-10-19"
+download_url: https://github.com/SgtBilko76/Warzone2100-VR/releases
+source_url: https://github.com/SgtBilko76/Warzone2100-VR
+license: GPL-2.0
+required_files: None; the APK includes the full game data.
+known_bugs: []
+notes: Standalone OpenXR port showing the battlefield as a diorama table with laser pointer controls and Quest passthrough mixed reality.
+images:
+  - game: Warzone 2100
+    file: images/warzone2100-vr/warzone-2100.png
+    credit: Warzone 2100 grid by Kawa The Asparagus (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/100571
+reviews:
+  - title: Warzone 2100 VR Mod + Download
+    channel: Press start to begin
+    url: https://www.youtube.com/watch?v=aQ06b14qaO0
+added_by: bot
+discovered_via: https://discord.gg/flat2vr
+last_checked: "2026-12-03"

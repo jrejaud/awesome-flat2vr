@@ -8,8 +8,8 @@ authors:
 platform: pcvr
 controls: 6dof
 status: alpha
-version: "dev-20261201-33cbe63"
-version_date: "2026-12-02"
+version: "dev-20261202-faf12e0"
+version_date: "2026-12-03"
 download_url: https://github.com/endynamoo/tsushimavr/releases/latest
 source_url: https://github.com/endynamoo/tsushimavr
 license: MIT
@@ -31,4 +31,4 @@ reviews:
     url: https://www.youtube.com/watch?v=L7NIei0xkEs
 added_by: bot
 discovered_via: https://github.com/endynamoo/tsushimavr
-last_checked: "2026-12-02"
+last_checked: "2026-12-03"

@@ -1,0 +1,33 @@
+name: Star Ocean The Divine Force VR
+games:
+  - "Star Ocean: The Divine Force"
+category: mod
+authors:
+  - name: mark-mon
+    url: https://github.com/mark-mon
+platform: pcvr
+controls: gamepad
+status: beta
+version: "v0.9.12"
+version_date: "2026-11-21"
+download_url: https://github.com/mark-mon/Star_Ocean_The_Divine_Force_VR/releases/latest
+source_url: https://github.com/mark-mon/Star_Ocean_The_Divine_Force_VR
+license: unknown
+required_files: "Steam version of Star Ocean: The Divine Force"
+known_bugs: []
+notes: Third-person gamepad play with native per-eye stereo rendering via OpenXR; supports foveated rendering on NVIDIA RTX GPUs.
+images:
+  - game: "Star Ocean: The Divine Force"
+    file: images/star-ocean-the-divine-force-vr/star-ocean-the-divine-force.png
+    credit: "Star Ocean: The Divine Force grid by ItsFreakinJesus (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/235204
+reviews:
+  - title: "Star Ocean the Divine Force Gameplay Walkthrough #57 - Entering VR Space"
+    channel: RazerXPGaming
+    url: https://www.youtube.com/watch?v=hUbTUxX20D4
+  - title: All VR Questions Answered Star Ocean The Divine Force
+    channel: YouTube Game Archive
+    url: https://www.youtube.com/watch?v=JckngjQW1uo
+added_by: bot
+discovered_via: https://github.com/mark-mon/Star_Ocean_The_Divine_Force_VR
+last_checked: "2026-12-03"

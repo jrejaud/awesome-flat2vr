@@ -1,0 +1,34 @@
+name: Rage Racer VR
+games:
+  - Rage Racer
+category: source-port
+authors:
+  - name: Thoreman
+    url: https://github.com/Thoreman
+platform: both
+headsets:
+  - Quest
+controls: mixed
+status: beta
+version: "v0.6.5-rc2-pc"
+version_date: "2026-11-24"
+download_url: https://github.com/Thoreman/rage-racer-pc/releases/latest
+source_url: https://github.com/Thoreman/rage-racer-pc
+license: unknown
+required_files: Own Rage Racer disc image (.cue with .bin tracks, or .chd)
+known_bugs:
+  - Only Meta Touch controller layout is tested; Index, Vive and WMR layouts are untested
+  - Virtual Desktop may get stuck around 36 fps
+notes: Fork of a native PC port of Rage Racer with VR added; code written with Claude Code and published with upstream author's permission.
+images:
+  - game: Rage Racer
+    file: images/rage-racer-vr/rage-racer.png
+    credit: Rage Racer grid by Fushigi Takeshi (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/862482
+reviews:
+  - title: PS1 Rage Racer VR Mod w. Stereoscopic 3D + Download
+    channel: Press start to begin
+    url: https://www.youtube.com/watch?v=ghWgBJznsgg
+added_by: bot
+discovered_via: https://discord.gg/flat2vr
+last_checked: "2026-12-03"

@@ -1,0 +1,33 @@
+name: "Gears of War: Reloaded VR"
+games:
+  - "Gears of War: Reloaded"
+category: mod
+authors:
+  - name: Talemann
+platform: pcvr
+controls: 6dof
+status: beta
+version: "unversioned"
+version_date: "2026-12-02"
+download_url: https://talemann-vr.com/GearsOfWar/index.html
+source_url: https://www.youtube.com/watch?v=6EdsS9F1uRY
+homepage: https://talemann-vr.com/GearsOfWar/index.html
+license: unknown
+required_files: "Gears of War: Reloaded (Steam)"
+known_bugs: []
+notes: Video shows 6DOF motion controls and OFXR at 90 FPS; public version was announced for release on December 2.
+images:
+  - game: "Gears of War: Reloaded"
+    file: images/gears-of-war-reloaded-vr/gears-of-war-reloaded.jpg
+    credit: "Gears of War: Reloaded grid by Rocky5908 (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/823924
+reviews:
+  - title: "Gears of War: Reloaded VR Is Already a Masterpiece"
+    channel: Gamertag VR
+    url: https://www.youtube.com/watch?v=4ZNEPO3i7Qw
+  - title: "Gears of War: Reloaded VR Performance / New VR Mod / Meta Quest 3 + RTX 4080 Super"
+    channel: NotAGameAddict
+    url: https://www.youtube.com/watch?v=1bc5mnVzsUk
+added_by: bot
+discovered_via: https://discord.gg/flat2vr
+last_checked: "2026-12-03"

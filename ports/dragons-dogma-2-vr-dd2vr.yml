@@ -8,8 +8,8 @@ authors:
 platform: pcvr
 controls: 3dof
 status: beta
-version: "v1.1"
-version_date: "2026-12-01"
+version: "v1.2"
+version_date: "2026-12-02"
 download_url: https://github.com/BerZerker96/Dragons-Dogma-2-VR/releases/latest
 source_url: https://github.com/BerZerker96/Dragons-Dogma-2-VR
 license: unknown
@@ -24,4 +24,4 @@ images:
 reviews: []
 added_by: bot
 discovered_via: https://github.com/BerZerker96/Dragons-Dogma-2-VR
-last_checked: "2026-12-02"
+last_checked: "2026-12-03"

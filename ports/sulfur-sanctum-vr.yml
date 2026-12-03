@@ -1,0 +1,37 @@
+name: "SULFUR: Sanctum VR"
+games:
+  - SULFUR
+category: mod
+authors:
+  - name: NathanKneT
+    url: https://github.com/NathanKneT
+platform: pcvr
+headsets:
+  - PS VR2
+controls: 6dof
+status: beta
+version: "v0.4.1"
+version_date: "2026-12-02"
+download_url: https://github.com/NathanKneT/SulfurSanctumVR/releases/latest
+source_url: https://github.com/NathanKneT/SulfurSanctumVR
+license: MIT
+required_files: Own copy of SULFUR on Steam; BepInEx 5 is installed by the installer
+known_bugs:
+  - Expect bugs and visual glitches here and there
+  - Tested on PS VR2 only; other headsets untested
+notes: BepInEx-based SteamVR mod with motion controls, playable start to end.
+images:
+  - game: SULFUR
+    file: images/sulfur-sanctum-vr/sulfur.png
+    credit: SULFUR grid by gntidad (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/684055
+reviews:
+  - title: SULFUR VR Performance / New VR Mod with 6DOF Motion Controls / Quest 3 + RTX 4080 Super
+    channel: NotAGameAddict
+    url: https://www.youtube.com/watch?v=bKMfT9rUD7w
+  - title: SULFUR - VR MOD (SULFUVR) Devlog 1
+    channel: "--Dinguss--"
+    url: https://www.youtube.com/watch?v=-JyVrOtpL3s
+added_by: bot
+discovered_via: https://github.com/NathanKneT/SulfurSanctumVR
+last_checked: "2026-12-03"
