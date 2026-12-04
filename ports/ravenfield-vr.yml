@@ -1,0 +1,35 @@
+name: Ravenfield VR
+games:
+  - Ravenfield
+category: mod
+authors:
+  - name: QWavey
+    url: https://github.com/QWavey
+platform: pcvr
+headsets:
+  - Quest 3
+controls: 6dof
+status: stable
+version: "v1.19.73"
+version_date: "2026-12-01"
+download_url: https://github.com/QWavey/ravenfield-vr/releases/latest
+source_url: https://github.com/QWavey/ravenfield-vr
+license: unknown
+required_files: Ravenfield on Steam
+known_bugs: []
+notes: Played through SteamVR (Steam Link, Air Link, Link cable or Virtual Desktop); Index, Vive and Reverb G2 have default bindings; includes Steam multiplayer and splitscreen.
+images:
+  - game: Ravenfield
+    file: images/ravenfield-vr/ravenfield.png
+    credit: Ravenfield grid by WesleyTRV (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/855372
+reviews:
+  - title: "RICK AND MORTY VR: PLUMBUS IN RAVENFIELD (Ravenfield Funny Gameplay)"
+    channel: ProjectJamesify
+    url: https://www.youtube.com/watch?v=tBVR4R-2ptM
+  - title: Ravenfield VR Mod manual setup tutorial
+    channel: Dani
+    url: https://www.youtube.com/watch?v=OqkZFleVvqk
+added_by: bot
+discovered_via: https://github.com/QWavey/ravenfield-vr
+last_checked: "2026-12-04"

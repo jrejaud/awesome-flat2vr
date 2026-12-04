@@ -1,0 +1,30 @@
+name: Resonance VR
+games:
+  - "Resonance: A Plague Tale Legacy"
+category: mod
+authors:
+  - name: BerZerker96
+    url: https://github.com/BerZerker96
+platform: pcvr
+controls: 3dof
+status: alpha
+version: "v0.9.18"
+version_date: "2026-11-30"
+download_url: https://github.com/BerZerker96/Resonance-VR/releases/latest
+source_url: https://github.com/BerZerker96/Resonance-VR
+license: unknown
+required_files: "Resonance: A Plague Tale Legacy (Steam, Epic or Xbox app version)"
+known_bugs: []
+notes: Stereo 3D reconstruction with head and position tracking, first-person mode and an in-headset settings panel. Works with any OpenXR headset.
+images:
+  - game: "Resonance: A Plague Tale Legacy"
+    file: images/resonance-vr/resonance-a-plague-tale-legacy.png
+    credit: "Resonance: A Plague Tale Legacy grid by Rumik (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/856540
+reviews:
+  - title: "Resonance: A Plague Tale Legacy VR Performance / New Stereo 3D VR Mod with 1st Person Mode"
+    channel: NotAGameAddict
+    url: https://www.youtube.com/watch?v=RKNjPCgAqII
+added_by: bot
+discovered_via: https://discord.gg/flat2vr
+last_checked: "2026-12-04"

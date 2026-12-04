@@ -1,0 +1,32 @@
+name: LMD-VR
+games:
+  - "Lonely Mountains: Downhill"
+category: mod
+authors:
+  - name: visual-gh
+    url: https://github.com/visual-gh
+platform: pcvr
+headsets:
+  - Quest 2
+controls: gamepad
+status: stable
+version: "v1.0.0"
+version_date: "2026-10-11"
+download_url: https://github.com/visual-gh/LMD-VR/releases/latest
+source_url: https://github.com/visual-gh/LMD-VR
+license: MIT
+required_files: "Lonely Mountains: Downhill (Steam) with MelonLoader 0.7 installed"
+known_bugs: []
+notes: MelonLoader mod using OpenXR with diorama, third person, first person and screen camera modes.
+images:
+  - game: "Lonely Mountains: Downhill"
+    file: images/lmd-vr/lonely-mountains-downhill.jpg
+    credit: "Lonely Mountains: Downhill grid by halansantos (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/604786
+reviews:
+  - title: "Lonely Mountains: Downhill VR Mod w. First person Stereoscopic 3D + Download"
+    channel: Press start to begin
+    url: https://www.youtube.com/watch?v=4JxYKD5ambw
+added_by: bot
+discovered_via: https://discord.gg/flat2vr
+last_checked: "2026-12-04"

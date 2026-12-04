@@ -1,0 +1,43 @@
+name: hl2vr-mod (HL2VRU add-on)
+games:
+  - Half-Life 2
+  - "Half-Life 2: Episode One"
+  - "Half-Life 2: Episode Two"
+category: mod
+authors:
+  - name: Neovolter
+    url: https://github.com/Neovolter
+platform: pcvr
+controls: 6dof
+status: alpha
+version: "v0.0.8"
+version_date: "2026-12-04"
+download_url: https://github.com/Neovolter/hl2vr-mod/releases/latest
+source_url: https://github.com/Neovolter/hl2vr-mod
+license: unknown
+required_files: "Half-Life 2 (plus Episode One/Two) with the 2026 version of Half-Life 2: VR Mod installed"
+known_bugs: []
+notes: "Add-on inspired by HL2VR Unleashed that adds weapon weight, virtual stock, grip-holster, universal melee and an in-game settings menu on top of HL2: VR Mod."
+images:
+  - game: Half-Life 2
+    file: images/hl2vr-mod-hl2vru-add-on/half-life-2.jpg
+    credit: Half-Life 2 grid by FakeLebowski (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/366562
+  - game: "Half-Life 2: Episode One"
+    file: images/hl2vr-mod-hl2vru-add-on/half-life-2-episode-one.png
+    credit: "Half-Life 2: Episode One grid by Maxine (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/185897
+  - game: "Half-Life 2: Episode Two"
+    file: images/hl2vr-mod-hl2vru-add-on/half-life-2-episode-two.png
+    credit: "Half-Life 2: Episode Two grid by traintrash (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/744208
+reviews:
+  - title: Half-Life 2 VR but the AI is Self-Aware (ACT 1)
+    channel: wayneradiotv
+    url: https://www.youtube.com/watch?v=ebRkZcMtcpo
+  - title: "Half-Life 2: VR Is An Absolute Nightmare - This Is Why"
+    channel: UpIsNotJump
+    url: https://www.youtube.com/watch?v=mIOQP4yaMxE
+added_by: bot
+discovered_via: https://github.com/Neovolter/hl2vr-mod
+last_checked: "2026-12-04"

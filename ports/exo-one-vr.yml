@@ -10,8 +10,8 @@ headsets:
   - Quest 3
 controls: gamepad
 status: stable
-version: "v1.0.0"
-version_date: "2026-11-28"
+version: "v1.0.1"
+version_date: "2026-12-03"
 download_url: https://github.com/StromFox/ExoOneVR/releases/latest
 source_url: https://github.com/StromFox/ExoOneVR
 license: MIT
@@ -26,4 +26,4 @@ images:
 reviews: []
 added_by: bot
 discovered_via: https://github.com/StromFox/ExoOneVR
-last_checked: "2026-11-29"
+last_checked: "2026-12-04"

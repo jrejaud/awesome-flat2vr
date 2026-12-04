@@ -783,6 +783,43 @@
     "last_checked": "2026-10-09"
   },
   {
+    "slug": "animavr",
+    "name": "animavr",
+    "games": [
+      "Anima: Gate of Memories I & II Remastered"
+    ],
+    "category": "mod",
+    "authors": [
+      {
+        "name": "mark-mon",
+        "url": "https://github.com/mark-mon"
+      }
+    ],
+    "platform": "pcvr",
+    "controls": "gamepad",
+    "status": "beta",
+    "version": "v1.0rc1",
+    "version_date": "2026-12-03",
+    "download_url": "https://github.com/mark-mon/anima_gate_of_memories_remastered/releases/latest",
+    "source_url": "https://github.com/mark-mon/anima_gate_of_memories_remastered",
+    "license": "GPL-3.0",
+    "required_files": "Anima: Gate of Memories I & II Remastered (Steam)",
+    "known_bugs": [],
+    "notes": "Native OpenXR (SteamVR) mod with head tracking, HUD panel, in-headset settings menu and foveated rendering; forces Direct3D 11.",
+    "images": [
+      {
+        "game": "Anima: Gate of Memories I & II Remastered",
+        "file": "images/animavr/anima-gate-of-memories-i-ii-remastered.jpg",
+        "credit": "Anima Gate of Memories: I & II Remastered grid by cloud12817 (SteamGridDB)",
+        "source_url": "https://www.steamgriddb.com/grid/670248"
+      }
+    ],
+    "reviews": [],
+    "added_by": "bot",
+    "discovered_via": "https://github.com/mark-mon/anima_gate_of_memories_remastered",
+    "last_checked": "2026-12-04"
+  },
+  {
     "slug": "ankh-vr",
     "name": "ANKH-VR",
     "games": [
@@ -1142,7 +1179,7 @@
     "platform": "pcvr",
     "controls": "gamepad",
     "status": "alpha",
-    "version": "v0.2.03",
+    "version": "v0.2.05",
     "version_date": "2026-12-03",
     "download_url": "https://github.com/evertec82/AstroHybrid-VR/releases/latest",
     "source_url": "https://github.com/evertec82/AstroHybrid-VR",
@@ -1172,7 +1209,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/evertec82/AstroHybrid-VR",
-    "last_checked": "2026-12-03"
+    "last_checked": "2026-12-04"
   },
   {
     "slug": "astroquest",
@@ -1245,8 +1282,8 @@
     ],
     "controls": "gamepad",
     "status": "alpha",
-    "version": "v0.2.1",
-    "version_date": "2026-11-22",
+    "version": "v0.3.0",
+    "version_date": "2026-12-03",
     "download_url": "https://github.com/simplysanatori/AwakeningFrame/releases/latest",
     "source_url": "https://github.com/simplysanatori/AwakeningFrame",
     "license": "unknown",
@@ -1275,7 +1312,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/simplysanatori/AwakeningFrame",
-    "last_checked": "2026-11-23"
+    "last_checked": "2026-12-04"
   },
   {
     "slug": "azahar-vr",
@@ -1462,8 +1499,8 @@
     "platform": "pcvr",
     "controls": "mixed",
     "status": "alpha",
-    "version": "v0.1.16",
-    "version_date": "2026-11-30",
+    "version": "v0.1.20",
+    "version_date": "2026-12-04",
     "download_url": "https://github.com/criminalvictory/Battlefield-3-VR-The-Great-Destroyer/releases/latest",
     "source_url": "https://github.com/criminalvictory/Battlefield-3-VR-The-Great-Destroyer",
     "license": "unknown",
@@ -1496,7 +1533,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/criminalvictory/Battlefield-3-VR-The-Great-Destroyer",
-    "last_checked": "2026-12-02"
+    "last_checked": "2026-12-04"
   },
   {
     "slug": "bc2vr",
@@ -1729,6 +1766,54 @@
     "added_by": "bot",
     "discovered_via": "https://sidequestvr.com/app/63869",
     "last_checked": "2026-11-04"
+  },
+  {
+    "slug": "bendy-and-the-ink-machine-vr",
+    "name": "Bendy and the Ink Machine VR",
+    "games": [
+      "Bendy and the Ink Machine"
+    ],
+    "category": "mod",
+    "authors": [
+      {
+        "name": "Minibattle",
+        "url": "https://github.com/Minibattle"
+      }
+    ],
+    "platform": "pcvr",
+    "controls": "6dof",
+    "status": "stable",
+    "version": "1.1",
+    "version_date": "2026-12-02",
+    "download_url": "https://github.com/Minibattle/Bendy-and-the-Ink-Machine-VR/releases/latest",
+    "source_url": "https://github.com/Minibattle/Bendy-and-the-Ink-Machine-VR",
+    "license": "unknown",
+    "required_files": "Steam version of Bendy and the Ink Machine",
+    "known_bugs": [],
+    "notes": "BepInEx-based mod with physical interactions, OpenXR support, and Valve Index and Steam Frame support; other storefronts are untested.",
+    "images": [
+      {
+        "game": "Bendy and the Ink Machine",
+        "file": "images/bendy-and-the-ink-machine-vr/bendy-and-the-ink-machine.png",
+        "credit": "Bendy and the Ink Machine grid by lowpolyjea (SteamGridDB)",
+        "source_url": "https://www.steamgriddb.com/grid/428760"
+      }
+    ],
+    "reviews": [
+      {
+        "title": "Bendy and the Ink Machine VR | Full Game Walkthrough | No Commentary",
+        "channel": "99TH VR",
+        "url": "https://www.youtube.com/watch?v=EsnSDiytst8"
+      },
+      {
+        "title": "I played Bendy and the Ink Machine in VR",
+        "channel": "Vano",
+        "url": "https://www.youtube.com/watch?v=FjC5Rnk_cOs"
+      }
+    ],
+    "added_by": "bot",
+    "discovered_via": "https://github.com/Minibattle/Bendy-and-the-Ink-Machine-VR",
+    "last_checked": "2026-12-04"
   },
   {
     "slug": "bendyvr",
@@ -2033,8 +2118,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "stable",
-    "version": "v2.0.6",
-    "version_date": "2026-12-03",
+    "version": "v2.0.10",
+    "version_date": "2026-12-04",
     "download_url": "https://github.com/CircuitLord/CircuitLordVRModInstaller/releases/latest/download/CircuitLordVRModInstaller.exe",
     "source_url": "https://github.com/CircuitLord/CircuitLordVRModInstaller",
     "license": "unknown",
@@ -2063,7 +2148,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://gist.github.com/elliotttate/7109af484e6f2c45792b1727841760bb",
-    "last_checked": "2026-12-03"
+    "last_checked": "2026-12-04"
   },
   {
     "slug": "bioshock-remastered-vr",
@@ -2200,8 +2285,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "beta",
-    "version": "BL1GOTYVRV0.5.7.3",
-    "version_date": "2026-11-12",
+    "version": "V0.5.8",
+    "version_date": "2026-12-03",
     "download_url": "https://github.com/Mastersellz/BL1GOTYVR/releases/latest",
     "source_url": "https://github.com/Mastersellz/BL1GOTYVR",
     "license": "unknown",
@@ -2219,7 +2304,7 @@
     "reviews": [],
     "added_by": "bot",
     "discovered_via": "https://github.com/Mastersellz/BL1GOTYVR",
-    "last_checked": "2026-11-13"
+    "last_checked": "2026-12-04"
   },
   {
     "slug": "bl2vr-enhanced",
@@ -3224,8 +3309,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "alpha",
-    "version": "v0.3.0",
-    "version_date": "2026-11-20",
+    "version": "v0.3.1",
+    "version_date": "2026-12-03",
     "download_url": "https://github.com/NathanKneT/CloudpunkVRevival/releases/latest",
     "source_url": "https://github.com/NathanKneT/CloudpunkVRevival",
     "license": "MIT",
@@ -3257,7 +3342,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://discord.gg/flat2vr",
-    "last_checked": "2026-11-21"
+    "last_checked": "2026-12-04"
   },
   {
     "slug": "cloudpunkvr",
@@ -3987,6 +4072,53 @@
     "last_checked": "2026-11-13"
   },
   {
+    "slug": "cyberpunk-2077-vr-vrport",
+    "name": "Cyberpunk 2077 VR (vrport)",
+    "games": [
+      "Cyberpunk 2077"
+    ],
+    "category": "mod",
+    "authors": [
+      {
+        "name": "Dariulone"
+      }
+    ],
+    "platform": "pcvr",
+    "controls": "6dof",
+    "status": "beta",
+    "version": "0.2.5.9",
+    "version_date": "2026-11-29",
+    "download_url": "https://www.nexusmods.com/cyberpunk2077/mods/30093",
+    "source_url": "https://www.nexusmods.com/cyberpunk2077/mods/30093",
+    "license": "unknown",
+    "required_files": "Cyberpunk 2077 (PC)",
+    "known_bugs": [],
+    "notes": "Update v0.2.5.9 adds a one-handed grenade throw option.",
+    "images": [
+      {
+        "game": "Cyberpunk 2077",
+        "file": "images/cyberpunk-2077-vr-vrport/cyberpunk-2077.jpg",
+        "credit": "Cyberpunk 2077 grid by CluckenDip (SteamGridDB)",
+        "source_url": "https://www.steamgriddb.com/grid/390742"
+      }
+    ],
+    "reviews": [
+      {
+        "title": "Cyberpunk 2077 VR Is Becoming a Masterpiece",
+        "channel": "Gamertag VR",
+        "url": "https://www.youtube.com/watch?v=av6RKmgtFgc"
+      },
+      {
+        "title": "Cyberpunk 2077 VR Might Be the Best VR Mod Ever!",
+        "channel": "Beardo Benjo",
+        "url": "https://www.youtube.com/watch?v=eXyy8QSnX4g"
+      }
+    ],
+    "added_by": "bot",
+    "discovered_via": "https://discord.gg/flat2vr",
+    "last_checked": "2026-12-04"
+  },
+  {
     "slug": "cyberpunkvr-port",
     "name": "CyberpunkVR Port",
     "games": [
@@ -4103,8 +4235,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "beta",
-    "version": "v0.228.0",
-    "version_date": "2026-12-02",
+    "version": "v0.229.0",
+    "version_date": "2026-12-03",
     "download_url": "https://github.com/natpoh/diablo2-vr-port/releases/latest",
     "source_url": "https://github.com/natpoh/diablo2-vr-port",
     "homepage": "https://bodywalkvr.com/mods/d2r-vr",
@@ -4134,7 +4266,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/natpoh/diablo2-vr-port",
-    "last_checked": "2026-12-03"
+    "last_checked": "2026-12-04"
   },
   {
     "slug": "darkprojectvr",
@@ -4862,8 +4994,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "alpha",
-    "version": "v0.8.4",
-    "version_date": "2026-11-30",
+    "version": "v0.8.5",
+    "version_date": "2026-12-04",
     "download_url": "https://github.com/BuckleBean/DeusExHRVR/releases/latest",
     "source_url": "https://github.com/BuckleBean/DeusExHRVR",
     "license": "LGPL-2.1",
@@ -4890,7 +5022,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://discord.gg/flat2vr",
-    "last_checked": "2026-12-02"
+    "last_checked": "2026-12-04"
   },
   {
     "slug": "dino-crisis-vr",
@@ -4908,7 +5040,7 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "alpha",
-    "version": "0.0.1",
+    "version": "0.0.2",
     "version_date": "2026-12-03",
     "download_url": "https://github.com/RototRobot/Dino-Crisis-VR-Port/releases/latest",
     "source_url": "https://github.com/RototRobot/Dino-Crisis-VR-Port",
@@ -4940,7 +5072,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/RototRobot/Dino-Crisis-VR-Port",
-    "last_checked": "2026-12-03"
+    "last_checked": "2026-12-04"
   },
   {
     "slug": "dirt-town-vr-mod",
@@ -5056,8 +5188,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "beta",
-    "version": "v1589",
-    "version_date": "2026-12-02",
+    "version": "v1598",
+    "version_date": "2026-12-03",
     "download_url": "https://github.com/Hollownett/dishonored2-vr/releases/latest",
     "source_url": "https://github.com/Hollownett/dishonored2-vr",
     "license": "unknown",
@@ -5088,7 +5220,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/Hollownett/dishonored2-vr",
-    "last_checked": "2026-12-03"
+    "last_checked": "2026-12-04"
   },
   {
     "slug": "disney-dreamlight-valley-vr",
@@ -5408,8 +5540,8 @@
     ],
     "controls": "6dof",
     "status": "beta",
-    "version": "v1.0.0-beta.2",
-    "version_date": "2026-11-19",
+    "version": "v1.0.0-beta.3",
+    "version_date": "2026-12-03",
     "download_url": "https://github.com/f4mrfaux/DreadmooVR/releases/latest",
     "source_url": "https://github.com/f4mrfaux/DreadmooVR",
     "license": "unknown",
@@ -5436,7 +5568,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://discord.gg/flat2vr",
-    "last_checked": "2026-11-21"
+    "last_checked": "2026-12-04"
   },
   {
     "slug": "ds-vr",
@@ -5910,8 +6042,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "beta",
-    "version": "EnshroudedVR-0.9.28",
-    "version_date": "2026-12-02",
+    "version": "EnshroudedVR-0.9.29",
+    "version_date": "2026-12-03",
     "download_url": "https://github.com/momotori01/ENSHROUDED-VR-MOD/releases/latest",
     "source_url": "https://github.com/momotori01/ENSHROUDED-VR-MOD",
     "license": "Unlicense",
@@ -5940,7 +6072,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/momotori01/ENSHROUDED-VR-MOD",
-    "last_checked": "2026-12-03"
+    "last_checked": "2026-12-04"
   },
   {
     "slug": "eternalvr",
@@ -6014,8 +6146,8 @@
     ],
     "controls": "gamepad",
     "status": "stable",
-    "version": "v1.0.0",
-    "version_date": "2026-11-28",
+    "version": "v1.0.1",
+    "version_date": "2026-12-03",
     "download_url": "https://github.com/StromFox/ExoOneVR/releases/latest",
     "source_url": "https://github.com/StromFox/ExoOneVR",
     "license": "MIT",
@@ -6033,7 +6165,7 @@
     "reviews": [],
     "added_by": "bot",
     "discovered_via": "https://github.com/StromFox/ExoOneVR",
-    "last_checked": "2026-11-29"
+    "last_checked": "2026-12-04"
   },
   {
     "slug": "f-e-a-r-vr-mod-extraction-point-perseus-mandate",
@@ -6053,8 +6185,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "stable",
-    "version": "v1.1.1",
-    "version_date": "2026-11-26",
+    "version": "v1.2.0",
+    "version_date": "2026-12-03",
     "download_url": "https://github.com/NeuroLoc/FEAR-VR-Mod-Extraction_Point-Perseus_Mandate/releases/latest",
     "source_url": "https://github.com/NeuroLoc/FEAR-VR-Mod-Extraction_Point-Perseus_Mandate",
     "license": "unknown",
@@ -6095,7 +6227,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/NeuroLoc/FEAR-VR-Mod-Extraction_Point-Perseus_Mandate",
-    "last_checked": "2026-11-29"
+    "last_checked": "2026-12-04"
   },
   {
     "slug": "f-e-a-r-vr",
@@ -7046,8 +7178,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "beta",
-    "version": "v0.7.3",
-    "version_date": "2026-11-28",
+    "version": "v0.8.0",
+    "version_date": "2026-12-04",
     "download_url": "https://github.com/ernie/gander-vr/releases/latest",
     "source_url": "https://github.com/ernie/gander-vr",
     "homepage": "https://gander.ernie.io",
@@ -7077,7 +7209,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/ernie/gander-vr",
-    "last_checked": "2026-11-29"
+    "last_checked": "2026-12-04"
   },
   {
     "slug": "garfield-kart-2-all-you-can-drift-vr",
@@ -7764,8 +7896,8 @@
     ],
     "controls": "6dof",
     "status": "beta",
-    "version": "v0.5.33",
-    "version_date": "2026-11-29",
+    "version": "v0.5.34",
+    "version_date": "2026-12-03",
     "download_url": "https://github.com/MrSco/goldeneye-vr/releases/latest",
     "source_url": "https://github.com/MrSco/goldeneye-vr",
     "homepage": "https://goldeneyevr.com",
@@ -7795,7 +7927,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/mrsco/goldeneye-vr",
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-04"
   },
   {
     "slug": "gothic-ii-gold-vr",
@@ -8012,7 +8144,7 @@
     ],
     "controls": "6dof",
     "status": "beta",
-    "version": "v1.1.0",
+    "version": "v1.1.1",
     "version_date": "2026-12-03",
     "download_url": "https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/releases/latest",
     "source_url": "https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc",
@@ -8043,7 +8175,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://questports.vercel.app/ports/gran-turismo-2-vr",
-    "last_checked": "2026-12-03"
+    "last_checked": "2026-12-04"
   },
   {
     "slug": "granblue-fantasy-relink-vr",
@@ -8150,8 +8282,8 @@
     "platform": "pcvr",
     "controls": "gamepad",
     "status": "alpha",
-    "version": "v0.2.14",
-    "version_date": "2026-12-02",
+    "version": "v0.2.16",
+    "version_date": "2026-12-03",
     "download_url": "https://github.com/preseznik/GRIDAutosportVR/releases/latest",
     "source_url": "https://github.com/preseznik/GRIDAutosportVR",
     "license": "unknown",
@@ -8180,7 +8312,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://discord.gg/flat2vr",
-    "last_checked": "2026-12-03"
+    "last_checked": "2026-12-04"
   },
   {
     "slug": "grim-dawn-vr",
@@ -8249,8 +8381,8 @@
     ],
     "controls": "mixed",
     "status": "beta",
-    "version": "v0.9.2",
-    "version_date": "2026-11-29",
+    "version": "v0.9.3",
+    "version_date": "2026-12-03",
     "download_url": "https://github.com/matt-pulsipher/GT3-revisited/releases/latest",
     "source_url": "https://github.com/matt-pulsipher/GT3-revisited",
     "license": "MIT",
@@ -8279,7 +8411,58 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://discord.gg/flat2vr",
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-04"
+  },
+  {
+    "slug": "gt4-revisited",
+    "name": "GT4 Revisited",
+    "games": [
+      "Gran Turismo 4"
+    ],
+    "category": "source-port",
+    "authors": [
+      {
+        "name": "matt-pulsipher",
+        "url": "https://github.com/matt-pulsipher"
+      }
+    ],
+    "platform": "both",
+    "headsets": [
+      "Quest"
+    ],
+    "controls": "gamepad",
+    "status": "alpha",
+    "version": "v0.1.4",
+    "version_date": "2026-12-03",
+    "download_url": "https://github.com/matt-pulsipher/GT4-revisited/releases/latest",
+    "source_url": "https://github.com/matt-pulsipher/GT4-revisited",
+    "license": "MIT",
+    "required_files": "Your own Gran Turismo 4 (or GT4 Prologue) disc image, e.g. SCUS-97328, SCES-51719, SCPS-17001, SCKA-30001 or SCPS-15055",
+    "known_bugs": [],
+    "notes": "Engine reimplementation built on GT3 Revisited. The whole game runs with gaps, and a video shows a Quest standalone VR mode.",
+    "images": [
+      {
+        "game": "Gran Turismo 4",
+        "file": "images/gt4-revisited/gran-turismo-4.png",
+        "credit": "Gran Turismo 4 grid by PROblem* (SteamGridDB)",
+        "source_url": "https://www.steamgriddb.com/grid/28181"
+      }
+    ],
+    "reviews": [
+      {
+        "title": "Gran Turismo 4 VR Performance / New Quest Standalone VR mod with Cockpit View and Manual Steering",
+        "channel": "NotAGameAddict",
+        "url": "https://www.youtube.com/watch?v=ibEJ-HSXee8"
+      },
+      {
+        "title": "GT4 Revisited 0.1.0 – Gran Turismo 4 on PC, Mac, Android and Quest",
+        "channel": "Matthew Pulsipher",
+        "url": "https://www.youtube.com/watch?v=QYgQLnDJdIw"
+      }
+    ],
+    "added_by": "bot",
+    "discovered_via": "https://discord.gg/flat2vr",
+    "last_checked": "2026-12-04"
   },
   {
     "slug": "gt4-vr",
@@ -8456,6 +8639,54 @@
     "added_by": "bot",
     "discovered_via": "https://questports.vercel.app/ports/gta-sa-vr-quest",
     "last_checked": "2026-10-11"
+  },
+  {
+    "slug": "gta-v-vr-modpack-gtavxr-1-0-5",
+    "name": "GTA V VR Modpack (GTAVXR 1.0.5)",
+    "games": [
+      "Grand Theft Auto V"
+    ],
+    "category": "mod",
+    "authors": [
+      {
+        "name": "mmfvasileviDN",
+        "url": "https://github.com/mmfvasileviDN"
+      }
+    ],
+    "platform": "pcvr",
+    "headsets": [
+      "Quest 3",
+      "Quest 2",
+      "Pico 4"
+    ],
+    "controls": "6dof",
+    "status": "stable",
+    "version": "v4.0",
+    "version_date": "2026-12-03",
+    "download_url": "https://github.com/mmfvasileviDN/gtav-vr-modpack/releases/latest",
+    "source_url": "https://github.com/mmfvasileviDN/gtav-vr-modpack",
+    "license": "unknown",
+    "required_files": "A PC copy of Grand Theft Auto V",
+    "known_bugs": [],
+    "notes": "Russian-language modpack bundling GTAVXR 1.0.5 with a Tarkov-style weapon pack, 3D collimator sights, tracers, and two save files.",
+    "images": [
+      {
+        "game": "Grand Theft Auto V",
+        "file": "images/gta-v-vr-modpack-gtavxr-1-0-5/grand-theft-auto-v.png",
+        "credit": "Grand Theft Auto V grid by r_dsgnd (SteamGridDB)",
+        "source_url": "https://www.steamgriddb.com/grid/697152"
+      }
+    ],
+    "reviews": [
+      {
+        "title": "Grand Theft Auto V Legacy VR Mod WIP - Gameplay & Impressions on the Meta Quest 3 (PCVR) #gta5 #vr",
+        "channel": "FastLawyer",
+        "url": "https://www.youtube.com/watch?v=mDGqyIAw-Ws"
+      }
+    ],
+    "added_by": "bot",
+    "discovered_via": "https://github.com/mmfvasileviDN/gtav-vr-modpack",
+    "last_checked": "2026-12-04"
   },
   {
     "slug": "guardians-of-the-galaxy-vr-gotgvr",
@@ -8867,8 +9098,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "beta",
-    "version": "v0.4.1",
-    "version_date": "2026-11-26",
+    "version": "v0.5.0",
+    "version_date": "2026-12-03",
     "download_url": "https://github.com/DmitryShaburov/Blue-Shift-VR/releases/latest",
     "source_url": "https://github.com/DmitryShaburov/Blue-Shift-VR",
     "license": "unknown",
@@ -8904,7 +9135,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/DmitryShaburov/Blue-Shift-VR",
-    "last_checked": "2026-11-29"
+    "last_checked": "2026-12-04"
   },
   {
     "slug": "half-life-vr-mod",
@@ -9520,8 +9751,8 @@
     ],
     "controls": "6dof",
     "status": "stable",
-    "version": "1.03.3",
-    "version_date": "2026-11-28",
+    "version": "1.03.4",
+    "version_date": "2026-12-03",
     "download_url": "https://github.com/alferiko/half-life-2-stanalone-quest-releases/releases/latest",
     "source_url": "https://github.com/alferiko/half-life-2-stanalone-quest-releases",
     "homepage": "https://sidequestvr.com/app/64057",
@@ -9581,7 +9812,69 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://sidequestvr.com/app/64057",
-    "last_checked": "2026-11-29"
+    "last_checked": "2026-12-04"
+  },
+  {
+    "slug": "hl2vr-mod-hl2vru-add-on",
+    "name": "hl2vr-mod (HL2VRU add-on)",
+    "games": [
+      "Half-Life 2",
+      "Half-Life 2: Episode One",
+      "Half-Life 2: Episode Two"
+    ],
+    "category": "mod",
+    "authors": [
+      {
+        "name": "Neovolter",
+        "url": "https://github.com/Neovolter"
+      }
+    ],
+    "platform": "pcvr",
+    "controls": "6dof",
+    "status": "alpha",
+    "version": "v0.0.8",
+    "version_date": "2026-12-04",
+    "download_url": "https://github.com/Neovolter/hl2vr-mod/releases/latest",
+    "source_url": "https://github.com/Neovolter/hl2vr-mod",
+    "license": "unknown",
+    "required_files": "Half-Life 2 (plus Episode One/Two) with the 2026 version of Half-Life 2: VR Mod installed",
+    "known_bugs": [],
+    "notes": "Add-on inspired by HL2VR Unleashed that adds weapon weight, virtual stock, grip-holster, universal melee and an in-game settings menu on top of HL2: VR Mod.",
+    "images": [
+      {
+        "game": "Half-Life 2",
+        "file": "images/hl2vr-mod-hl2vru-add-on/half-life-2.jpg",
+        "credit": "Half-Life 2 grid by FakeLebowski (SteamGridDB)",
+        "source_url": "https://www.steamgriddb.com/grid/366562"
+      },
+      {
+        "game": "Half-Life 2: Episode One",
+        "file": "images/hl2vr-mod-hl2vru-add-on/half-life-2-episode-one.png",
+        "credit": "Half-Life 2: Episode One grid by Maxine (SteamGridDB)",
+        "source_url": "https://www.steamgriddb.com/grid/185897"
+      },
+      {
+        "game": "Half-Life 2: Episode Two",
+        "file": "images/hl2vr-mod-hl2vru-add-on/half-life-2-episode-two.png",
+        "credit": "Half-Life 2: Episode Two grid by traintrash (SteamGridDB)",
+        "source_url": "https://www.steamgriddb.com/grid/744208"
+      }
+    ],
+    "reviews": [
+      {
+        "title": "Half-Life 2 VR but the AI is Self-Aware (ACT 1)",
+        "channel": "wayneradiotv",
+        "url": "https://www.youtube.com/watch?v=ebRkZcMtcpo"
+      },
+      {
+        "title": "Half-Life 2: VR Is An Absolute Nightmare - This Is Why",
+        "channel": "UpIsNotJump",
+        "url": "https://www.youtube.com/watch?v=mIOQP4yaMxE"
+      }
+    ],
+    "added_by": "bot",
+    "discovered_via": "https://github.com/Neovolter/hl2vr-mod",
+    "last_checked": "2026-12-04"
   },
   {
     "slug": "hood-vr",
@@ -10406,8 +10699,8 @@
     ],
     "controls": "6dof",
     "status": "alpha",
-    "version": "v0.1.0-alpha.5",
-    "version_date": "2026-11-25",
+    "version": "v0.1.0-alpha.6",
+    "version_date": "2026-12-03",
     "download_url": "https://github.com/galateainteractive/JKXR-Diorama-MR/releases/latest",
     "source_url": "https://github.com/galateainteractive/JKXR-Diorama-MR",
     "license": "GPL-2.0",
@@ -10425,7 +10718,7 @@
     "reviews": [],
     "added_by": "bot",
     "discovered_via": "https://github.com/galateainteractive/JKXR-Diorama-MR",
-    "last_checked": "2026-11-26"
+    "last_checked": "2026-12-04"
   },
   {
     "slug": "jkxr",
@@ -10736,8 +11029,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "stable",
-    "version": "v1.2",
-    "version_date": "2026-12-01",
+    "version": "v1.4",
+    "version_date": "2026-12-04",
     "download_url": "https://github.com/CactusVRStudios/KHARVOX-THIEF/releases/latest",
     "source_url": "https://github.com/CactusVRStudios/KHARVOX-THIEF",
     "license": "MIT",
@@ -10766,7 +11059,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://discord.gg/flat2vr",
-    "last_checked": "2026-12-02"
+    "last_checked": "2026-12-04"
   },
   {
     "slug": "killer7-vr",
@@ -11477,6 +11770,52 @@
     "last_checked": "2026-11-08"
   },
   {
+    "slug": "lmd-vr",
+    "name": "LMD-VR",
+    "games": [
+      "Lonely Mountains: Downhill"
+    ],
+    "category": "mod",
+    "authors": [
+      {
+        "name": "visual-gh",
+        "url": "https://github.com/visual-gh"
+      }
+    ],
+    "platform": "pcvr",
+    "headsets": [
+      "Quest 2"
+    ],
+    "controls": "gamepad",
+    "status": "stable",
+    "version": "v1.0.0",
+    "version_date": "2026-10-11",
+    "download_url": "https://github.com/visual-gh/LMD-VR/releases/latest",
+    "source_url": "https://github.com/visual-gh/LMD-VR",
+    "license": "MIT",
+    "required_files": "Lonely Mountains: Downhill (Steam) with MelonLoader 0.7 installed",
+    "known_bugs": [],
+    "notes": "MelonLoader mod using OpenXR with diorama, third person, first person and screen camera modes.",
+    "images": [
+      {
+        "game": "Lonely Mountains: Downhill",
+        "file": "images/lmd-vr/lonely-mountains-downhill.jpg",
+        "credit": "Lonely Mountains: Downhill grid by halansantos (SteamGridDB)",
+        "source_url": "https://www.steamgriddb.com/grid/604786"
+      }
+    ],
+    "reviews": [
+      {
+        "title": "Lonely Mountains: Downhill VR Mod w. First person Stereoscopic 3D + Download",
+        "channel": "Press start to begin",
+        "url": "https://www.youtube.com/watch?v=4JxYKD5ambw"
+      }
+    ],
+    "added_by": "bot",
+    "discovered_via": "https://discord.gg/flat2vr",
+    "last_checked": "2026-12-04"
+  },
+  {
     "slug": "lous-lagoon-vr",
     "name": "Lou's Lagoon VR",
     "games": [
@@ -12142,8 +12481,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "alpha",
-    "version": "v0.4.0",
-    "version_date": "2026-11-21",
+    "version": "v0.5.0",
+    "version_date": "2026-12-03",
     "download_url": "https://github.com/dnehring/MEVR/releases/latest",
     "source_url": "https://github.com/dnehring/MEVR",
     "homepage": "https://dnehring.github.io/MEVR/",
@@ -12176,7 +12515,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/dnehring/MEVR",
-    "last_checked": "2026-11-21"
+    "last_checked": "2026-12-04"
   },
   {
     "slug": "mgs5vr",
@@ -12607,8 +12946,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "beta",
-    "version": "v0.1-beta11",
-    "version_date": "2026-11-17",
+    "version": "v0.1-beta12-hotfix1",
+    "version_date": "2026-12-03",
     "download_url": "https://github.com/lesan0622/MWR-VR/releases/latest",
     "source_url": "https://github.com/lesan0622/MWR-VR",
     "license": "GPL-3.0",
@@ -12641,7 +12980,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://discord.gg/flat2vr",
-    "last_checked": "2026-11-20"
+    "last_checked": "2026-12-04"
   },
   {
     "slug": "mystical-ninja-starring-goemon-vr",
@@ -12713,8 +13052,8 @@
     ],
     "controls": "mixed",
     "status": "beta",
-    "version": "v0.5.1-beta",
-    "version_date": "2026-12-02",
+    "version": "v0.5.0-pbr-like.6-docs20261204",
+    "version_date": "2026-12-04",
     "download_url": "https://github.com/Snail921/Myth-II-for-Meta-Quest3-3S/releases/latest",
     "source_url": "https://github.com/Snail921/Myth-II-for-Meta-Quest3-3S",
     "license": "unknown",
@@ -12732,7 +13071,7 @@
     "reviews": [],
     "added_by": "bot",
     "discovered_via": "https://github.com/Snail921/Myth-II-for-Meta-Quest3-3S",
-    "last_checked": "2026-12-03"
+    "last_checked": "2026-12-04"
   },
   {
     "slug": "need-for-speed-underground-2-vr",
@@ -14386,8 +14725,8 @@
     "platform": "pcvr",
     "controls": "3dof",
     "status": "alpha",
-    "version": "v0.1.3",
-    "version_date": "2026-12-02",
+    "version": "v0.1.6",
+    "version_date": "2026-12-03",
     "download_url": "https://github.com/evertec82/Playroom-VR/releases/latest",
     "source_url": "https://github.com/evertec82/Playroom-VR",
     "license": "GPL-2.0",
@@ -14416,7 +14755,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/evertec82/Playroom-VR",
-    "last_checked": "2026-12-03"
+    "last_checked": "2026-12-04"
   },
   {
     "slug": "port0r-rally-vr",
@@ -14633,8 +14972,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "stable",
-    "version": "2.0",
-    "version_date": "2026-11-03",
+    "version": "2.1",
+    "version_date": "2026-12-03",
     "download_url": "https://github.com/Minibattle/Powerwash-Simulator-2-VR-Mod/releases/latest",
     "source_url": "https://github.com/Minibattle/Powerwash-Simulator-2-VR-Mod",
     "license": "unknown",
@@ -14665,7 +15004,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/Minibattle/Powerwash-Simulator-2-VR-Mod",
-    "last_checked": "2026-11-03"
+    "last_checked": "2026-12-04"
   },
   {
     "slug": "prey-2006-vr-pcvr",
@@ -15030,8 +15369,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "alpha",
-    "version": "v0.2.0",
-    "version_date": "2026-11-30",
+    "version": "v0.3.1",
+    "version_date": "2026-12-03",
     "download_url": "https://github.com/aero177-jpg/Psychonauts-VR-Port/releases/latest",
     "source_url": "https://github.com/aero177-jpg/Psychonauts-VR-Port",
     "license": "Apache-2.0",
@@ -15063,7 +15402,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/aero177-jpg/Psychonauts-VR-Port",
-    "last_checked": "2026-12-02"
+    "last_checked": "2026-12-04"
   },
   {
     "slug": "q2rtx-vr",
@@ -16118,6 +16457,57 @@
     "last_checked": "2026-10-28"
   },
   {
+    "slug": "ravenfield-vr",
+    "name": "Ravenfield VR",
+    "games": [
+      "Ravenfield"
+    ],
+    "category": "mod",
+    "authors": [
+      {
+        "name": "QWavey",
+        "url": "https://github.com/QWavey"
+      }
+    ],
+    "platform": "pcvr",
+    "headsets": [
+      "Quest 3"
+    ],
+    "controls": "6dof",
+    "status": "stable",
+    "version": "v1.19.73",
+    "version_date": "2026-12-01",
+    "download_url": "https://github.com/QWavey/ravenfield-vr/releases/latest",
+    "source_url": "https://github.com/QWavey/ravenfield-vr",
+    "license": "unknown",
+    "required_files": "Ravenfield on Steam",
+    "known_bugs": [],
+    "notes": "Played through SteamVR (Steam Link, Air Link, Link cable or Virtual Desktop); Index, Vive and Reverb G2 have default bindings; includes Steam multiplayer and splitscreen.",
+    "images": [
+      {
+        "game": "Ravenfield",
+        "file": "images/ravenfield-vr/ravenfield.png",
+        "credit": "Ravenfield grid by WesleyTRV (SteamGridDB)",
+        "source_url": "https://www.steamgriddb.com/grid/855372"
+      }
+    ],
+    "reviews": [
+      {
+        "title": "RICK AND MORTY VR: PLUMBUS IN RAVENFIELD (Ravenfield Funny Gameplay)",
+        "channel": "ProjectJamesify",
+        "url": "https://www.youtube.com/watch?v=tBVR4R-2ptM"
+      },
+      {
+        "title": "Ravenfield VR Mod manual setup tutorial",
+        "channel": "Dani",
+        "url": "https://www.youtube.com/watch?v=OqkZFleVvqk"
+      }
+    ],
+    "added_by": "bot",
+    "discovered_via": "https://github.com/QWavey/ravenfield-vr",
+    "last_checked": "2026-12-04"
+  },
+  {
     "slug": "razexr",
     "name": "RazeXR",
     "games": [
@@ -16753,6 +17143,49 @@
     "added_by": "bot",
     "discovered_via": "https://github.com/mark-mon/resonance-of-fate-vr",
     "last_checked": "2026-11-08"
+  },
+  {
+    "slug": "resonance-vr",
+    "name": "Resonance VR",
+    "games": [
+      "Resonance: A Plague Tale Legacy"
+    ],
+    "category": "mod",
+    "authors": [
+      {
+        "name": "BerZerker96",
+        "url": "https://github.com/BerZerker96"
+      }
+    ],
+    "platform": "pcvr",
+    "controls": "3dof",
+    "status": "alpha",
+    "version": "v0.9.18",
+    "version_date": "2026-11-30",
+    "download_url": "https://github.com/BerZerker96/Resonance-VR/releases/latest",
+    "source_url": "https://github.com/BerZerker96/Resonance-VR",
+    "license": "unknown",
+    "required_files": "Resonance: A Plague Tale Legacy (Steam, Epic or Xbox app version)",
+    "known_bugs": [],
+    "notes": "Stereo 3D reconstruction with head and position tracking, first-person mode and an in-headset settings panel. Works with any OpenXR headset.",
+    "images": [
+      {
+        "game": "Resonance: A Plague Tale Legacy",
+        "file": "images/resonance-vr/resonance-a-plague-tale-legacy.png",
+        "credit": "Resonance: A Plague Tale Legacy grid by Rumik (SteamGridDB)",
+        "source_url": "https://www.steamgriddb.com/grid/856540"
+      }
+    ],
+    "reviews": [
+      {
+        "title": "Resonance: A Plague Tale Legacy VR Performance / New Stereo 3D VR Mod with 1st Person Mode",
+        "channel": "NotAGameAddict",
+        "url": "https://www.youtube.com/watch?v=RKNjPCgAqII"
+      }
+    ],
+    "added_by": "bot",
+    "discovered_via": "https://discord.gg/flat2vr",
+    "last_checked": "2026-12-04"
   },
   {
     "slug": "retrospace-vr-mod",
@@ -19592,8 +20025,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "beta",
-    "version": "v0.99",
-    "version_date": "2026-11-25",
+    "version": "v0.99.6",
+    "version_date": "2026-12-03",
     "download_url": "https://github.com/Smelt1993/SupLim-PS/releases/latest",
     "source_url": "https://github.com/Smelt1993/SupLim-PS",
     "license": "unknown",
@@ -19617,7 +20050,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/Smelt1993/SupLim-PS",
-    "last_checked": "2026-11-25"
+    "last_checked": "2026-12-04"
   },
   {
     "slug": "supermario3dworld-vr",
@@ -20977,8 +21410,8 @@
     ],
     "controls": "6dof",
     "status": "alpha",
-    "version": "v1.6.12",
-    "version_date": "2026-12-02",
+    "version": "v1.6.13",
+    "version_date": "2026-12-03",
     "download_url": "https://github.com/petonexus/tocs-vr-releases/releases/latest",
     "source_url": "https://github.com/petonexus/tocs-vr-releases",
     "homepage": "https://www.trailsvr.pro",
@@ -20999,7 +21432,7 @@
     "reviews": [],
     "added_by": "bot",
     "discovered_via": "https://github.com/petonexus/tocs-vr-releases",
-    "last_checked": "2026-12-03"
+    "last_checked": "2026-12-04"
   },
   {
     "slug": "tsushima-vr",
@@ -21017,8 +21450,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "alpha",
-    "version": "dev-20261202-faf12e0",
-    "version_date": "2026-12-03",
+    "version": "v0.1.0-alpha-rc1",
+    "version_date": "2026-12-04",
     "download_url": "https://github.com/endynamoo/tsushimavr/releases/latest",
     "source_url": "https://github.com/endynamoo/tsushimavr",
     "license": "MIT",
@@ -21047,7 +21480,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/endynamoo/tsushimavr",
-    "last_checked": "2026-12-03"
+    "last_checked": "2026-12-04"
   },
   {
     "slug": "turbo-overkill-vr-mod",
@@ -21657,8 +22090,8 @@
     ],
     "controls": "mixed",
     "status": "alpha",
-    "version": "vc3-v0.2.1",
-    "version_date": "2026-12-02",
+    "version": "vc3-v0.2.2",
+    "version_date": "2026-12-03",
     "download_url": "https://github.com/lialan/vc3-recomp/releases/latest",
     "source_url": "https://github.com/lialan/vc3-recomp",
     "license": "unknown",
@@ -21687,7 +22120,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/lialan/vc3-recomp",
-    "last_checked": "2026-12-03"
+    "last_checked": "2026-12-04"
   },
   {
     "slug": "vibelight-valley",

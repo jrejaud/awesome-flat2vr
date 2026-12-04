@@ -1,0 +1,32 @@
+name: Cyberpunk 2077 VR (vrport)
+games:
+  - Cyberpunk 2077
+category: mod
+authors:
+  - name: Dariulone
+platform: pcvr
+controls: 6dof
+status: beta
+version: "0.2.5.9"
+version_date: "2026-11-29"
+download_url: https://www.nexusmods.com/cyberpunk2077/mods/30093
+source_url: https://www.nexusmods.com/cyberpunk2077/mods/30093
+license: unknown
+required_files: Cyberpunk 2077 (PC)
+known_bugs: []
+notes: Update v0.2.5.9 adds a one-handed grenade throw option.
+images:
+  - game: Cyberpunk 2077
+    file: images/cyberpunk-2077-vr-vrport/cyberpunk-2077.jpg
+    credit: Cyberpunk 2077 grid by CluckenDip (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/390742
+reviews:
+  - title: Cyberpunk 2077 VR Is Becoming a Masterpiece
+    channel: Gamertag VR
+    url: https://www.youtube.com/watch?v=av6RKmgtFgc
+  - title: Cyberpunk 2077 VR Might Be the Best VR Mod Ever!
+    channel: Beardo Benjo
+    url: https://www.youtube.com/watch?v=eXyy8QSnX4g
+added_by: bot
+discovered_via: https://discord.gg/flat2vr
+last_checked: "2026-12-04"

@@ -8,8 +8,8 @@ authors:
 platform: pcvr
 controls: 6dof
 status: stable
-version: "v1.2"
-version_date: "2026-12-01"
+version: "v1.4"
+version_date: "2026-12-04"
 download_url: https://github.com/CactusVRStudios/KHARVOX-THIEF/releases/latest
 source_url: https://github.com/CactusVRStudios/KHARVOX-THIEF
 license: MIT
@@ -30,4 +30,4 @@ reviews:
     url: https://www.youtube.com/watch?v=m3WWaWn6kDU
 added_by: bot
 discovered_via: https://discord.gg/flat2vr
-last_checked: "2026-12-02"
+last_checked: "2026-12-04"

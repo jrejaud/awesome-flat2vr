@@ -1,0 +1,33 @@
+name: Bendy and the Ink Machine VR
+games:
+  - Bendy and the Ink Machine
+category: mod
+authors:
+  - name: Minibattle
+    url: https://github.com/Minibattle
+platform: pcvr
+controls: 6dof
+status: stable
+version: "1.1"
+version_date: "2026-12-02"
+download_url: https://github.com/Minibattle/Bendy-and-the-Ink-Machine-VR/releases/latest
+source_url: https://github.com/Minibattle/Bendy-and-the-Ink-Machine-VR
+license: unknown
+required_files: Steam version of Bendy and the Ink Machine
+known_bugs: []
+notes: BepInEx-based mod with physical interactions, OpenXR support, and Valve Index and Steam Frame support; other storefronts are untested.
+images:
+  - game: Bendy and the Ink Machine
+    file: images/bendy-and-the-ink-machine-vr/bendy-and-the-ink-machine.png
+    credit: Bendy and the Ink Machine grid by lowpolyjea (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/428760
+reviews:
+  - title: Bendy and the Ink Machine VR | Full Game Walkthrough | No Commentary
+    channel: 99TH VR
+    url: https://www.youtube.com/watch?v=EsnSDiytst8
+  - title: I played Bendy and the Ink Machine in VR
+    channel: Vano
+    url: https://www.youtube.com/watch?v=FjC5Rnk_cOs
+added_by: bot
+discovered_via: https://github.com/Minibattle/Bendy-and-the-Ink-Machine-VR
+last_checked: "2026-12-04"

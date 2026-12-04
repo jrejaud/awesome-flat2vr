@@ -1,0 +1,35 @@
+name: GT4 Revisited
+games:
+  - Gran Turismo 4
+category: source-port
+authors:
+  - name: matt-pulsipher
+    url: https://github.com/matt-pulsipher
+platform: both
+headsets:
+  - Quest
+controls: gamepad
+status: alpha
+version: "v0.1.4"
+version_date: "2026-12-03"
+download_url: https://github.com/matt-pulsipher/GT4-revisited/releases/latest
+source_url: https://github.com/matt-pulsipher/GT4-revisited
+license: MIT
+required_files: Your own Gran Turismo 4 (or GT4 Prologue) disc image, e.g. SCUS-97328, SCES-51719, SCPS-17001, SCKA-30001 or SCPS-15055
+known_bugs: []
+notes: Engine reimplementation built on GT3 Revisited. The whole game runs with gaps, and a video shows a Quest standalone VR mode.
+images:
+  - game: Gran Turismo 4
+    file: images/gt4-revisited/gran-turismo-4.png
+    credit: Gran Turismo 4 grid by PROblem* (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/28181
+reviews:
+  - title: Gran Turismo 4 VR Performance / New Quest Standalone VR mod with Cockpit View and Manual Steering
+    channel: NotAGameAddict
+    url: https://www.youtube.com/watch?v=ibEJ-HSXee8
+  - title: GT4 Revisited 0.1.0 – Gran Turismo 4 on PC, Mac, Android and Quest
+    channel: Matthew Pulsipher
+    url: https://www.youtube.com/watch?v=QYgQLnDJdIw
+added_by: bot
+discovered_via: https://discord.gg/flat2vr
+last_checked: "2026-12-04"
