@@ -1,0 +1,27 @@
+name: Stunt Race FX PC
+games:
+  - Stunt Race FX
+category: source-port
+authors:
+  - name: preseznik
+    url: https://github.com/preseznik
+platform: pcvr
+controls: gamepad
+status: beta
+version: "build-145"
+version_date: "2026-12-01"
+download_url: https://github.com/preseznik/StuntRaceFXPC/releases/latest
+source_url: https://github.com/preseznik/StuntRaceFXPC
+license: unknown
+required_files: Stunt Race FX (USA) (Rev 1) SNES ROM
+known_bugs: []
+notes: Native Windows port with OpenXR VR, LAN multiplayer and three graphics styles; the launcher builds the game locally from your ROM.
+images:
+  - game: Stunt Race FX
+    file: images/stunt-race-fx-pc/stunt-race-fx.png
+    credit: Stunt Race FX grid by ZombiJambi (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/92583
+reviews: []
+added_by: bot
+discovered_via: https://github.com/preseznik/StuntRaceFXPC
+last_checked: "2026-12-05"

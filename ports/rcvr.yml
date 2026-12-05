@@ -10,8 +10,8 @@ headsets:
   - Quest 3
 controls: 6dof
 status: alpha
-version: "v137"
-version_date: "2026-11-30"
+version: "v148"
+version_date: "2026-12-04"
 download_url: https://github.com/Haloexe/RCVR/releases/latest
 source_url: https://github.com/Haloexe/RCVR
 license: MIT
@@ -32,4 +32,4 @@ reviews:
     url: https://www.youtube.com/watch?v=BI3yZtAZC3Q
 added_by: bot
 discovered_via: https://github.com/Haloexe/RCVR
-last_checked: "2026-12-02"
+last_checked: "2026-12-05"

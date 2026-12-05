@@ -1,0 +1,34 @@
+name: PeakVR
+games:
+  - PEAK
+category: mod
+authors:
+  - name: Andrey04o
+    url: https://github.com/Andrey04o
+platform: pcvr
+controls: 6dof
+status: stable
+version: "v2.0.0"
+version_date: "2026-11-19"
+download_url: https://github.com/Andrey04o/PeakVR/releases/latest
+source_url: https://github.com/Andrey04o/PeakVR
+homepage: https://thunderstore.io/c/peak/p/Andrey04o/PeakVR/
+license: GPL-3.0
+required_files: PEAK (Steam) with BepInExPack_PEAK, PEAKlib_Core and PEAKLib_UI installed via a mod manager such as r2modman
+known_bugs: []
+notes: Forked from LCVR; uses Unity OpenXR and adds hand-over-hand climbing in 2.0.0. Tested with PEAK 3.1.0.
+images:
+  - game: PEAK
+    file: images/peakvr/peak.png
+    credit: PEAK grid by r_dsgnd (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/711747
+reviews:
+  - title: Peak is now on VR! + How to install Mod
+    channel: LunchAndVR
+    url: https://www.youtube.com/watch?v=AUKrEF7mNB4
+  - title: They Made PEAK in VR and it's Hilarious...
+    channel: TimelessVR
+    url: https://www.youtube.com/watch?v=vsACfDNoJZg
+added_by: bot
+discovered_via: https://discord.gg/flat2vr
+last_checked: "2026-12-05"

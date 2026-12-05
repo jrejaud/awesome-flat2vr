@@ -8,8 +8,8 @@ authors:
 platform: pcvr
 controls: 6dof
 status: alpha
-version: "v0.1.8"
-version_date: "2026-10-26"
+version: "v0.1.9"
+version_date: "2026-12-05"
 download_url: https://github.com/RimachOfficial/BL2VR-Enhanced/releases/latest
 source_url: https://github.com/RimachOfficial/BL2VR-Enhanced
 license: GPL-3.0
@@ -30,4 +30,4 @@ reviews:
     url: https://www.youtube.com/watch?v=6MS_fT9U7V8
 added_by: bot
 discovered_via: https://github.com/RimachOfficial/BL2VR-Enhanced
-last_checked: "2026-10-28"
+last_checked: "2026-12-05"

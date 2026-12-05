@@ -1,0 +1,39 @@
+name: ue3-vr
+games:
+  - Remember Me
+  - "Enslaved: Odyssey to the West"
+category: mod
+authors:
+  - name: univrsal
+    url: https://github.com/univrsal
+platform: pcvr
+controls: mixed
+status: alpha
+version: "v0.3.0"
+version_date: "2026-11-27"
+download_url: https://github.com/univrsal/ue3-vr/releases/latest
+source_url: https://github.com/univrsal/ue3-vr
+license: Zlib
+required_files: "Own copy of Remember Me or Enslaved: Odyssey to the West (PC)"
+known_bugs:
+  - Only tested in small portions of each game, so bugs may appear in later parts
+notes: DirectInput proxy DLL hooking Unreal Engine 3 view setup, submitting stereo frames to OpenXR (e.g. SteamVR) via DXVK.
+images:
+  - game: Remember Me
+    file: images/ue3-vr/remember-me.png
+    credit: Remember Me grid by Snakerov (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/485046
+  - game: "Enslaved: Odyssey to the West"
+    file: images/ue3-vr/enslaved-odyssey-to-the-west.png
+    credit: "Enslaved: Odyssey to the West grid by EggHead06 (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/727025
+reviews:
+  - title: Remember Me in VR absolutely stunning! With SuperDepth3D and Reshade (HSBS)
+    channel: Bi-Scopic Vision
+    url: https://www.youtube.com/watch?v=n50voFTmZAU
+  - title: Remember Me FINALLY Now in VR! Live VR Mod 1st Gameplay impressions on PS VR2 PC!
+    channel: YouGotColdYogurt
+    url: https://www.youtube.com/watch?v=fM4sg9DeTUM
+added_by: bot
+discovered_via: https://www.youtube.com/watch?v=fM4sg9DeTUM
+last_checked: "2026-12-05"

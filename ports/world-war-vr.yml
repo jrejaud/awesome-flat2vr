@@ -1,0 +1,36 @@
+name: World War VR
+games:
+  - "Call of Duty: World at War"
+category: mod
+authors:
+  - name: jplakon
+    url: https://github.com/jplakon
+platform: pcvr
+controls: 6dof
+status: beta
+version: "v0.4.0-beta.8"
+version_date: "2026-10-28"
+download_url: https://github.com/jplakon/WorldWarVR/releases/latest
+source_url: https://github.com/jplakon/WorldWarVR
+license: GPL-3.0
+required_files: "Own legitimate Call of Duty: World at War 1.7 Windows installation (Steam)"
+known_bugs:
+  - Low FPS and stutter remain open
+  - Local/offline multiplayer is experimental; online multiplayer unsupported
+  - Enemy-grenade throwback is disabled
+notes: OpenXR mod with motion-controller weapons, manual reloads and physical scopes, run through a standalone launcher.
+images:
+  - game: "Call of Duty: World at War"
+    file: images/world-war-vr/call-of-duty-world-at-war.png
+    credit: "Call of Duty: World at War grid by Maxine (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/123098
+reviews:
+  - title: "Call of Duty: World at War - VR Mod with 6DOF Motion Controls & Head Tracking - Meta Quest 3 (PCVR)"
+    channel: FastLawyer
+    url: https://www.youtube.com/watch?v=lXi0ZRygAb0
+  - title: "Call of Duty VR: World at War / COD VR Mod With 6DOF + Download"
+    channel: Press start to begin
+    url: https://www.youtube.com/watch?v=wYCFvNN-7Dk
+added_by: bot
+discovered_via: https://discord.gg/flat2vr
+last_checked: "2026-12-05"

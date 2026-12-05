@@ -1,0 +1,27 @@
+name: PowerWash Simulator PCVR Mod
+games:
+  - PowerWash Simulator
+category: mod
+authors:
+  - name: Minibattle
+    url: https://github.com/Minibattle
+platform: pcvr
+controls: 6dof
+status: stable
+version: "1.0"
+version_date: "2026-12-01"
+download_url: https://github.com/Minibattle/PowerWash-Simulator-PCVR-Mod/releases/latest
+source_url: https://github.com/Minibattle/PowerWash-Simulator-PCVR-Mod
+license: unknown
+required_files: PowerWash Simulator (Steam)
+known_bugs: []
+notes: Adds physical nozzle belt, washer backpack, finger tracking, multiplayer syncing and Steam Frame support; installed via install.cmd.
+images:
+  - game: PowerWash Simulator
+    file: images/powerwash-simulator-pcvr-mod/powerwash-simulator.png
+    credit: PowerWash Simulator grid by halansantos (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/586173
+reviews: []
+added_by: bot
+discovered_via: https://www.youtube.com/watch?v=DDx9Xmmjb_s
+last_checked: "2026-12-05"

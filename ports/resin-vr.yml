@@ -1,0 +1,30 @@
+name: Resin VR
+games:
+  - "Minecraft: Java Edition"
+category: mod
+authors:
+  - name: ResinCoreAI
+    url: https://github.com/ResinCoreAI
+platform: pcvr
+controls: 6dof
+status: stable
+version: "v1.0.0"
+version_date: "2026-12-05"
+download_url: https://github.com/ResinCoreAI/ResinVR/releases/latest
+source_url: https://github.com/ResinCoreAI/ResinVR
+license: LGPL-3.0-only
+required_files: Minecraft Java Edition (1.18.2 to 26.3) with Fabric/Quilt, Forge or NeoForge; ResinCraft Launcher recommended
+known_bugs: []
+notes: Fork of Vivecraft for any SteamVR or OpenXR headset (Quest via Link, Air Link or Virtual Desktop). It starts in VR from the ResinCraft Launcher and cannot be installed together with Vivecraft.
+images:
+  - game: "Minecraft: Java Edition"
+    file: images/resin-vr/minecraft-java-edition.png
+    credit: "Minecraft: Java Edition grid by CheatFreak (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/65746
+reviews:
+  - title: How To Play Minecraft Java Edition in VR
+    channel: ItsAtmos
+    url: https://www.youtube.com/watch?v=35UJFVXvMvk
+added_by: bot
+discovered_via: https://github.com/ResinCoreAI/ResinVR
+last_checked: "2026-12-05"

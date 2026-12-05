@@ -1,0 +1,27 @@
+name: Apple Crumble VR
+games:
+  - Apple Crumble
+category: mod
+authors:
+  - name: King-EJ
+    url: https://github.com/King-EJ
+platform: pcvr
+controls: mixed
+status: alpha
+version: "v0.1.3"
+version_date: "2026-12-04"
+download_url: https://github.com/King-EJ/Apple-Crumble-VR/releases/latest
+source_url: https://github.com/King-EJ/Apple-Crumble-VR
+license: unknown
+required_files: Apple Crumble game install (unzip mod into game folder)
+known_bugs: []
+notes: Uses Astien's OpenXR bridge; only tested with Virtual Desktop XR.
+images:
+  - game: Apple Crumble
+    file: images/apple-crumble-vr/apple-crumble.jpg
+    credit: Apple Crumble store art
+    source_url: https://store.steampowered.com/app/4110770/
+reviews: []
+added_by: bot
+discovered_via: https://github.com/King-EJ/Apple-Crumble-VR
+last_checked: "2026-12-05"

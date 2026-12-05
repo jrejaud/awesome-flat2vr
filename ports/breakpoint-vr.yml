@@ -1,0 +1,32 @@
+name: Breakpoint-VR
+games:
+  - Tom Clancy's Ghost Recon Breakpoint
+category: mod
+authors:
+  - name: CaptainBrannigan
+    url: https://github.com/CaptainBrannigan
+platform: pcvr
+controls: 6dof
+status: alpha
+version: "alpha"
+version_date: "2026-12-05"
+download_url: https://github.com/CaptainBrannigan/Breakpoint-VR/releases/latest
+source_url: https://github.com/CaptainBrannigan/Breakpoint-VR
+license: unknown
+required_files: Ghost Recon Breakpoint (PC) and Steam's 64-bit openvr_api.dll placed in the game directory
+known_bugs:
+  - Only functionality tested, not stress tested
+  - No holster system implemented yet
+notes: Vibe-coded mod with stereo rendering, hand and torso IK, two-handed gun handling and manual reloading; settings via Steam overlay.
+images:
+  - game: Tom Clancy's Ghost Recon Breakpoint
+    file: images/breakpoint-vr/tom-clancy-s-ghost-recon-breakpoint.png
+    credit: Tom Clancy's Ghost Recon Breakpoint grid by r_dsgnd (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/821369
+reviews:
+  - title: BREAKPOINT VR!  LOOKS INSANE! I RTX 4090 ULTRA IMMERSIVE
+    channel: PlainOlAlex LIVE
+    url: https://www.youtube.com/watch?v=UpvGJAPJgZ8
+added_by: bot
+discovered_via: https://github.com/CaptainBrannigan/Breakpoint-VR
+last_checked: "2026-12-05"

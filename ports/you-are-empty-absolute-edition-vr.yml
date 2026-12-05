@@ -1,0 +1,28 @@
+name: "You Are Empty: Absolute Edition VR"
+games:
+  - "You Are Empty: Absolute Edition"
+category: mod
+authors:
+  - name: MonsterDeadWood
+platform: pcvr
+controls: 6dof
+status: alpha
+version: "unversioned"
+version_date: "2026-12-04"
+download_url: https://discordapp.com/channels/747967102895390741/1569714598318313594
+source_url: https://www.youtube.com/watch?v=urkW3oE-vEs
+license: unknown
+required_files: "You Are Empty: Absolute Edition (Steam)"
+known_bugs: []
+images:
+  - game: "You Are Empty: Absolute Edition"
+    file: images/you-are-empty-absolute-edition-vr/you-are-empty-absolute-edition.jpg
+    credit: "You Are Empty: Absolute Edition store art"
+    source_url: https://store.steampowered.com/app/4760480/
+reviews:
+  - title: "You Are Empty: Absolute Edition VR Performance / New VR Mod with 6DOF Motion Controls / PCVR"
+    channel: NotAGameAddict
+    url: https://www.youtube.com/watch?v=urkW3oE-vEs
+added_by: bot
+discovered_via: https://discord.gg/flat2vr
+last_checked: "2026-12-05"
