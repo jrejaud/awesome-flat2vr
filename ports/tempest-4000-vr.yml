@@ -1,0 +1,31 @@
+name: Tempest 4000 VR
+games:
+  - Tempest 4000
+category: mod
+authors:
+  - name: Frogacuda
+    url: https://github.com/Frogacuda
+platform: pcvr
+headsets:
+  - Quest (via Link)
+  - Valve Index
+  - HTC Vive
+controls: mixed
+status: stable
+version: "v1.0.1"
+version_date: "2026-12-05"
+download_url: https://github.com/Frogacuda/Tempest-4000-VR-Mod/releases/latest
+source_url: https://github.com/Frogacuda/Tempest-4000-VR-Mod
+license: MIT
+required_files: Tempest 4000 on Steam (Win10 executable, build 3286015) and SteamVR
+known_bugs: []
+notes: Installer creates a separate VR copy of the game as a non-Steam library entry; supports Xbox controller and VR controllers.
+images:
+  - game: Tempest 4000
+    file: images/tempest-4000-vr/tempest-4000.png
+    credit: Tempest 4000 grid by Luckspeare (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/421126
+reviews: []
+added_by: bot
+discovered_via: https://github.com/Frogacuda/Tempest-4000-VR-Mod
+last_checked: "2026-12-06"

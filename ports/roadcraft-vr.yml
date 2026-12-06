@@ -1,0 +1,35 @@
+name: RoadCraft VR
+games:
+  - RoadCraft
+category: mod
+authors:
+  - name: i2ichardt
+    url: https://github.com/i2ichardt
+platform: pcvr
+headsets:
+  - Quest 3
+controls: 3dof
+status: beta
+version: "v0.5.0"
+version_date: "2026-12-05"
+download_url: https://github.com/i2ichardt/roadcraft-vr/releases/latest
+source_url: https://github.com/i2ichardt/roadcraft-vr
+license: MIT
+required_files: RoadCraft (Steam, Windows)
+known_bugs: []
+notes: Seated head-tracked VR with floating HUD panel for single-player via Quest Link; HUD panel needs RTX 40/50 DLSS Frame Generation.
+images:
+  - game: RoadCraft
+    file: images/roadcraft-vr/roadcraft.png
+    credit: RoadCraft grid by Jay1787 (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/728639
+reviews:
+  - title: "ROADCRAFT #trending Roadcraft in a Virtual Reality World"
+    channel: Kedai Rizki
+    url: https://www.youtube.com/watch?v=ZZ3b94_68JY
+  - title: "ROADCRAFT #trending Roadcraft in a Virtual Reality World IKN Kalimantan"
+    channel: Kedai Rizki
+    url: https://www.youtube.com/watch?v=0Bt4-CHHF-g
+added_by: bot
+discovered_via: https://github.com/i2ichardt/roadcraft-vr
+last_checked: "2026-12-06"

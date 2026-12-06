@@ -10,8 +10,8 @@ headsets:
   - Quest
 controls: gamepad
 status: alpha
-version: "v0.1.4"
-version_date: "2026-12-03"
+version: "v0.1.5"
+version_date: "2026-12-05"
 download_url: https://github.com/matt-pulsipher/GT4-revisited/releases/latest
 source_url: https://github.com/matt-pulsipher/GT4-revisited
 license: MIT
@@ -32,4 +32,4 @@ reviews:
     url: https://www.youtube.com/watch?v=QYgQLnDJdIw
 added_by: bot
 discovered_via: https://discord.gg/flat2vr
-last_checked: "2026-12-04"
+last_checked: "2026-12-06"

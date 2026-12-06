@@ -1,0 +1,33 @@
+name: OptiLord MWR
+games:
+  - "Call of Duty: Modern Warfare Remastered"
+category: mod
+authors:
+  - name: TechnoidVR
+    url: https://github.com/Technoidvr
+platform: pcvr
+controls: 6dof
+status: alpha
+version: "v0.1.0"
+version_date: "2026-12-05"
+download_url: https://github.com/Technoidvr/cod-mw1-remastered-vr-mod-optimisation/releases/latest
+source_url: https://github.com/Technoidvr/cod-mw1-remastered-vr-mod-optimisation
+license: GPL-3.0
+required_files: "Call of Duty: Modern Warfare Remastered (Steam) installation"
+known_bugs: []
+notes: Optimized fork of MWR VR Beta 11 adding render scale, CAS sharpening, dual shoulder holsters and an installer; the client exe stays named overlord.exe.
+images:
+  - game: "Call of Duty: Modern Warfare Remastered"
+    file: images/optilord-mwr/call-of-duty-modern-warfare-remastered.png
+    credit: "Call of Duty: Modern Warfare Remastered grid by Naymarak (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/451254
+reviews:
+  - title: "Call of Duty: Modern Warfare 2 Campaign Remastered VR is Amazing / New VR Mod / 6DOF Motion Control"
+    channel: NotAGameAddict
+    url: https://www.youtube.com/watch?v=rh8HVtGAKaM
+  - title: "Call of Duty: Modern Warfare Remastered (2017) VR Performance / New VR Mod with 6DOF Motion Control"
+    channel: NotAGameAddict
+    url: https://www.youtube.com/watch?v=r5CT26_XvgQ
+added_by: bot
+discovered_via: https://github.com/Technoidvr/cod-mw1-remastered-vr-mod-optimisation
+last_checked: "2026-12-06"

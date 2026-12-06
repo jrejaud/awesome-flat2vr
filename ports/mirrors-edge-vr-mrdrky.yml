@@ -1,0 +1,34 @@
+name: Mirror's Edge VR (MrDRKy)
+games:
+  - Mirror's Edge
+category: mod
+authors:
+  - name: MrDRKy
+platform: pcvr
+headsets:
+  - Quest 3
+controls: 6dof
+status: beta
+version: "unversioned"
+version_date: "2026-11-30"
+download_url: https://unflatvr.com/game/pcvr/mirrors-edge-vr-mrdrky/
+source_url: https://www.youtube.com/watch?v=fQrxWICQ5y4
+license: unknown
+required_files: Mirror's Edge (PC)
+known_bugs: []
+notes: "Full-body parkour: swing arms to run, climb with hands, crouch to slide; tested on Quest 3 over Link."
+images:
+  - game: Mirror's Edge
+    file: images/mirrors-edge-vr-mrdrky/mirror-s-edge.png
+    credit: Mirror's Edge grid by apfelspeier (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/708355
+reviews:
+  - title: Mirror’s Edge VR Is Actually Happening
+    channel: Beardo Benjo
+    url: https://www.youtube.com/watch?v=dl7znQQH18Y
+  - title: Mirror’s Edge VR Is INSANE on a VR Treadmill!
+    channel: "GingasVR "
+    url: https://www.youtube.com/watch?v=VJb9IDdlTuA
+added_by: bot
+discovered_via: https://www.youtube.com/watch?v=fQrxWICQ5y4
+last_checked: "2026-12-06"

@@ -1,0 +1,36 @@
+name: Dirt Town VR
+games:
+  - Dirt Town
+category: mod
+authors:
+  - name: Laffer
+    url: https://github.com/Laffer
+platform: pcvr
+headsets:
+  - Pimax Dream Air
+  - Pico 4
+controls: gamepad
+status: beta
+version: "v0.9.85"
+version_date: "2026-12-05"
+download_url: https://github.com/Laffer/DirtTownVR/releases/latest
+source_url: https://github.com/Laffer/DirtTownVR
+license: unknown
+required_files: Dirt Town (Early Access), Steam version, Direct3D 12
+known_bugs: []
+notes: SDL3 dynamic API shim providing stereo 3D, head tracking, floating menu panel and SimHub motion-rig output via OpenXR/SteamVR.
+images:
+  - game: Dirt Town
+    file: images/dirt-town-vr/dirt-town.jpg
+    credit: Dirt Town store art
+    source_url: https://store.steampowered.com/app/5275590/
+reviews:
+  - title: "Dirt Rally 2.0 VR : Welcome To Brown Town"
+    channel: DriveVR
+    url: https://www.youtube.com/watch?v=Bte8yHz6Ku0
+  - title: Dirt Town Demo - PC VR MOD SBS
+    channel: PanterACFH
+    url: https://www.youtube.com/watch?v=ayVBaSN3nZQ
+added_by: bot
+discovered_via: https://github.com/Laffer/DirtTownVR
+last_checked: "2026-12-06"

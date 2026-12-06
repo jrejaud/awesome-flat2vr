@@ -1,0 +1,37 @@
+name: Mirror's Edge VR (PerpetualPerspective)
+games:
+  - Mirror's Edge
+category: mod
+authors:
+  - name: PerpetualPerspective
+    url: https://github.com/PerpetualPerspective
+platform: pcvr
+headsets:
+  - Quest
+controls: 6dof
+status: alpha
+version: "v0.3.0-alpha"
+version_date: "2026-12-06"
+download_url: https://github.com/PerpetualPerspective/Mirrors-Edge-VR-Mod/releases/latest
+source_url: https://github.com/PerpetualPerspective/Mirrors-Edge-VR-Mod
+license: Apache-2.0
+required_files: A legitimate PC copy of Mirror's Edge (Steam, EA or GOG)
+known_bugs:
+  - Light sources with a glare/flare effect can show up as a visible shape in view (fix in progress)
+  - No sound at game start until you Alt+Tab out of the game and back in
+notes: Fork of letsgosportsteam/mirrors-edge-vr-mod. Tested on Quest over Steam Link; Virtual Desktop, Link/AirLink and other OpenXR runtimes are untested.
+images:
+  - game: Mirror's Edge
+    file: images/mirrors-edge-vr-perpetualperspective/mirror-s-edge.png
+    credit: Mirror's Edge grid by apfelspeier (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/708355
+reviews:
+  - title: Mirror’s Edge VR Is Actually Happening
+    channel: Beardo Benjo
+    url: https://www.youtube.com/watch?v=dl7znQQH18Y
+  - title: Mirror’s Edge VR Is INSANE on a VR Treadmill!
+    channel: "GingasVR "
+    url: https://www.youtube.com/watch?v=VJb9IDdlTuA
+added_by: bot
+discovered_via: https://github.com/PerpetualPerspective/Mirrors-Edge-VR-Mod
+last_checked: "2026-12-06"

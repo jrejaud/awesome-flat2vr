@@ -13,8 +13,8 @@ headsets:
   - Quest 3S
 controls: 6dof
 status: alpha
-version: "v0.1.11"
-version_date: "2026-11-28"
+version: "v0.1.15"
+version_date: "2026-12-05"
 download_url: https://github.com/moistman42069/SilentHill3-Quest-VR/releases/latest
 source_url: https://github.com/moistman42069/SilentHill3-Quest-VR
 license: unknown
@@ -32,4 +32,4 @@ reviews:
     url: https://www.youtube.com/watch?v=w--1J5T6NAM
 added_by: bot
 discovered_via: https://github.com/moistman42069/SilentHill3-Quest-VR
-last_checked: "2026-11-29"
+last_checked: "2026-12-06"

@@ -1,0 +1,32 @@
+name: FF7 The First Soldier VR
+games:
+  - "Final Fantasy VII: The First Soldier"
+category: mod
+authors:
+  - name: p3maker
+    url: https://github.com/p3maker
+platform: standalone
+headsets:
+  - Quest 3
+controls: 6dof
+status: alpha
+version: "0.2.0"
+version_date: "2026-12-05"
+download_url: https://github.com/p3maker/ff7fs-vr/releases/latest
+source_url: https://github.com/p3maker/ff7fs-vr
+homepage: https://sidequestvr.com/app/64925
+license: GPL-3.0-only
+required_files: "Own copy of Final Fantasy VII: The First Soldier v1.0.28 (64-bit): ff7fs-1.0.28-dlc.zip (XAPK + 35 DLC paks) or a NoxPlayer .npbk backup"
+known_bugs:
+  - No online multiplayer over the internet
+  - Post-match rewards (XP, Gil, Moogle Medals, pass stars) are estimates
+notes: Installer builds the game on the headset from the user's own copy and includes a local server replacing the shut-down official services.
+images:
+  - game: "Final Fantasy VII: The First Soldier"
+    file: images/ff7-the-first-soldier-vr/final-fantasy-vii-the-first-soldier.jpg
+    credit: "Final Fantasy VII: The First Soldier grid by plapable (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/746873
+reviews: []
+added_by: bot
+discovered_via: https://sidequestvr.com/app/64925
+last_checked: "2026-12-06"

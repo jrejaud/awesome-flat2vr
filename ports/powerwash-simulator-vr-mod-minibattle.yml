@@ -1,0 +1,29 @@
+name: PowerWash Simulator VR Mod (Minibattle)
+games:
+  - PowerWash Simulator
+category: mod
+authors:
+  - name: Minibattle
+platform: pcvr
+controls: 6dof
+status: stable
+version: "unversioned"
+version_date: "2026-12-01"
+download_url: https://unflatvr.com/game/pcvr/powerwash-simulator-vr-mod-minibattle/
+source_url: https://www.youtube.com/watch?v=vBIQTM-hUws
+license: unknown
+required_files: Steam copy of PowerWash Simulator
+known_bugs: []
+notes: Features hip-belt nozzles, backpack gear swaps, hand-to-head dirt scan, finger tracking and multiplayer sync for modded players.
+images:
+  - game: PowerWash Simulator
+    file: images/powerwash-simulator-vr-mod-minibattle/powerwash-simulator.png
+    credit: PowerWash Simulator grid by halansantos (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/586173
+reviews:
+  - title: PowerWash Simulator VR Mod W. 6DOF Motion Controls + Download
+    channel: Press start to begin
+    url: https://www.youtube.com/watch?v=Aqt_wEi03Ww
+added_by: bot
+discovered_via: https://www.youtube.com/watch?v=vBIQTM-hUws
+last_checked: "2026-12-06"
