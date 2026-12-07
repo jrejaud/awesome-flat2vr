@@ -1,0 +1,33 @@
+name: GOW3VR
+games:
+  - God of War III
+category: mod
+authors:
+  - name: BerZerker96
+    url: https://github.com/BerZerker96
+platform: pcvr
+controls: 6dof
+status: alpha
+version: "v1"
+version_date: "2026-12-06"
+download_url: https://github.com/BerZerker96/God-of-War-III-VR/releases/latest
+source_url: https://github.com/BerZerker96/God-of-War-III-VR
+license: GPL-2.0
+required_files: God of War III (CUSA01623 v01.02) running in SpartanPort windows-v3.2.1-issue1422-test1
+known_bugs: []
+notes: Native stereo (Vulkan multiview) VR layer for the SpartanPort recomp; requires TAA and multisampling off; OpenXR headsets via SteamVR, Quest Link, etc.
+images:
+  - game: God of War III
+    file: images/gow3vr/god-of-war-iii.png
+    credit: God of War III grid by MrWheyne (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/31980
+reviews:
+  - title: God of War VR is Amazing / New VR Mod with 6DOF Motion Controls / Quest 3 + RTX 4080 Super
+    channel: NotAGameAddict
+    url: https://www.youtube.com/watch?v=S3SyMutMFzE
+  - title: God of War Collection VR Performance / New Playstation 3 Emulation VR mod / Quest 3 + RTX 4080 Super
+    channel: NotAGameAddict
+    url: https://www.youtube.com/watch?v=xxnjZ6TBUpA
+added_by: bot
+discovered_via: https://github.com/BerZerker96/God-of-War-III-VR
+last_checked: "2026-12-07"

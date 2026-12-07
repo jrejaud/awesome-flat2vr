@@ -1,0 +1,35 @@
+name: Black VR
+games:
+  - Black
+category: source-port
+authors:
+  - name: Bassquake
+    url: https://github.com/Bassquake
+platform: standalone
+headsets:
+  - Meta Quest
+controls: 6dof
+status: stable
+version: "v1.1"
+version_date: "2026-12-06"
+download_url: https://github.com/Bassquake/Black-VR/releases/latest
+source_url: https://github.com/Bassquake/Black-VR
+license: MIT
+required_files: "Your own copy of original Xbox Black (USA or Europe): .iso or default.xbe with data folders"
+known_bugs: []
+notes: Built on RanggaCasper's unofficial Android port and TGP482's XboxXBE-Recomp; installed via SideQuest.
+images:
+  - game: Black
+    file: images/black-vr/black.png
+    credit: Black grid by Kynd (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/228811
+reviews:
+  - title: "Meta Quest 3 VR: Black Screen? Easy Fixes!"
+    channel: WorldofTech
+    url: https://www.youtube.com/watch?v=yY3feg2xksU
+  - title: (Xbox) Black VR Mod w. 6DOF Motion Controls + Download
+    channel: Press start to begin
+    url: https://www.youtube.com/watch?v=eBFKg-Y8fbo
+added_by: bot
+discovered_via: https://discord.gg/flat2vr
+last_checked: "2026-12-07"

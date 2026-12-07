@@ -1,0 +1,29 @@
+name: Where Winds Meet VR
+games:
+  - Where Winds Meet
+category: mod
+authors:
+  - name: Markmon
+platform: pcvr
+controls: gamepad
+status: alpha
+version: "unversioned"
+version_date: "2026-12-04"
+download_url: https://discordapp.com/channels/747967102895390741/1576521461072531476
+source_url: https://www.youtube.com/watch?v=FYXTjxPUu1Q
+license: unknown
+required_files: Where Winds Meet (PC)
+known_bugs: []
+notes: Test build of a stereo 3D VR mod shown in a video by Notagameaddict; mod is announced in the Flat2VR Discord.
+images:
+  - game: Where Winds Meet
+    file: images/where-winds-meet-vr/where-winds-meet.png
+    credit: Where Winds Meet grid by PeterKing (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/876816
+reviews:
+  - title: Where Winds Meet VR Performance (Test Build) / New Stereo 3D VR Mod / Quest 3 + RTX 4080 Super
+    channel: NotAGameAddict
+    url: https://www.youtube.com/watch?v=FYXTjxPUu1Q
+added_by: bot
+discovered_via: https://discord.gg/flat2vr
+last_checked: "2026-12-07"

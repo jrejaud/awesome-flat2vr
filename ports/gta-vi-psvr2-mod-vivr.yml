@@ -1,0 +1,29 @@
+name: GTA VI PSVR2 Mod (ViVR)
+games:
+  - Grand Theft Auto VI
+category: mod
+authors:
+  - name: Nayr
+    url: https://www.youtube.com/@fpvryan
+platform: pcvr
+headsets:
+  - PSVR2
+controls: mixed
+status: alpha
+version: "unversioned"
+version_date: "2026-12-06"
+download_url: https://www.vivrmod.com/
+source_url: https://www.youtube.com/watch?v=Dq8KEnF-pSY
+license: unknown
+required_files: Grand Theft Auto VI on a jailbroken PS5 or PS5 Pro
+known_bugs: []
+notes: Console mod for PSVR2 on a jailbroken PS5, announced by a release-date trailer. The platform field is set to pcvr as the closest tethered option.
+images:
+  - game: Grand Theft Auto VI
+    file: images/gta-vi-psvr2-mod-vivr/grand-theft-auto-vi.png
+    credit: Grand Theft Auto VI grid by Zodiac95 (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/791834
+reviews: []
+added_by: bot
+discovered_via: https://www.youtube.com/watch?v=Dq8KEnF-pSY
+last_checked: "2026-12-07"

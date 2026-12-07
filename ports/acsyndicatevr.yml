@@ -1,0 +1,30 @@
+name: ACSyndicateVR
+games:
+  - Assassin's Creed Syndicate
+category: mod
+authors:
+  - name: farmerarmor
+    url: https://github.com/farmerarmor
+platform: pcvr
+headsets:
+  - Quest 3
+controls: gamepad
+status: alpha
+version: "v0.1.0"
+version_date: "2026-12-06"
+download_url: https://github.com/farmerarmor/ACSyndicateVR/releases/latest
+source_url: https://github.com/farmerarmor/ACSyndicateVR
+license: LGPL-2.1
+required_files: Assassin's Creed Syndicate (Windows x64 Direct3D 11 build)
+known_bugs:
+  - Final package has not had a fresh headset playthrough
+notes: Experimental native stereo OpenXR mod with head tracking; played with keyboard/mouse or gamepad; developed using Quest Link.
+images:
+  - game: Assassin's Creed Syndicate
+    file: images/acsyndicatevr/assassin-s-creed-syndicate.png
+    credit: Assassin's Creed Syndicate grid by r_dsgnd (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/698442
+reviews: []
+added_by: bot
+discovered_via: https://github.com/farmerarmor/ACSyndicateVR
+last_checked: "2026-12-07"

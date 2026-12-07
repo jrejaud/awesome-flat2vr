@@ -1,0 +1,45 @@
+name: Lambda1VR-PC
+games:
+  - Half-Life
+  - "Half-Life: Blue Shift"
+  - "Half-Life: Opposing Force"
+category: source-port
+authors:
+  - name: ObeseCatLord
+    url: https://github.com/ObeseCatLord
+platform: pcvr
+controls: 6dof
+status: beta
+version: "v1.0.0"
+version_date: "2026-12-06"
+download_url: https://github.com/ObeseCatLord/Lambda1VR-PC/releases/latest
+source_url: https://github.com/ObeseCatLord/Lambda1VR-PC
+license: MIT
+required_files: Half-Life on Steam (Blue Shift and Opposing Force optional), plus SteamVR
+known_bugs:
+  - Companion work for the expanded VR settings menu, hand HUD and touch interactions is still awaiting merge
+  - Tested only on PSVR2 with SteamVR on Arch Linux; physical-headset and Windows checks remain
+notes: Xash3D FWGS OpenXR port reusing Team Beef's Lambda1VR behavior, with a native Linux SteamVR installer.
+images:
+  - game: Half-Life
+    file: images/lambda1vr-pc/half-life.png
+    credit: Half-Life grid by traintrash (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/742534
+  - game: "Half-Life: Blue Shift"
+    file: images/lambda1vr-pc/half-life-blue-shift.png
+    credit: "Half-Life: Blue Shift grid by AleX1282 (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/197818
+  - game: "Half-Life: Opposing Force"
+    file: images/lambda1vr-pc/half-life-opposing-force.png
+    credit: "Half-Life: Opposing Force grid by Maxine (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/183442
+reviews:
+  - title: "Half-Life VR but the AI is Self-Aware (ACT 1: PART 1)"
+    channel: wayneradiotv
+    url: https://www.youtube.com/watch?v=vDUYLDtC5Qw
+  - title: Half-Life 1 VR Kinda Rules
+    channel: ratlobber
+    url: https://www.youtube.com/watch?v=8YVCDrVMKio
+added_by: bot
+discovered_via: https://github.com/ObeseCatLord/Lambda1VR-PC
+last_checked: "2026-12-07"

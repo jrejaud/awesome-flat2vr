@@ -1,0 +1,36 @@
+name: GoTVR
+games:
+  - Ghost of Tsushima DIRECTOR'S CUT
+category: mod
+authors:
+  - name: YouBungy
+    url: https://github.com/YouBungy
+platform: pcvr
+controls: 6dof
+status: alpha
+version: "GoTVRRelease-0.1"
+version_date: "2026-12-06"
+download_url: https://github.com/YouBungy/GhostofTsushimaVR/releases/latest
+source_url: https://github.com/YouBungy/GhostofTsushimaVR
+license: unknown
+required_files: Steam version of Ghost of Tsushima DIRECTOR'S CUT on Windows (run the game once before installing)
+known_bugs:
+  - AFW rendering is noisy and not performant
+  - Depth of field isn't correctly applied in cutscenes
+  - Some cutscene shots aren't properly framed
+  - Finishers on crawling enemies broken
+  - Sword tracking issues during fast attacks
+  - Some missions have VR-specific issues; opening Lord Shimura training fight feels less responsive
+notes: Alpha for single-player only (keep out of Legends); requires an OpenXR runtime such as SteamVR or VDXR.
+images:
+  - game: Ghost of Tsushima DIRECTOR'S CUT
+    file: images/gotvr/ghost-of-tsushima-director-s-cut.png
+    credit: "Ghost of Tsushima: Director's Cut grid by Omega Ridley (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/444015
+reviews:
+  - title: Ghost of Tsushima DIRECTOR'S CUT VR Performance / New VR Mod (by YouBungy) with 6DOF Motion Controls
+    channel: NotAGameAddict
+    url: https://www.youtube.com/watch?v=tqsMxDdu7FY
+added_by: bot
+discovered_via: https://github.com/YouBungy/GhostofTsushimaVR
+last_checked: "2026-12-07"
