@@ -1,0 +1,40 @@
+name: Bully VR
+games:
+  - "Bully: Scholarship Edition"
+category: source-port
+authors:
+  - name: crtx01
+    url: https://github.com/crtx01
+platform: standalone
+headsets:
+  - Quest 3
+  - Quest 3S
+controls: 6dof
+status: alpha
+version: "v0.0.1-r40"
+version_date: "2026-11-24"
+download_url: https://github.com/crtx01/BullyVR/releases/latest
+source_url: https://github.com/crtx01/BullyVR
+homepage: https://questports.vercel.app/ports/bully-vr
+license: unknown
+required_files: "Your own US Wii disc image of Bully: Scholarship Edition (RB7E54)"
+known_bugs:
+  - Full campaign compatibility and crash-free play are not established
+  - Complete LOD/culling and firing/hit-direction validation pending
+  - Many equipment props unavailable through the native inventory route
+notes: Built on a recovered Dolphin-based Quest build (Recovery+ r40); adds tracked hands, gesture punches and VR menus.
+images:
+  - game: "Bully: Scholarship Edition"
+    file: images/bully-vr/bully-scholarship-edition.png
+    credit: "Bully: Scholarship Edition grid by r_dsgnd (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/697226
+reviews:
+  - title: Bully VR with Oculus Quest 2
+    channel: Nitori ch. - Retro VTuber
+    url: https://www.youtube.com/watch?v=-v4363uOxog
+  - title: 🔥 BULLY VR 6DoF | The Rockstar classic comes to life in VIRTUAL REALITY! 🥽
+    channel: VirtualízateVR
+    url: https://www.youtube.com/watch?v=HvTG2WS-X-Q
+added_by: bot
+discovered_via: https://questports.vercel.app/ports/bully-vr
+last_checked: "2026-12-09"

@@ -1,0 +1,30 @@
+name: OpenXvT VR
+games:
+  - "Star Wars: X-Wing vs. TIE Fighter"
+category: source-port
+authors:
+  - name: SgtBilko76
+    url: https://github.com/SgtBilko76
+platform: standalone
+headsets:
+  - Quest 3
+controls: 3dof
+status: beta
+version: "v0.1.1-beta"
+version_date: "2026-10-28"
+download_url: https://github.com/SgtBilko76/OpenXvT-VR/releases/latest
+source_url: https://github.com/SgtBilko76/OpenXvT-VR
+homepage: https://portroyale.online/openxvt.html
+license: GPL-3.0
+required_files: Own copy of STAR WARS X-Wing vs TIE Fighter - Balance of Power Campaigns (Steam), copied to /sdcard/OpenXvT on the headset
+known_bugs: []
+notes: Based on the OpenXvT open-source rebuild; stereo flight with 3D cockpits; menus and cutscenes on a virtual screen.
+images:
+  - game: "Star Wars: X-Wing vs. TIE Fighter"
+    file: images/openxvt-vr/star-wars-x-wing-vs-tie-fighter.jpg
+    credit: "Star Wars: X-Wing vs. TIE Fighter (Wikipedia)"
+    source_url: https://en.wikipedia.org/wiki/Star_Wars%3A_X-Wing_vs._TIE_Fighter
+reviews: []
+added_by: bot
+discovered_via: https://questports.vercel.app/ports/openxvt-vr
+last_checked: "2026-12-09"

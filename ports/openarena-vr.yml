@@ -1,0 +1,33 @@
+name: OpenArena VR
+games:
+  - OpenArena
+category: source-port
+authors:
+  - name: SgtBilko76
+    url: https://github.com/SgtBilko76
+platform: standalone
+headsets:
+  - Quest 2
+  - Quest 3
+  - Quest 3S
+  - Quest Pro
+controls: 6dof
+status: stable
+version: "v1.1.0"
+version_date: "2026-10-25"
+download_url: https://github.com/SgtBilko76/OpenArena-VR/releases/latest
+source_url: https://github.com/SgtBilko76/OpenArena-VR
+homepage: https://portroyale.online/openarena.html
+license: GPL-2.0
+required_files: None; the APK contains all game data.
+known_bugs: []
+notes: Built on Team Beef's ioq3quest; PICO 4 / Neo 3 support is included but untested.
+images:
+  - game: OpenArena
+    file: images/openarena-vr/openarena.png
+    credit: OpenArena grid by cutie0069 (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/193621
+reviews: []
+added_by: bot
+discovered_via: https://questports.vercel.app/ports/openarena-vr
+last_checked: "2026-12-09"

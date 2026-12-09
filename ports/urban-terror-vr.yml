@@ -1,0 +1,34 @@
+name: Urban Terror VR
+games:
+  - Urban Terror
+category: source-port
+authors:
+  - name: SgtBilko76
+    url: https://github.com/SgtBilko76
+platform: standalone
+headsets:
+  - Quest 2
+  - Quest 3
+  - Quest 3S
+  - Quest Pro
+controls: 6dof
+status: stable
+version: "v1.0.2"
+version_date: "2026-11-29"
+download_url: https://github.com/SgtBilko76/UrbanTerror4-VR/releases/latest
+source_url: https://github.com/SgtBilko76/UrbanTerror4-VR
+homepage: https://portroyale.online/urbanterror.html
+license: GPL-2.0
+required_files: None to supply; the app downloads Urban Terror 4.3.4 game data (1.4 GB) from FrozenSand's official server on first start.
+known_bugs:
+  - Servers that require an Urban Terror account login are not supported yet
+notes: Based on Team Beef's ioq3quest; PICO 4 / Neo 3 build is untested.
+images:
+  - game: Urban Terror
+    file: images/urban-terror-vr/urban-terror.png
+    credit: Urban Terror grid by 🐦‍⬛THE CRÖWE★ (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/61161
+reviews: []
+added_by: bot
+discovered_via: https://questports.vercel.app/ports/urbanterror-vr
+last_checked: "2026-12-09"

@@ -1,0 +1,37 @@
+name: VtMB VR [re:Source]
+games:
+  - "Vampire: The Masquerade – Bloodlines"
+category: source-port
+authors:
+  - name: alex.nax
+    url: https://github.com/alex-nax
+platform: both
+headsets:
+  - Quest 3
+  - Quest 3S
+controls: 6dof
+status: beta
+version: "v0.1.3"
+version_date: "2026-11-14"
+download_url: https://github.com/alex-nax/resource/releases/latest
+source_url: https://github.com/alex-nax/resource
+homepage: https://questports.vercel.app/ports/vtmb-resource-vr
+license: unknown
+required_files: "Your own copy of Vampire: The Masquerade - Bloodlines (2004) from Steam or GOG"
+known_bugs: []
+notes: Replacement engine with Quest standalone (v0.1.2) and PC VR (v0.1.3) builds; bundles the Unofficial Patch pack by Wesp5.
+images:
+  - game: "Vampire: The Masquerade – Bloodlines"
+    file: images/vtmb-vr-re-source/vampire-the-masquerade-bloodlines.png
+    credit: "Vampire: The Masquerade - Bloodlines grid by terminal frost (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/633924
+reviews:
+  - title: "Vampire: The Masquerade - Bloodlines (2004) VR Performance / New Meta Quest Standalone Mod with 6DOF"
+    channel: NotAGameAddict
+    url: https://www.youtube.com/watch?v=7ybdeXu4RSQ
+  - title: "[re:Source] Vampire: The Masquerade - Bloodlines VR  Santa Monica Showcase"
+    channel: Alex D
+    url: https://www.youtube.com/watch?v=w3apnK6K4Tc
+added_by: bot
+discovered_via: https://questports.vercel.app/ports/vtmb-resource-vr
+last_checked: "2026-12-09"

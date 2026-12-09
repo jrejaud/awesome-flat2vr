@@ -1,0 +1,35 @@
+name: No Gravity VR
+games:
+  - No Gravity
+category: source-port
+authors:
+  - name: SgtBilko76
+    url: https://github.com/SgtBilko76
+platform: standalone
+headsets:
+  - Quest 3
+controls: mixed
+status: beta
+version: "v0.1.1-beta"
+version_date: "2026-10-26"
+download_url: https://github.com/SgtBilko76/NoGravity-VR/releases/latest
+source_url: https://github.com/SgtBilko76/NoGravity-VR
+homepage: https://portroyale.online/nogravity.html
+license: GPL-3.0
+required_files: None; game data is included in the APK.
+known_bugs:
+  - PICO support is untested
+  - APK is signed with a debug key
+notes: Head-tracked stereo 3D flight with Touch controllers as flight stick; PICO 4/Neo 3 support added in 0.1.1 but untested.
+images:
+  - game: No Gravity
+    file: images/no-gravity-vr/no-gravity.jpg
+    credit: No Gravity (video game) (Wikipedia)
+    source_url: https://en.wikipedia.org/wiki/No_Gravity_(video_game)
+reviews:
+  - title: GRAVITY LAB | VR OCULUS META QUEST 2 | TUTORIAL GAMEPLAY | NO COMMENT
+    channel: EVERYDAY VR Gameplay⁩ ᯅ TOXXUS
+    url: https://www.youtube.com/watch?v=ASjye_VDaC0
+added_by: bot
+discovered_via: https://questports.vercel.app/ports/no-gravity-vr
+last_checked: "2026-12-09"

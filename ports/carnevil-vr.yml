@@ -1,0 +1,37 @@
+name: CarnEvil VR
+games:
+  - CarnEvil
+category: mod
+authors:
+  - name: vr4all-standalone
+    url: https://github.com/vr4all-standalone
+platform: both
+headsets:
+  - Quest 3
+  - Quest 3S
+controls: 6dof
+status: beta
+version: "v0.1.5"
+version_date: "2026-11-03"
+download_url: https://github.com/vr4all-standalone/carnevil-vr/releases/latest
+source_url: https://github.com/vr4all-standalone/carnevil-vr
+homepage: https://questports.vercel.app/ports/carnevil-vr
+license: unknown
+required_files: "Own copy of the CarnEvil v1.0.3 arcade set: carnevil.zip (carnevil1_9.u32, sound102.u95, 486_carnevil.u96) and the matching carnevil.chd. No NAOMI BIOS needed."
+known_bugs: []
+notes: Runs MAME 0.289 with an OpenXR host that rebuilds characters and scenery in stereo; tracked controllers act as lightguns, with Depth 3D scenery and two-player support. Quest and Windows PC VR builds.
+images:
+  - game: CarnEvil
+    file: images/carnevil-vr/carnevil.jpg
+    credit: CarnEvil grid by G-PIMP (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/543991
+reviews:
+  - title: Is the Terror Still Real? CarnEvil VR 25th Anniversary | PC VR game | Quest 2
+    channel: fornix VR
+    url: https://www.youtube.com/watch?v=VTQKJCqjWFE
+  - title: CarnEvil VR Playthrough
+    channel: Davison Games
+    url: https://www.youtube.com/watch?v=b7SwtafEDjE
+added_by: bot
+discovered_via: https://questports.vercel.app/ports/carnevil-vr
+last_checked: "2026-12-09"

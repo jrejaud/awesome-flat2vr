@@ -1,0 +1,30 @@
+name: Wing Commander Saga VR
+games:
+  - "Wing Commander Saga: The Darkest Dawn"
+category: source-port
+authors:
+  - name: SgtBilko76
+    url: https://github.com/SgtBilko76
+platform: standalone
+headsets:
+  - Quest 3
+controls: 3dof
+status: beta
+version: "v0.1.7-beta"
+version_date: "2026-11-05"
+download_url: https://github.com/SgtBilko76/WCSaga-VR/releases/latest
+source_url: https://github.com/SgtBilko76/WCSaga-VR
+homepage: https://questports.vercel.app/ports/wc-saga-vr
+license: unknown
+required_files: None supplied by the user; the app downloads the free Wing Commander Saga 0.9.65 game data (3.6 GB) on first start.
+known_bugs: []
+notes: Built on FreeSpace Open with OpenXR; Quest 3 is the only headset tested.
+images:
+  - game: "Wing Commander Saga: The Darkest Dawn"
+    file: images/wing-commander-saga-vr/wing-commander-saga-the-darkest-dawn.png
+    credit: "Wing Commander Saga: The Darkest Dawn grid by theoutrider (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/504165
+reviews: []
+added_by: bot
+discovered_via: https://questports.vercel.app/ports/wc-saga-vr
+last_checked: "2026-12-09"

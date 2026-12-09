@@ -1,0 +1,29 @@
+name: Wario Land 4 VR
+games:
+  - Wario Land 4
+category: source-port
+authors:
+  - name: mrchrisster
+    url: https://github.com/mrchrisster
+platform: standalone
+headsets:
+  - Quest 3
+controls: 3dof
+status: alpha
+version: "v0.1.0"
+version_date: "2026-11-21"
+download_url: https://github.com/mrchrisster/wario-land-4-vr/releases/latest
+source_url: https://github.com/mrchrisster/wario-land-4-vr
+license: unknown
+required_files: Your own Wario Land 4 (USA, Europe) GBA ROM, SHA-1 b9fe05a8080e124b67bce6a623234ee3b518a2c1
+known_bugs: []
+notes: Static recompilation via gbarecomp that renders each GBA layer on its own stereoscopic depth plane, Virtual Boy style.
+images:
+  - game: Wario Land 4
+    file: images/wario-land-4-vr/wario-land-4.png
+    credit: Wario Land 4 grid by br4wler (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/365626
+reviews: []
+added_by: bot
+discovered_via: https://questports.vercel.app/ports/wario-land-4-vr
+last_checked: "2026-12-09"

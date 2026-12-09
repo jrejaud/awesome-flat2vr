@@ -1,0 +1,32 @@
+name: Little Big Adventure 2 Classic Quest
+games:
+  - Little Big Adventure 2
+category: source-port
+authors:
+  - name: simsas-experiments
+    url: https://github.com/simsas-experiments
+platform: standalone
+headsets:
+  - Quest 2
+  - Quest 3
+  - Quest Pro
+controls: 6dof
+status: alpha
+version: "v0.0.4"
+version_date: "2026-11-09"
+download_url: https://github.com/simsas-experiments/lba2-classic-quest/releases/latest
+source_url: https://github.com/simsas-experiments/lba2-classic-quest
+homepage: https://questports.vercel.app/ports/lba2-vr
+license: GPL-2.0
+required_files: Own copy of LBA2 game data (GOG, Steam or retail CD), the folder containing lba2.hqr
+known_bugs: []
+notes: Developed with AI coding agents; not an official LBALab release; includes first-person IK body and 3D parallax diorama.
+images:
+  - game: Little Big Adventure 2
+    file: images/little-big-adventure-2-classic-quest/little-big-adventure-2.jpg
+    credit: Little Big Adventure 2 store art
+    source_url: https://store.steampowered.com/app/398000/
+reviews: []
+added_by: bot
+discovered_via: https://questports.vercel.app/ports/lba2-vr
+last_checked: "2026-12-09"

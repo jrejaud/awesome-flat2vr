@@ -1,0 +1,37 @@
+name: Wipeout Pure VR
+games:
+  - Wipeout Pure
+category: source-port
+authors:
+  - name: SgtBilko76
+    url: https://github.com/SgtBilko76
+platform: standalone
+headsets:
+  - Quest 3
+  - Quest 3S
+controls: 3dof
+status: beta
+version: "v0.1.0-beta"
+version_date: "2026-10-30"
+download_url: https://github.com/SgtBilko76/WipeoutPure-VR/releases/latest
+source_url: https://github.com/SgtBilko76/WipeoutPure-VR
+homepage: https://portroyale.online/wipeoutpure.html
+license: GPL-2.0
+required_files: Disc image (.iso) of your own Wipeout Pure, US Greatest Hits edition (UCUS-98612, version 2.00)
+known_bugs: []
+notes: Static recompilation (not an emulator) built on pure-recomp; stereo 3D with head tracking, floating HUD, 60 fps shown at 120 Hz; downloads HD texture pack on first start.
+images:
+  - game: Wipeout Pure
+    file: images/wipeout-pure-vr/wipeout-pure.jpg
+    credit: Wipeout Pure grid by SiTWulf (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/813032
+reviews:
+  - title: PSP Wipeout Pure VR Mod w. Stereoscopic 3D + Download (Standalone)
+    channel: Press start to begin
+    url: https://www.youtube.com/watch?v=mFOZDsTrw9s
+  - title: Wipeout Pure VR on Meta Quest and Pico - Gameplay
+    channel: PortRoyale - Free Open Source VR Ports
+    url: https://www.youtube.com/watch?v=-LsKrvphz9k
+added_by: bot
+discovered_via: https://questports.vercel.app/ports/wipeout-pure-vr
+last_checked: "2026-12-09"

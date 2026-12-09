@@ -1,0 +1,38 @@
+name: Virtua Tennis 3 VR
+games:
+  - Virtua Tennis 3
+category: source-port
+authors:
+  - name: mrchrisster
+    url: https://github.com/mrchrisster
+platform: standalone
+headsets:
+  - Quest 3
+  - Quest 3S
+  - Quest Pro
+controls: 6dof
+status: alpha
+version: "v0.2.0"
+version_date: "2026-11-17"
+download_url: https://github.com/mrchrisster/virtuatennis3-vr/releases/latest
+source_url: https://github.com/mrchrisster/virtuatennis3-vr
+license: MIT
+required_files: Your own Virtua Tennis 3 arcade (Lindbergh) game folder (disk0) including lib/libCg.so; the app is built on your own PC.
+known_bugs:
+  - Early, experimental project; some vt3.bin dumps are cut short and leave player model .efo files missing
+notes: Static recompilation of the arcade x86 code via lindberghrecomp; offers Classic big-screen and VR courtside modes.
+images:
+  - game: Virtua Tennis 3
+    file: images/virtua-tennis-3-vr/virtua-tennis-3.png
+    credit: Virtua Tennis 3 grid by traintrash (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/783185
+reviews:
+  - title: Virtua Tennis 3 - (Meta Quest 3) - Standalone VR Gameplay - 2K
+    channel: Pixelacos VR and Pixelacos Gameplays
+    url: https://www.youtube.com/watch?v=2M6V6e2rCy8
+  - title: Virtua Tennis 3 - (Meta Quest 3) - Standalone VR Gameplay - 2K
+    channel: Pixelacos Gameplays and Pixelacos VR
+    url: https://www.youtube.com/watch?v=pasQXr8u5Fo
+added_by: bot
+discovered_via: https://questports.vercel.app/ports/virtuatennis3-vr
+last_checked: "2026-12-09"

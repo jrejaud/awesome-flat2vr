@@ -1,0 +1,33 @@
+name: FreeSpace 2 VR
+games:
+  - FreeSpace 2
+category: source-port
+authors:
+  - name: SgtBilko76
+    url: https://github.com/SgtBilko76
+platform: standalone
+headsets:
+  - Quest 3
+  - Quest 3S
+controls: 3dof
+status: beta
+version: "v0.1.8-beta"
+version_date: "2026-12-01"
+download_url: https://github.com/SgtBilko76/FreeSpace2-VR/releases/latest
+source_url: https://github.com/SgtBilko76/FreeSpace2-VR
+homepage: https://portroyale.online/freespace2.html
+license: unknown
+required_files: Own copy of FreeSpace 2 from GOG or Steam (about 1.8 GB of game files).
+known_bugs:
+  - Flight runs below the headset's refresh rate; menus run at full speed.
+  - Mod downloader (FSNebula) is experimental; downloads, dependencies or mods may fail.
+notes: Built on FreeSpace Open with OpenXR; also targets PICO; includes an experimental FSNebula mod downloader.
+images:
+  - game: FreeSpace 2
+    file: images/freespace-2-vr/freespace-2.jpg
+    credit: Freespace 2 grid by Luckspeare (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/365879
+reviews: []
+added_by: bot
+discovered_via: https://questports.vercel.app/ports/freespace2-vr
+last_checked: "2026-12-09"

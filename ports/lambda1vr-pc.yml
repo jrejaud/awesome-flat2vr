@@ -10,8 +10,8 @@ authors:
 platform: pcvr
 controls: 6dof
 status: beta
-version: "v1.0.0"
-version_date: "2026-12-06"
+version: "v1.1.0"
+version_date: "2026-12-07"
 download_url: https://github.com/ObeseCatLord/Lambda1VR-PC/releases/latest
 source_url: https://github.com/ObeseCatLord/Lambda1VR-PC
 license: MIT
@@ -42,4 +42,4 @@ reviews:
     url: https://www.youtube.com/watch?v=8YVCDrVMKio
 added_by: bot
 discovered_via: https://github.com/ObeseCatLord/Lambda1VR-PC
-last_checked: "2026-12-07"
+last_checked: "2026-12-09"

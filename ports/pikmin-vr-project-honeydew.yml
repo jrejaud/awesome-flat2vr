@@ -1,0 +1,37 @@
+name: Pikmin VR (Project Honeydew)
+games:
+  - Pikmin
+category: source-port
+authors:
+  - name: Project Honeydew
+platform: standalone
+headsets:
+  - Quest 3
+  - Quest 3S
+controls: 6dof
+status: alpha
+version: "v0.3.1"
+version_date: "2026-12-09"
+download_url: https://questports.vercel.app/ports/pikmin-vr
+source_url: https://questports.vercel.app/ports/pikmin-vr
+license: unknown
+required_files: Your own Pikmin (GameCube, USA, Rev 1) disc image as a plain .iso or .gcm
+known_bugs:
+  - Busy scenes run at about 50-55 fps on Quest
+  - Voice chat is not available on Quest yet
+notes: Built on the projectPiki decompilation and the Open Nectar PC port; the Quest build is experimental, with solo and online co-op play.
+images:
+  - game: Pikmin
+    file: images/pikmin-vr-project-honeydew/pikmin.png
+    credit: Pikmin grid by Sho. (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/264095
+reviews:
+  - title: The HORRORS of Pikmin VR get worse
+    channel: Smashing
+    url: https://www.youtube.com/watch?v=YZTfxqh2cp0
+  - title: Pikmin VR Performance / Meta Quest 3 Standalone VR Mod with 6DOF Motion Controls
+    channel: NotAGameAddict
+    url: https://www.youtube.com/watch?v=AsJ8L9qx7MQ
+added_by: bot
+discovered_via: https://questports.vercel.app/ports/pikmin-vr
+last_checked: "2026-12-09"

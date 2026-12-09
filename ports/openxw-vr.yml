@@ -1,0 +1,37 @@
+name: OpenXW VR
+games:
+  - "Star Wars: X-Wing"
+category: source-port
+authors:
+  - name: SgtBilko76
+    url: https://github.com/SgtBilko76
+platform: standalone
+headsets:
+  - Quest 3
+  - Quest 2
+controls: mixed
+status: beta
+version: "v0.1.3-beta"
+version_date: "2026-10-28"
+download_url: https://github.com/SgtBilko76/OpenXW-VR/releases/latest
+source_url: https://github.com/SgtBilko76/OpenXW-VR
+homepage: https://portroyale.online/openxw.html
+license: unknown
+required_files: "Own copy of Star Wars: X-Wing Special Edition (Steam/GOG); copy collectors_cd and remastered folders to /sdcard/OpenXW/"
+known_bugs: []
+notes: Built on the OpenXW open-source rebuild; head-tracked stereo flight with X-Wing Revival 3D cockpits and Touch controls; also targets PICO.
+images:
+  - game: "Star Wars: X-Wing"
+    file: images/openxw-vr/star-wars-x-wing.jpg
+    credit: "Star Wars: X-Wing (video game) (Wikipedia)"
+    source_url: https://en.wikipedia.org/wiki/Star_Wars%3A_X-Wing_(video_game)
+reviews:
+  - title: STAR WARS - X-Wing Alliance VR Performance / New Meta Quest Standalone VR Mod / How to Install
+    channel: NotAGameAddict
+    url: https://www.youtube.com/watch?v=9T56MfARjYY
+  - title: I FLEW AN X-WING IN STANDALONE VR… THIS STAR WARS MOD IS INSANE! 🚀🔥
+    channel: OG VR GAMER OFFICIAL
+    url: https://www.youtube.com/watch?v=A4h-gAPXfO4
+added_by: bot
+discovered_via: https://questports.vercel.app/ports/openxw-vr
+last_checked: "2026-12-09"

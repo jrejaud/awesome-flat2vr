@@ -1,0 +1,36 @@
+name: Lunacid VR
+games:
+  - Lunacid
+category: mod
+authors:
+  - name: felipevc13
+    url: https://github.com/felipevc13
+platform: standalone
+headsets:
+  - Quest 3
+  - Quest 3S
+controls: 6dof
+status: alpha
+version: "v1.0"
+version_date: "2026-12-09"
+download_url: https://github.com/felipevc13/lunacid-vr
+source_url: https://github.com/felipevc13/lunacid-vr
+license: unknown
+required_files: Own copy of Lunacid on Steam (downloaded via SteamCMD and built locally; Unity 6000.0.85f1 with Android module required)
+known_bugs: []
+notes: No APK is distributed; a setup script builds the port on the user's PC from their own Steam copy and installs it to the Quest.
+images:
+  - game: Lunacid
+    file: images/lunacid-vr/lunacid.jpg
+    credit: Lunacid grid by badblokebob (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/849352
+reviews:
+  - title: Lunacid VR Mod Beta Video
+    channel: Gelatinous Tesseract
+    url: https://www.youtube.com/watch?v=XuudAFJJnKw
+  - title: Lunacid VR - Part 1
+    channel: Eremite_E
+    url: https://www.youtube.com/watch?v=ZH_rlknZaBk
+added_by: bot
+discovered_via: https://questports.vercel.app/ports/lunacid-vr
+last_checked: "2026-12-09"

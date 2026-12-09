@@ -10,8 +10,8 @@ headsets:
   - PS VR2
 controls: 6dof
 status: beta
-version: "v0.4.1"
-version_date: "2026-12-02"
+version: "v0.5.0"
+version_date: "2026-12-08"
 download_url: https://github.com/NathanKneT/SulfurSanctumVR/releases/latest
 source_url: https://github.com/NathanKneT/SulfurSanctumVR
 license: MIT
@@ -34,4 +34,4 @@ reviews:
     url: https://www.youtube.com/watch?v=-JyVrOtpL3s
 added_by: bot
 discovered_via: https://github.com/NathanKneT/SulfurSanctumVR
-last_checked: "2026-12-03"
+last_checked: "2026-12-09"

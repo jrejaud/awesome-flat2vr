@@ -8,7 +8,7 @@ authors:
 platform: pcvr
 controls: 6dof
 status: alpha
-version: "v0.2.1-alpha"
+version: "v0.2.2-alpha"
 version_date: "2026-12-07"
 download_url: https://github.com/Mortygotvr/deadspace-vr/releases/latest
 source_url: https://github.com/Mortygotvr/deadspace-vr
@@ -35,4 +35,4 @@ reviews:
     url: https://www.youtube.com/watch?v=lvCuaE87zS0
 added_by: bot
 discovered_via: https://github.com/Mortygotvr/deadspace-vr
-last_checked: "2026-12-07"
+last_checked: "2026-12-09"

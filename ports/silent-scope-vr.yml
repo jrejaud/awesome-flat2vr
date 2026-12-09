@@ -1,0 +1,37 @@
+name: Silent Scope VR
+games:
+  - Silent Scope
+category: source-port
+authors:
+  - name: vr4all-standalone
+    url: https://github.com/vr4all-standalone
+platform: standalone
+headsets:
+  - Quest 3
+  - Quest 3S
+controls: 6dof
+status: alpha
+version: "v0.0.71"
+version_date: "2026-11-27"
+download_url: https://github.com/vr4all-standalone/silent-scope-vr/releases/latest
+source_url: https://github.com/vr4all-standalone/silent-scope-vr
+license: GPL-2.0
+required_files: Your own Silent Scope (USA) Dreamcast disc files (CUE and three BIN tracks)
+known_bugs:
+  - Full physical-headset playthrough of the latest build and every end-of-round screen not yet verified; brief flat frames can appear during loading
+notes: VR build of the Flycast engine with a tracked sniper rifle and live scope view.
+images:
+  - game: Silent Scope
+    file: images/silent-scope-vr/silent-scope.png
+    credit: Silent Scope grid by TheRedMenace (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/348944
+reviews:
+  - title: Silent Scope VR! First test.
+    channel: GT Computers
+    url: https://www.youtube.com/watch?v=DKjk6bJvDD4
+  - title: 1999 Silent Scope VR Mod w. 6DOF Motion Controls + Download
+    channel: Press start to begin
+    url: https://www.youtube.com/watch?v=xxsfAzJSO74
+added_by: bot
+discovered_via: https://questports.vercel.app/ports/silent-scope-vr
+last_checked: "2026-12-09"

@@ -1,0 +1,37 @@
+name: Outlaws VR
+games:
+  - Outlaws
+category: source-port
+authors:
+  - name: outlawshub-arch
+    url: https://github.com/outlawshub-arch
+platform: both
+headsets:
+  - Quest 2
+  - Quest 3
+  - Quest 3S
+controls: 6dof
+status: beta
+version: "v0.96"
+version_date: "2026-11-08"
+download_url: https://github.com/outlawshub-arch/OutlawsVR/releases/latest
+source_url: https://github.com/outlawshub-arch/OutlawsVR
+license: MIT
+required_files: Outlaws Remastered (Steam or GOG) installed on a Windows PC
+known_bugs: []
+notes: New Unreal Engine 5.1 engine that builds levels from the player's Outlaws Remastered install; includes co-op and multiplayer.
+images:
+  - game: Outlaws
+    file: images/outlaws-vr/outlaws.jpg
+    credit: Outlaws (1997 video game) (Wikipedia)
+    source_url: https://en.wikipedia.org/wiki/Outlaws_(1997_video_game)
+reviews:
+  - title: The Most Evil Outlaws in VR…
+    channel: Downloadable Content
+    url: https://www.youtube.com/watch?v=Yia_kkDH9fo
+  - title: Star Wars Outlaws is Way Better in VR!
+    channel: ReaperzVR
+    url: https://www.youtube.com/watch?v=tOv5RlTEx9k
+added_by: bot
+discovered_via: https://questports.vercel.app/ports/outlaws-vr
+last_checked: "2026-12-09"

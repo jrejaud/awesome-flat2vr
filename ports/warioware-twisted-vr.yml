@@ -1,0 +1,30 @@
+name: "WarioWare: Twisted! VR"
+games:
+  - "WarioWare: Twisted!"
+category: source-port
+authors:
+  - name: mrchrisster
+    url: https://github.com/mrchrisster
+platform: standalone
+headsets:
+  - Quest 3
+  - Quest 3S
+controls: 6dof
+status: beta
+version: "v0.2.0-quest"
+version_date: "2026-11-20"
+download_url: https://github.com/mrchrisster/WarioWareTwistedRecomp/releases/latest
+source_url: https://github.com/mrchrisster/WarioWareTwistedRecomp
+license: unknown
+required_files: Your own WarioWare - Twisted! (USA).gba ROM (16 MiB, SHA-1 f0102d0d6f7596fe853d5d0a94682718278e083a); no BIOS needed on Quest
+known_bugs: []
+notes: Fork of mstan/WarioWareTwistedRecomp; static recompilation with wrist-twist gyro and 5-plane 3D layered depth.
+images:
+  - game: "WarioWare: Twisted!"
+    file: images/warioware-twisted-vr/warioware-twisted.png
+    credit: "WarioWare: Twisted! grid by algernon109 (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/877257
+reviews: []
+added_by: bot
+discovered_via: https://questports.vercel.app/ports/warioware-twisted-vr
+last_checked: "2026-12-09"
