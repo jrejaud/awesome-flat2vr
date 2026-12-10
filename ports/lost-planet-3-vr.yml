@@ -1,0 +1,34 @@
+name: Lost Planet 3 VR
+games:
+  - Lost Planet 3
+category: mod
+authors:
+  - name: BenjaminDotzauert
+    url: https://github.com/BenjaminDotzauert
+platform: pcvr
+headsets:
+  - Quest 3
+controls: 6dof
+status: beta
+version: "v0.9"
+version_date: "2026-12-09"
+download_url: https://github.com/BenjaminDotzauert/lost-planet-3-vr/releases/latest
+source_url: https://github.com/BenjaminDotzauert/lost-planet-3-vr
+homepage: https://benjamindotzauert.github.io/lost-planet-3-vr/
+license: MIT
+required_files: Original Lost Planet 3 (Steam version, App 226720)
+known_bugs:
+  - Some scenes may still show issues
+notes: Real stereo 3D, seated play with motion controllers; Rig mech playable; tested on Quest 3 via Virtual Desktop.
+images:
+  - game: Lost Planet 3
+    file: images/lost-planet-3-vr/lost-planet-3.png
+    credit: Lost Planet 3 grid by TheWaslijn (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/483596
+reviews:
+  - title: Lost Planet 3 3D VR video 3D SBS 2 google cardboard
+    channel: 3D VR TV PC Games Videos
+    url: https://www.youtube.com/watch?v=U7yQCdeuST8
+added_by: bot
+discovered_via: https://github.com/BenjaminDotzauert/lost-planet-3-vr
+last_checked: "2026-12-10"

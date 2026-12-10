@@ -10,8 +10,8 @@ headsets:
   - Quest
 controls: 6dof
 status: alpha
-version: "v0.3.0-alpha"
-version_date: "2026-12-06"
+version: "v0.4.0-alpha"
+version_date: "2026-12-10"
 download_url: https://github.com/PerpetualPerspective/Mirrors-Edge-VR-Mod/releases/latest
 source_url: https://github.com/PerpetualPerspective/Mirrors-Edge-VR-Mod
 license: Apache-2.0
@@ -34,4 +34,4 @@ reviews:
     url: https://www.youtube.com/watch?v=VJb9IDdlTuA
 added_by: bot
 discovered_via: https://github.com/PerpetualPerspective/Mirrors-Edge-VR-Mod
-last_checked: "2026-12-06"
+last_checked: "2026-12-10"

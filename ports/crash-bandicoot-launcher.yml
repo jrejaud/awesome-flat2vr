@@ -1,0 +1,37 @@
+name: Crash Bandicoot Launcher
+games:
+  - Crash Bandicoot
+category: source-port
+authors:
+  - name: SgtBilko76
+    url: https://github.com/SgtBilko76
+platform: standalone
+headsets:
+  - Quest 3
+  - Quest 3S
+controls: gamepad
+status: beta
+version: "v2.0.0-beta.1"
+version_date: "2026-09-27"
+download_url: https://github.com/SgtBilko76/CrashBandicoot-Launcher/releases/latest
+source_url: https://github.com/SgtBilko76/CrashBandicoot-Launcher
+homepage: https://portroyale.online/crash-bandicoot.html
+license: MIT
+required_files: Own dump of Crash Bandicoot NTSC-U (SCUS-94900) as .chd or .cue + .bin
+known_bugs: []
+notes: Built on RecompOne static PS1 recompilation; stereo 3D on a curved virtual screen with Touch controller or gamepad input.
+images:
+  - game: Crash Bandicoot
+    file: images/crash-bandicoot-launcher/crash-bandicoot.png
+    credit: Crash Bandicoot grid by Twins1105 (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/659839
+reviews:
+  - title: Ven VR Adventure Oculus Quest Gameplay & Review. Crash Bandicoot Platformer In Virtual Reality!
+    channel: VR Reviews
+    url: https://www.youtube.com/watch?v=rnSjsKwVMa8
+  - title: Crash Bandicoot in VR. Quest PCVR Setup.
+    channel: "Mick  Manchester. "
+    url: https://www.youtube.com/watch?v=H-vc-F1F5S0
+added_by: bot
+discovered_via: https://questports.vercel.app/ports/crash-bandicoot-launcher
+last_checked: "2026-12-10"

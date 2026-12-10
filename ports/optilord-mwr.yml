@@ -8,8 +8,8 @@ authors:
 platform: pcvr
 controls: 6dof
 status: alpha
-version: "v0.1.0"
-version_date: "2026-12-05"
+version: "v0.2.0"
+version_date: "2026-12-09"
 download_url: https://github.com/Technoidvr/cod-mw1-remastered-vr-mod-optimisation/releases/latest
 source_url: https://github.com/Technoidvr/cod-mw1-remastered-vr-mod-optimisation
 license: GPL-3.0
@@ -30,4 +30,4 @@ reviews:
     url: https://www.youtube.com/watch?v=r5CT26_XvgQ
 added_by: bot
 discovered_via: https://github.com/Technoidvr/cod-mw1-remastered-vr-mod-optimisation
-last_checked: "2026-12-06"
+last_checked: "2026-12-10"

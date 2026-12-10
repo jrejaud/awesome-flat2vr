@@ -8,8 +8,8 @@ authors:
 platform: pcvr
 controls: mixed
 status: alpha
-version: "v0.1.20"
-version_date: "2026-12-04"
+version: "v0.1.22"
+version_date: "2026-12-10"
 download_url: https://github.com/criminalvictory/Battlefield-3-VR-The-Great-Destroyer/releases/latest
 source_url: https://github.com/criminalvictory/Battlefield-3-VR-The-Great-Destroyer
 license: unknown
@@ -33,4 +33,4 @@ reviews:
     url: https://www.youtube.com/watch?v=G24qFAHG5xw
 added_by: bot
 discovered_via: https://github.com/criminalvictory/Battlefield-3-VR-The-Great-Destroyer
-last_checked: "2026-12-04"
+last_checked: "2026-12-10"

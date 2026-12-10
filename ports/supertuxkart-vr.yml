@@ -1,0 +1,31 @@
+name: SuperTuxKart VR
+games:
+  - SuperTuxKart
+category: source-port
+authors:
+  - name: SgtBilko76
+    url: https://github.com/SgtBilko76
+platform: standalone
+headsets:
+  - Quest 3
+  - Quest 3S
+controls: 3dof
+status: beta
+version: "v1.0.1"
+version_date: "2026-10-11"
+download_url: https://github.com/SgtBilko76/SuperTuxKart-VR/releases/latest
+source_url: https://github.com/SgtBilko76/SuperTuxKart-VR
+homepage: https://portroyale.online/supertuxkart.html
+license: unknown
+required_files: None; the full game is inside the APK (about 700 MB).
+known_bugs: []
+notes: Native OpenXR app with per-eye stereo rendering and head tracking; menus appear on a floating screen.
+images:
+  - game: SuperTuxKart
+    file: images/supertuxkart-vr/supertuxkart.jpg
+    credit: SuperTuxKart grid by .kiki (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/297304
+reviews: []
+added_by: bot
+discovered_via: https://questports.vercel.app/ports/supertuxkart-vr
+last_checked: "2026-12-10"

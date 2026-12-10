@@ -1,0 +1,30 @@
+name: Bugdom VR
+games:
+  - Bugdom
+category: source-port
+authors:
+  - name: SgtBilko76
+    url: https://github.com/SgtBilko76
+platform: standalone
+headsets:
+  - Quest 3
+controls: 6dof
+status: beta
+version: "v1.3.5-vr-beta1"
+version_date: "2026-10-01"
+download_url: https://github.com/SgtBilko76/Bugdom/releases/latest
+source_url: https://github.com/SgtBilko76/Bugdom
+homepage: https://questports.vercel.app/ports/bugdom-vr
+license: CC-BY-NC-SA-4.0
+required_files: None; game assets are bundled in the APK.
+known_bugs: []
+notes: Based on jorio/Bugdom with an OpenXR backend; game assets are bundled in the APK. Only Quest 3 has been tested.
+images:
+  - game: Bugdom
+    file: images/bugdom-vr/bugdom.png
+    credit: Bugdom grid by CorporalPig22 (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/144273
+reviews: []
+added_by: bot
+discovered_via: https://questports.vercel.app/ports/bugdom-vr
+last_checked: "2026-12-10"

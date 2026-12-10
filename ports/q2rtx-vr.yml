@@ -8,8 +8,8 @@ authors:
 platform: pcvr
 controls: 6dof
 status: beta
-version: "v0.8.4"
-version_date: "2026-11-16"
+version: "v0.8.5"
+version_date: "2026-12-09"
 download_url: https://github.com/Togorian/Q2RTX-VR/releases/latest
 source_url: https://github.com/Togorian/Q2RTX-VR
 license: GPL-2.0-only
@@ -24,4 +24,4 @@ images:
 reviews: []
 added_by: bot
 discovered_via: https://github.com/Togorian/Q2RTX-VR
-last_checked: "2026-11-20"
+last_checked: "2026-12-10"

@@ -1627,8 +1627,8 @@
     "platform": "pcvr",
     "controls": "mixed",
     "status": "alpha",
-    "version": "v0.1.20",
-    "version_date": "2026-12-04",
+    "version": "v0.1.22",
+    "version_date": "2026-12-10",
     "download_url": "https://github.com/criminalvictory/Battlefield-3-VR-The-Great-Destroyer/releases/latest",
     "source_url": "https://github.com/criminalvictory/Battlefield-3-VR-The-Great-Destroyer",
     "license": "unknown",
@@ -1661,7 +1661,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/criminalvictory/Battlefield-3-VR-The-Great-Destroyer",
-    "last_checked": "2026-12-04"
+    "last_checked": "2026-12-10"
   },
   {
     "slug": "bc2vr",
@@ -1679,8 +1679,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "alpha",
-    "version": "v0.1.186",
-    "version_date": "2026-12-09",
+    "version": "v0.1.188",
+    "version_date": "2026-12-10",
     "download_url": "https://github.com/justiceofrip/BC2VR/releases/latest",
     "source_url": "https://github.com/justiceofrip/BC2VR",
     "license": "unknown",
@@ -1713,7 +1713,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/justiceofrip/BC2VR",
-    "last_checked": "2026-12-09"
+    "last_checked": "2026-12-10"
   },
   {
     "slug": "beat-for-speed-vr",
@@ -3032,8 +3032,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "alpha",
-    "version": "alpha-1",
-    "version_date": "2026-12-07",
+    "version": "alpha-2",
+    "version_date": "2026-12-09",
     "download_url": "https://github.com/CaptainBrannigan/Breakpoint-VR/releases/latest",
     "source_url": "https://github.com/CaptainBrannigan/Breakpoint-VR",
     "license": "unknown",
@@ -3060,7 +3060,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/CaptainBrannigan/Breakpoint-VR",
-    "last_checked": "2026-12-09"
+    "last_checked": "2026-12-10"
   },
   {
     "slug": "brick-buddies-vr",
@@ -3200,6 +3200,88 @@
     "added_by": "bot",
     "discovered_via": "https://github.com/KMielnik/Buckshot-Roulette-VR-Mod",
     "last_checked": "2026-11-07"
+  },
+  {
+    "slug": "bugdom-2-vr",
+    "name": "Bugdom 2 VR",
+    "games": [
+      "Bugdom 2"
+    ],
+    "category": "source-port",
+    "authors": [
+      {
+        "name": "SgtBilko76",
+        "url": "https://github.com/SgtBilko76"
+      }
+    ],
+    "platform": "standalone",
+    "headsets": [
+      "Quest 3"
+    ],
+    "controls": "gamepad",
+    "status": "beta",
+    "version": "v4.0.1-vr-beta1",
+    "version_date": "2026-10-01",
+    "download_url": "https://github.com/SgtBilko76/Bugdom2/releases/latest",
+    "source_url": "https://github.com/SgtBilko76/Bugdom2",
+    "homepage": "https://portroyale.online/bugdom2.html",
+    "license": "CC-BY-NC-SA-4.0",
+    "required_files": "None; game data is bundled in the APK.",
+    "known_bugs": [],
+    "notes": "Based on jorio/Bugdom2; sideload APK, stereo 3D with head tracking and thumbstick/button controls.",
+    "images": [
+      {
+        "game": "Bugdom 2",
+        "file": "images/bugdom-2-vr/bugdom-2.jpg",
+        "credit": "Bugdom 2 grid by Niejcas (SteamGridDB)",
+        "source_url": "https://www.steamgriddb.com/grid/290698"
+      }
+    ],
+    "reviews": [],
+    "added_by": "bot",
+    "discovered_via": "https://questports.vercel.app/ports/bugdom-2-vr",
+    "last_checked": "2026-12-10"
+  },
+  {
+    "slug": "bugdom-vr",
+    "name": "Bugdom VR",
+    "games": [
+      "Bugdom"
+    ],
+    "category": "source-port",
+    "authors": [
+      {
+        "name": "SgtBilko76",
+        "url": "https://github.com/SgtBilko76"
+      }
+    ],
+    "platform": "standalone",
+    "headsets": [
+      "Quest 3"
+    ],
+    "controls": "6dof",
+    "status": "beta",
+    "version": "v1.3.5-vr-beta1",
+    "version_date": "2026-10-01",
+    "download_url": "https://github.com/SgtBilko76/Bugdom/releases/latest",
+    "source_url": "https://github.com/SgtBilko76/Bugdom",
+    "homepage": "https://questports.vercel.app/ports/bugdom-vr",
+    "license": "CC-BY-NC-SA-4.0",
+    "required_files": "None; game assets are bundled in the APK.",
+    "known_bugs": [],
+    "notes": "Based on jorio/Bugdom with an OpenXR backend; game assets are bundled in the APK. Only Quest 3 has been tested.",
+    "images": [
+      {
+        "game": "Bugdom",
+        "file": "images/bugdom-vr/bugdom.png",
+        "credit": "Bugdom grid by CorporalPig22 (SteamGridDB)",
+        "source_url": "https://www.steamgriddb.com/grid/144273"
+      }
+    ],
+    "reviews": [],
+    "added_by": "bot",
+    "discovered_via": "https://questports.vercel.app/ports/bugdom-vr",
+    "last_checked": "2026-12-10"
   },
   {
     "slug": "bully-vr",
@@ -3988,6 +4070,59 @@
     "last_checked": "2026-10-09"
   },
   {
+    "slug": "crash-bandicoot-launcher",
+    "name": "Crash Bandicoot Launcher",
+    "games": [
+      "Crash Bandicoot"
+    ],
+    "category": "source-port",
+    "authors": [
+      {
+        "name": "SgtBilko76",
+        "url": "https://github.com/SgtBilko76"
+      }
+    ],
+    "platform": "standalone",
+    "headsets": [
+      "Quest 3",
+      "Quest 3S"
+    ],
+    "controls": "gamepad",
+    "status": "beta",
+    "version": "v2.0.0-beta.1",
+    "version_date": "2026-09-27",
+    "download_url": "https://github.com/SgtBilko76/CrashBandicoot-Launcher/releases/latest",
+    "source_url": "https://github.com/SgtBilko76/CrashBandicoot-Launcher",
+    "homepage": "https://portroyale.online/crash-bandicoot.html",
+    "license": "MIT",
+    "required_files": "Own dump of Crash Bandicoot NTSC-U (SCUS-94900) as .chd or .cue + .bin",
+    "known_bugs": [],
+    "notes": "Built on RecompOne static PS1 recompilation; stereo 3D on a curved virtual screen with Touch controller or gamepad input.",
+    "images": [
+      {
+        "game": "Crash Bandicoot",
+        "file": "images/crash-bandicoot-launcher/crash-bandicoot.png",
+        "credit": "Crash Bandicoot grid by Twins1105 (SteamGridDB)",
+        "source_url": "https://www.steamgriddb.com/grid/659839"
+      }
+    ],
+    "reviews": [
+      {
+        "title": "Ven VR Adventure Oculus Quest Gameplay & Review. Crash Bandicoot Platformer In Virtual Reality!",
+        "channel": "VR Reviews",
+        "url": "https://www.youtube.com/watch?v=rnSjsKwVMa8"
+      },
+      {
+        "title": "Crash Bandicoot in VR. Quest PCVR Setup.",
+        "channel": "Mick  Manchester. ",
+        "url": "https://www.youtube.com/watch?v=H-vc-F1F5S0"
+      }
+    ],
+    "added_by": "bot",
+    "discovered_via": "https://questports.vercel.app/ports/crash-bandicoot-launcher",
+    "last_checked": "2026-12-10"
+  },
+  {
     "slug": "crazy-taxi-vr-standalone",
     "name": "Crazy Taxi VR Standalone",
     "games": [
@@ -4602,6 +4737,63 @@
     "added_by": "bot",
     "discovered_via": "https://github.com/natpoh/diablo2-vr-port",
     "last_checked": "2026-12-09"
+  },
+  {
+    "slug": "daggerfall-unity-vr-quest-3",
+    "name": "Daggerfall Unity VR (Quest 3)",
+    "games": [
+      "The Elder Scrolls II: Daggerfall"
+    ],
+    "category": "source-port",
+    "authors": [
+      {
+        "name": "rwcrosk-arch",
+        "url": "https://github.com/rwcrosk-arch"
+      }
+    ],
+    "platform": "standalone",
+    "headsets": [
+      "Quest 3",
+      "Quest 3S"
+    ],
+    "controls": "6dof",
+    "status": "beta",
+    "version": "v0.1.0-beta3",
+    "version_date": "2026-10-02",
+    "download_url": "https://github.com/rwcrosk-arch/dfu-quest3/releases/latest",
+    "source_url": "https://github.com/rwcrosk-arch/dfu-quest3",
+    "homepage": "https://questports.vercel.app/ports/daggerfall-unity-vr",
+    "license": "MIT",
+    "required_files": "Classic DOS Daggerfall data (arena2 folder, ~500 MB) from your own copy (free on Steam, also on GOG)",
+    "known_bugs": [
+      "Antialiasing must stay off (AntialiasingMethod=0) or stereo breaks under OpenXR multi-pass",
+      "Start-menu background can show a faint mirror-like reflection (cosmetic)",
+      "Performance not yet tuned; dips in dense areas"
+    ],
+    "notes": "Real Daggerfall Unity engine compiled for Android ARM64 with OpenXR; beta 3 adds true dual wield and shield guard.",
+    "images": [
+      {
+        "game": "The Elder Scrolls II: Daggerfall",
+        "file": "images/daggerfall-unity-vr-quest-3/the-elder-scrolls-ii-daggerfall.png",
+        "credit": "The Elder Scrolls II: Daggerfall grid by tscar (SteamGridDB)",
+        "source_url": "https://www.steamgriddb.com/grid/145058"
+      }
+    ],
+    "reviews": [
+      {
+        "title": "My Daggerfall Unity VR mod is finally out in early access! | Unedited gameplay footage",
+        "channel": "LokiusV",
+        "url": "https://www.youtube.com/watch?v=kssQ8SPzNMM"
+      },
+      {
+        "title": "From Daggerfall to Daggerfall Unity VR",
+        "channel": "Michelangelo Draconis",
+        "url": "https://www.youtube.com/watch?v=HV1DEM4dhDo"
+      }
+    ],
+    "added_by": "bot",
+    "discovered_via": "https://questports.vercel.app/ports/daggerfall-unity-vr",
+    "last_checked": "2026-12-10"
   },
   {
     "slug": "darkprojectvr",
@@ -6475,8 +6667,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "beta",
-    "version": "EnshroudedVR-0.9.33",
-    "version_date": "2026-12-06",
+    "version": "EnshroudedVR-0.9.34",
+    "version_date": "2026-12-09",
     "download_url": "https://github.com/momotori01/ENSHROUDED-VR-MOD/releases/latest",
     "source_url": "https://github.com/momotori01/ENSHROUDED-VR-MOD",
     "license": "Unlicense",
@@ -6505,7 +6697,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/momotori01/ENSHROUDED-VR-MOD",
-    "last_checked": "2026-12-06"
+    "last_checked": "2026-12-10"
   },
   {
     "slug": "eternalvr",
@@ -9312,8 +9504,8 @@
     "platform": "pcvr",
     "controls": "gamepad",
     "status": "stable",
-    "version": "v1.3",
-    "version_date": "2026-11-27",
+    "version": "v1.4",
+    "version_date": "2026-12-09",
     "download_url": "https://github.com/BerZerker96/Guardians-of-the-Galaxy-VR/releases/latest",
     "source_url": "https://github.com/BerZerker96/Guardians-of-the-Galaxy-VR",
     "license": "GPL-3.0",
@@ -9342,7 +9534,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://discord.gg/flat2vr",
-    "last_checked": "2026-12-03"
+    "last_checked": "2026-12-10"
   },
   {
     "slug": "gujian3vr",
@@ -11382,6 +11574,53 @@
     "last_checked": "2026-10-09"
   },
   {
+    "slug": "jurassic-park-arcade-vr",
+    "name": "Jurassic Park Arcade VR",
+    "games": [
+      "Jurassic Park Arcade"
+    ],
+    "category": "source-port",
+    "authors": [
+      {
+        "name": "Lovecore",
+        "url": "https://github.com/Lovecore"
+      }
+    ],
+    "platform": "standalone",
+    "headsets": [
+      "Quest 3"
+    ],
+    "controls": "6dof",
+    "status": "alpha",
+    "version": "v1.0",
+    "version_date": "2026-10-21",
+    "download_url": "https://github.com/Lovecore/jurassic-park-arcade-quest",
+    "source_url": "https://github.com/Lovecore/jurassic-park-arcade-quest",
+    "homepage": "https://questports.vercel.app/ports/jurassic-park-arcade-vr",
+    "license": "unknown",
+    "required_files": "Own copy of Raw Thrills' Jurassic Park Arcade (2015) game files; APK must be built yourself on a PC with Android SDK/NDK.",
+    "known_bugs": [],
+    "notes": "Game is shown on a 4-meter virtual cinema screen at 72 fps; no prebuilt APK is distributed.",
+    "images": [
+      {
+        "game": "Jurassic Park Arcade",
+        "file": "images/jurassic-park-arcade-vr/jurassic-park-arcade.jpg",
+        "credit": "Jurassic Park Arcade (Wikipedia)",
+        "source_url": "https://en.wikipedia.org/wiki/Jurassic_Park_Arcade"
+      }
+    ],
+    "reviews": [
+      {
+        "title": "Jurassic Park Arcade VR Gameplay - Teknoparrot / Meta Quest 3 + Virtual Desktop",
+        "channel": "NotAGameAddict",
+        "url": "https://www.youtube.com/watch?v=05vMtzQmlGI"
+      }
+    ],
+    "added_by": "bot",
+    "discovered_via": "https://questports.vercel.app/ports/jurassic-park-arcade-vr",
+    "last_checked": "2026-12-10"
+  },
+  {
     "slug": "kane-lynch-2-vr",
     "name": "Kane & Lynch 2 VR",
     "games": [
@@ -12532,6 +12771,55 @@
     "last_checked": "2026-12-04"
   },
   {
+    "slug": "lost-planet-3-vr",
+    "name": "Lost Planet 3 VR",
+    "games": [
+      "Lost Planet 3"
+    ],
+    "category": "mod",
+    "authors": [
+      {
+        "name": "BenjaminDotzauert",
+        "url": "https://github.com/BenjaminDotzauert"
+      }
+    ],
+    "platform": "pcvr",
+    "headsets": [
+      "Quest 3"
+    ],
+    "controls": "6dof",
+    "status": "beta",
+    "version": "v0.9",
+    "version_date": "2026-12-09",
+    "download_url": "https://github.com/BenjaminDotzauert/lost-planet-3-vr/releases/latest",
+    "source_url": "https://github.com/BenjaminDotzauert/lost-planet-3-vr",
+    "homepage": "https://benjamindotzauert.github.io/lost-planet-3-vr/",
+    "license": "MIT",
+    "required_files": "Original Lost Planet 3 (Steam version, App 226720)",
+    "known_bugs": [
+      "Some scenes may still show issues"
+    ],
+    "notes": "Real stereo 3D, seated play with motion controllers; Rig mech playable; tested on Quest 3 via Virtual Desktop.",
+    "images": [
+      {
+        "game": "Lost Planet 3",
+        "file": "images/lost-planet-3-vr/lost-planet-3.png",
+        "credit": "Lost Planet 3 grid by TheWaslijn (SteamGridDB)",
+        "source_url": "https://www.steamgriddb.com/grid/483596"
+      }
+    ],
+    "reviews": [
+      {
+        "title": "Lost Planet 3 3D VR video 3D SBS 2 google cardboard",
+        "channel": "3D VR TV PC Games Videos",
+        "url": "https://www.youtube.com/watch?v=U7yQCdeuST8"
+      }
+    ],
+    "added_by": "bot",
+    "discovered_via": "https://github.com/BenjaminDotzauert/lost-planet-3-vr",
+    "last_checked": "2026-12-10"
+  },
+  {
     "slug": "lous-lagoon-vr",
     "name": "Lou's Lagoon VR",
     "games": [
@@ -13460,8 +13748,8 @@
     ],
     "controls": "6dof",
     "status": "alpha",
-    "version": "v0.3.0-alpha",
-    "version_date": "2026-12-06",
+    "version": "v0.4.0-alpha",
+    "version_date": "2026-12-10",
     "download_url": "https://github.com/PerpetualPerspective/Mirrors-Edge-VR-Mod/releases/latest",
     "source_url": "https://github.com/PerpetualPerspective/Mirrors-Edge-VR-Mod",
     "license": "Apache-2.0",
@@ -13493,7 +13781,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/PerpetualPerspective/Mirrors-Edge-VR-Mod",
-    "last_checked": "2026-12-06"
+    "last_checked": "2026-12-10"
   },
   {
     "slug": "mirrors-edge-vr",
@@ -14828,6 +15116,58 @@
     "last_checked": "2026-10-14"
   },
   {
+    "slug": "openmohaa-vr",
+    "name": "OpenMoHAA VR",
+    "games": [
+      "Medal of Honor: Allied Assault"
+    ],
+    "category": "source-port",
+    "authors": [
+      {
+        "name": "bearstonem",
+        "url": "https://github.com/bearstonem"
+      }
+    ],
+    "platform": "standalone",
+    "headsets": [
+      "Quest 3"
+    ],
+    "controls": "6dof",
+    "status": "alpha",
+    "version": "vr-quest3-0.2.0",
+    "version_date": "2026-10-14",
+    "download_url": "https://github.com/bearstonem/openmohaa-vr/releases/latest",
+    "source_url": "https://github.com/bearstonem/openmohaa-vr",
+    "homepage": "https://questports.vercel.app/ports/openmohaa-vr",
+    "license": "GPL-2.0",
+    "required_files": "Original Medal of Honor: Allied Assault PC game; copy all .pk3 files from its main/ folder.",
+    "known_bugs": [],
+    "notes": "Quest prerelease built on OpenMoHAA 0.83.0 and OpenXR; Steam Frame support is planned but not yet released.",
+    "images": [
+      {
+        "game": "Medal of Honor: Allied Assault",
+        "file": "images/openmohaa-vr/medal-of-honor-allied-assault.jpg",
+        "credit": "Medal of Honor: Allied Assault (Wikipedia)",
+        "source_url": "https://en.wikipedia.org/wiki/Medal_of_Honor%3A_Allied_Assault"
+      }
+    ],
+    "reviews": [
+      {
+        "title": "I Ported Medal of Honor: Allied Assault to QUEST 3 VR!",
+        "channel": "Martin Seman",
+        "url": "https://www.youtube.com/watch?v=-KIk1krj9fU"
+      },
+      {
+        "title": "Medal of Honor: Allied Assault VR on Quest 3 – Omaha Beach Gameplay (Native Port)",
+        "channel": "Martin Seman",
+        "url": "https://www.youtube.com/watch?v=XUnQmclqiyM"
+      }
+    ],
+    "added_by": "bot",
+    "discovered_via": "https://questports.vercel.app/ports/openmohaa-vr",
+    "last_checked": "2026-12-10"
+  },
+  {
     "slug": "openmw-vr-quest",
     "name": "OpenMW-VR Quest",
     "games": [
@@ -15172,8 +15512,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "alpha",
-    "version": "v0.1.0",
-    "version_date": "2026-12-05",
+    "version": "v0.2.0",
+    "version_date": "2026-12-09",
     "download_url": "https://github.com/Technoidvr/cod-mw1-remastered-vr-mod-optimisation/releases/latest",
     "source_url": "https://github.com/Technoidvr/cod-mw1-remastered-vr-mod-optimisation",
     "license": "GPL-3.0",
@@ -15202,7 +15542,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/Technoidvr/cod-mw1-remastered-vr-mod-optimisation",
-    "last_checked": "2026-12-06"
+    "last_checked": "2026-12-10"
   },
   {
     "slug": "order-up-vr",
@@ -15375,8 +15715,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "beta",
-    "version": "v0.8.2",
-    "version_date": "2026-12-05",
+    "version": "v0.9.0",
+    "version_date": "2026-12-09",
     "download_url": "https://github.com/Technoidvr/cod-mw2-remastered-vr-mod-optimisation/releases/latest",
     "source_url": "https://github.com/Technoidvr/cod-mw2-remastered-vr-mod-optimisation",
     "license": "GPL-3.0",
@@ -15405,7 +15745,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/Technoidvr/cod-mw2-remastered-vr-mod-optimisation",
-    "last_checked": "2026-12-06"
+    "last_checked": "2026-12-10"
   },
   {
     "slug": "overlord",
@@ -15918,6 +16258,52 @@
     "added_by": "bot",
     "discovered_via": "https://github.com/jrush64/Persona5Royal-VR",
     "last_checked": "2026-11-06"
+  },
+  {
+    "slug": "pikmin-2-vr-project-honeydew-2",
+    "name": "Pikmin 2 VR (Project Honeydew 2)",
+    "games": [
+      "Pikmin 2"
+    ],
+    "category": "source-port",
+    "authors": [
+      {
+        "name": "Project Honeydew"
+      }
+    ],
+    "platform": "standalone",
+    "headsets": [
+      "Quest 3",
+      "Quest 3S"
+    ],
+    "controls": "6dof",
+    "status": "alpha",
+    "version": "v0.1.0",
+    "version_date": "2026-12-10",
+    "download_url": "https://questports.vercel.app/ports/pikmin-2-vr",
+    "source_url": "https://questports.vercel.app/ports/pikmin-2-vr",
+    "license": "unknown",
+    "required_files": "Own Pikmin 2 (GameCube) disc image, USA (GPVE01) or Europe (GPVP01), as plain .iso or .gcm",
+    "known_bugs": [],
+    "notes": "Early 0.1.0 preview that runs on the headset without a PC; uninstalling the app deletes its saves.",
+    "images": [
+      {
+        "game": "Pikmin 2",
+        "file": "images/pikmin-2-vr-project-honeydew-2/pikmin-2.jpg",
+        "credit": "Pikmin 2 grid by sarah_vulgaris (SteamGridDB)",
+        "source_url": "https://www.steamgriddb.com/grid/847680"
+      }
+    ],
+    "reviews": [
+      {
+        "title": "Pikmin 2 VR Changed my Life...",
+        "channel": "TheMitzez",
+        "url": "https://www.youtube.com/watch?v=0XPcfiP0E70"
+      }
+    ],
+    "added_by": "bot",
+    "discovered_via": "https://questports.vercel.app/ports/pikmin-2-vr",
+    "last_checked": "2026-12-10"
   },
   {
     "slug": "pikmin-vr-project-honeydew",
@@ -16712,8 +17098,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "alpha",
-    "version": "v0.3.1",
-    "version_date": "2026-12-03",
+    "version": "v0.4.0",
+    "version_date": "2026-12-09",
     "download_url": "https://github.com/aero177-jpg/Psychonauts-VR-Port/releases/latest",
     "source_url": "https://github.com/aero177-jpg/Psychonauts-VR-Port",
     "license": "Apache-2.0",
@@ -16745,7 +17131,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/aero177-jpg/Psychonauts-VR-Port",
-    "last_checked": "2026-12-04"
+    "last_checked": "2026-12-10"
   },
   {
     "slug": "q2rtx-vr",
@@ -16763,8 +17149,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "beta",
-    "version": "v0.8.4",
-    "version_date": "2026-11-16",
+    "version": "v0.8.5",
+    "version_date": "2026-12-09",
     "download_url": "https://github.com/Togorian/Q2RTX-VR/releases/latest",
     "source_url": "https://github.com/Togorian/Q2RTX-VR",
     "license": "GPL-2.0-only",
@@ -16782,7 +17168,7 @@
     "reviews": [],
     "added_by": "bot",
     "discovered_via": "https://github.com/Togorian/Q2RTX-VR",
-    "last_checked": "2026-11-20"
+    "last_checked": "2026-12-10"
   },
   {
     "slug": "quake-ii-vr-for-pcvr",
@@ -17317,6 +17703,50 @@
     "added_by": "bot",
     "discovered_via": "https://github.com/CommunityPokeOrg/quest-doom",
     "last_checked": "2026-10-16"
+  },
+  {
+    "slug": "quest-swvr",
+    "name": "Quest SWVR",
+    "games": [
+      "Star Wars (Atari, 1983)"
+    ],
+    "category": "source-port",
+    "authors": [
+      {
+        "name": "cyberheater",
+        "url": "https://github.com/cyberheater"
+      }
+    ],
+    "platform": "standalone",
+    "headsets": [
+      "Quest 2",
+      "Quest 3",
+      "Quest 3S",
+      "Quest Pro"
+    ],
+    "controls": "3dof",
+    "status": "alpha",
+    "version": "v0.3.2",
+    "version_date": "2026-10-15",
+    "download_url": "https://github.com/cyberheater/Quest-SWVR/releases/latest",
+    "source_url": "https://github.com/cyberheater/Quest-SWVR",
+    "homepage": "https://questports.vercel.app/ports/star-wars-arcade-vr",
+    "license": "GPL-2.0",
+    "required_files": "Own MAME starwars ROM set (starwars.zip)",
+    "known_bugs": [],
+    "notes": "Native Quest app; arcade vectors drawn in 3-D around the player with a Touch controller or USB joystick as flight stick.",
+    "images": [
+      {
+        "game": "Star Wars (Atari, 1983)",
+        "file": "images/quest-swvr/star-wars.png",
+        "credit": "Star Wars grid by Smellbringer (SteamGridDB)",
+        "source_url": "https://www.steamgriddb.com/grid/777660"
+      }
+    ],
+    "reviews": [],
+    "added_by": "bot",
+    "discovered_via": "https://questports.vercel.app/ports/star-wars-arcade-vr",
+    "last_checked": "2026-12-10"
   },
   {
     "slug": "questcarnage",
@@ -19094,6 +19524,63 @@
     "last_checked": "2026-10-17"
   },
   {
+    "slug": "rvgl-vr",
+    "name": "RVGL-VR",
+    "games": [
+      "Re-Volt"
+    ],
+    "category": "source-port",
+    "authors": [
+      {
+        "name": "SgtBilko76",
+        "url": "https://github.com/SgtBilko76"
+      }
+    ],
+    "platform": "standalone",
+    "headsets": [
+      "Quest 2",
+      "Quest 3",
+      "Quest 3S",
+      "Quest Pro"
+    ],
+    "controls": "gamepad",
+    "status": "beta",
+    "version": "v0.1.1",
+    "version_date": "2026-10-23",
+    "download_url": "https://github.com/SgtBilko76/RVGL-VR/releases/latest",
+    "source_url": "https://github.com/SgtBilko76/RVGL-VR",
+    "homepage": "https://portroyale.online/rvgl.html",
+    "license": "unknown",
+    "required_files": "None; game data and RV25 pack are downloaded in-app on first launch from Re-Volt I/O and Re-Volt World.",
+    "known_bugs": [
+      "PICO support is untested on hardware"
+    ],
+    "notes": "Runs the official RVGL Android engine in a native OpenXR host with menus on a virtual screen and head-tracked stereo races.",
+    "images": [
+      {
+        "game": "Re-Volt",
+        "file": "images/rvgl-vr/re-volt.png",
+        "credit": "Re-Volt grid by Kawa The Asparagus (SteamGridDB)",
+        "source_url": "https://www.steamgriddb.com/grid/100527"
+      }
+    ],
+    "reviews": [
+      {
+        "title": "Re-Volt VR Standalone - (Meta Quest 3) - Gameplay",
+        "channel": "Pixelacos Gameplays and Pixelacos VR",
+        "url": "https://www.youtube.com/watch?v=Bs-e4B2A6_0"
+      },
+      {
+        "title": "Re-Volt VR Standalone - (Meta Quest 3) - Gameplay",
+        "channel": "Pixelacos VR and Pixelacos Gameplays",
+        "url": "https://www.youtube.com/watch?v=OmVn96CtnkI"
+      }
+    ],
+    "added_by": "bot",
+    "discovered_via": "https://questports.vercel.app/ports/rvgl-vr",
+    "last_checked": "2026-12-10"
+  },
+  {
     "slug": "s-t-a-l-k-e-r-anomaly-vr",
     "name": "S.T.A.L.K.E.R. Anomaly VR",
     "games": [
@@ -19529,8 +20016,8 @@
     ],
     "controls": "gamepad",
     "status": "stable",
-    "version": "v1.0.2",
-    "version_date": "2026-12-02",
+    "version": "v1.0.3",
+    "version_date": "2026-12-10",
     "download_url": "https://github.com/scubasteve2365/SF6VR/releases/latest",
     "source_url": "https://github.com/scubasteve2365/SF6VR",
     "license": "MIT",
@@ -19563,7 +20050,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://discord.gg/flat2vr",
-    "last_checked": "2026-12-02"
+    "last_checked": "2026-12-10"
   },
   {
     "slug": "ship-of-harkinian-vr",
@@ -21352,6 +21839,54 @@
     "last_checked": "2026-11-30"
   },
   {
+    "slug": "starship-vr",
+    "name": "Starship-VR",
+    "games": [
+      "Star Fox 64"
+    ],
+    "category": "source-port",
+    "authors": [
+      {
+        "name": "SgtBilko76",
+        "url": "https://github.com/SgtBilko76"
+      }
+    ],
+    "platform": "standalone",
+    "headsets": [
+      "Quest 3",
+      "Quest 3S"
+    ],
+    "controls": "3dof",
+    "status": "beta",
+    "version": "v1.0-beta1",
+    "version_date": "2026-09-23",
+    "download_url": "https://github.com/SgtBilko76/Starship-VR/releases/latest",
+    "source_url": "https://github.com/SgtBilko76/Starship-VR",
+    "homepage": "https://portroyale.online/starship.html",
+    "license": "CC0-1.0",
+    "required_files": "Own Star Fox 64 ROM (US 1.0 or 1.1), converted to sf64.o2r using Starship on a PC",
+    "known_bugs": [],
+    "notes": "Fork of HarbourMasters' Starship with per-eye stereoscopic rendering, head tracking, and the HUD on a virtual screen.",
+    "images": [
+      {
+        "game": "Star Fox 64",
+        "file": "images/starship-vr/star-fox-64.png",
+        "credit": "Star Fox 64 grid by Sho. (SteamGridDB)",
+        "source_url": "https://www.steamgriddb.com/grid/264102"
+      }
+    ],
+    "reviews": [
+      {
+        "title": "good ol Star Fox 64 3DS on Citra VR on Quest 2",
+        "channel": "VR namek",
+        "url": "https://www.youtube.com/watch?v=5TAdKP8xwgM"
+      }
+    ],
+    "added_by": "bot",
+    "discovered_via": "https://questports.vercel.app/ports/starship-vr",
+    "last_checked": "2026-12-10"
+  },
+  {
     "slug": "stunt-race-fx-pc",
     "name": "Stunt Race FX PC",
     "games": [
@@ -21367,7 +21902,7 @@
     "platform": "pcvr",
     "controls": "gamepad",
     "status": "beta",
-    "version": "build-149",
+    "version": "build-151",
     "version_date": "2026-12-09",
     "download_url": "https://github.com/preseznik/StuntRaceFXPC/releases/latest",
     "source_url": "https://github.com/preseznik/StuntRaceFXPC",
@@ -21386,7 +21921,7 @@
     "reviews": [],
     "added_by": "bot",
     "discovered_via": "https://github.com/preseznik/StuntRaceFXPC",
-    "last_checked": "2026-12-09"
+    "last_checked": "2026-12-10"
   },
   {
     "slug": "submersedvr",
@@ -21629,6 +22164,48 @@
     "last_checked": "2026-10-12"
   },
   {
+    "slug": "supertuxkart-vr",
+    "name": "SuperTuxKart VR",
+    "games": [
+      "SuperTuxKart"
+    ],
+    "category": "source-port",
+    "authors": [
+      {
+        "name": "SgtBilko76",
+        "url": "https://github.com/SgtBilko76"
+      }
+    ],
+    "platform": "standalone",
+    "headsets": [
+      "Quest 3",
+      "Quest 3S"
+    ],
+    "controls": "3dof",
+    "status": "beta",
+    "version": "v1.0.1",
+    "version_date": "2026-10-11",
+    "download_url": "https://github.com/SgtBilko76/SuperTuxKart-VR/releases/latest",
+    "source_url": "https://github.com/SgtBilko76/SuperTuxKart-VR",
+    "homepage": "https://portroyale.online/supertuxkart.html",
+    "license": "unknown",
+    "required_files": "None; the full game is inside the APK (about 700 MB).",
+    "known_bugs": [],
+    "notes": "Native OpenXR app with per-eye stereo rendering and head tracking; menus appear on a floating screen.",
+    "images": [
+      {
+        "game": "SuperTuxKart",
+        "file": "images/supertuxkart-vr/supertuxkart.jpg",
+        "credit": "SuperTuxKart grid by .kiki (SteamGridDB)",
+        "source_url": "https://www.steamgriddb.com/grid/297304"
+      }
+    ],
+    "reviews": [],
+    "added_by": "bot",
+    "discovered_via": "https://questports.vercel.app/ports/supertuxkart-vr",
+    "last_checked": "2026-12-10"
+  },
+  {
     "slug": "surgeon-simulator-quest-3-standalone",
     "name": "Surgeon Simulator Quest 3 Standalone",
     "games": [
@@ -21647,8 +22224,8 @@
     ],
     "controls": "6dof",
     "status": "stable",
-    "version": "Surgeonsimulator1.2",
-    "version_date": "2026-12-06",
+    "version": "Surgeonsimulator1.3",
+    "version_date": "2026-12-09",
     "download_url": "https://github.com/lauti8483/SURGEON-SIMULATOR-QUEST-3-STANDALONE/releases/latest",
     "source_url": "https://github.com/lauti8483/SURGEON-SIMULATOR-QUEST-3-STANDALONE",
     "license": "unknown",
@@ -21666,7 +22243,7 @@
     "reviews": [],
     "added_by": "bot",
     "discovered_via": "https://github.com/lauti8483/SURGEON-SIMULATOR-QUEST-3-STANDALONE",
-    "last_checked": "2026-12-07"
+    "last_checked": "2026-12-10"
   },
   {
     "slug": "survivor-2-code-veronica-vr",
@@ -22137,8 +22714,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "beta",
-    "version": "installer-1.1.12",
-    "version_date": "2026-12-07",
+    "version": "installer-1.1.13",
+    "version_date": "2026-12-09",
     "download_url": "https://github.com/trilex07/TrilexModInstaller/releases/latest",
     "source_url": "https://github.com/trilex07/TrilexModInstaller",
     "license": "unknown",
@@ -22167,7 +22744,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://discord.gg/flat2vr",
-    "last_checked": "2026-12-09"
+    "last_checked": "2026-12-10"
   },
   {
     "slug": "the-evil-within-2-vr",
@@ -22437,8 +23014,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "alpha",
-    "version": "v0.3.0",
-    "version_date": "2026-12-08",
+    "version": "v0.4.0",
+    "version_date": "2026-12-10",
     "download_url": "https://github.com/GetTheNya/ThePlanetVRafter/releases/latest",
     "source_url": "https://github.com/GetTheNya/ThePlanetVRafter",
     "license": "MIT",
@@ -22456,7 +23033,7 @@
     "reviews": [],
     "added_by": "bot",
     "discovered_via": "https://github.com/GetTheNya/ThePlanetVRafter",
-    "last_checked": "2026-12-09"
+    "last_checked": "2026-12-10"
   },
   {
     "slug": "the-precinct-vr",
@@ -23020,8 +23597,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "alpha",
-    "version": "v0.1.445",
-    "version_date": "2026-12-09",
+    "version": "v0.2.12",
+    "version_date": "2026-12-10",
     "download_url": "https://github.com/endynamoo/tsushimavr/releases/latest",
     "source_url": "https://github.com/endynamoo/tsushimavr",
     "license": "MIT",
@@ -23050,7 +23627,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/endynamoo/tsushimavr",
-    "last_checked": "2026-12-09"
+    "last_checked": "2026-12-10"
   },
   {
     "slug": "turbo-overkill-vr-mod",
@@ -25743,6 +26320,43 @@
     "added_by": "bot",
     "discovered_via": "https://github.com/jacquesdupontd/zelda-inside-the-dream",
     "last_checked": "2026-11-20"
+  },
+  {
+    "slug": "zero-to-south-vr",
+    "name": "Zero To South VR",
+    "games": [
+      "Zero To South"
+    ],
+    "category": "mod",
+    "authors": [
+      {
+        "name": "King-EJ",
+        "url": "https://github.com/King-EJ"
+      }
+    ],
+    "platform": "pcvr",
+    "controls": "mixed",
+    "status": "alpha",
+    "version": "v0.1.7",
+    "version_date": "2026-12-10",
+    "download_url": "https://github.com/King-EJ/Zero-To-South-VR/releases/latest",
+    "source_url": "https://github.com/King-EJ/Zero-To-South-VR",
+    "license": "unknown",
+    "required_files": "Zero To South game install",
+    "known_bugs": [],
+    "notes": "Uses Astien's OpenXR bridge; VR controllers act as a gamepad with point-to-interact right hand and flashlight in left hand; only tested with Virtual Desktop XR.",
+    "images": [
+      {
+        "game": "Zero To South",
+        "file": "images/zero-to-south-vr/zero-to-south.jpg",
+        "credit": "Zero To South store art",
+        "source_url": "https://store.steampowered.com/app/4229040/"
+      }
+    ],
+    "reviews": [],
+    "added_by": "bot",
+    "discovered_via": "https://github.com/King-EJ/Zero-To-South-VR",
+    "last_checked": "2026-12-10"
   },
   {
     "slug": "zorro-the-chronicles-vr",

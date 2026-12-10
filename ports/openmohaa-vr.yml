@@ -1,0 +1,36 @@
+name: OpenMoHAA VR
+games:
+  - "Medal of Honor: Allied Assault"
+category: source-port
+authors:
+  - name: bearstonem
+    url: https://github.com/bearstonem
+platform: standalone
+headsets:
+  - Quest 3
+controls: 6dof
+status: alpha
+version: "vr-quest3-0.2.0"
+version_date: "2026-10-14"
+download_url: https://github.com/bearstonem/openmohaa-vr/releases/latest
+source_url: https://github.com/bearstonem/openmohaa-vr
+homepage: https://questports.vercel.app/ports/openmohaa-vr
+license: GPL-2.0
+required_files: "Original Medal of Honor: Allied Assault PC game; copy all .pk3 files from its main/ folder."
+known_bugs: []
+notes: Quest prerelease built on OpenMoHAA 0.83.0 and OpenXR; Steam Frame support is planned but not yet released.
+images:
+  - game: "Medal of Honor: Allied Assault"
+    file: images/openmohaa-vr/medal-of-honor-allied-assault.jpg
+    credit: "Medal of Honor: Allied Assault (Wikipedia)"
+    source_url: https://en.wikipedia.org/wiki/Medal_of_Honor%3A_Allied_Assault
+reviews:
+  - title: "I Ported Medal of Honor: Allied Assault to QUEST 3 VR!"
+    channel: Martin Seman
+    url: https://www.youtube.com/watch?v=-KIk1krj9fU
+  - title: "Medal of Honor: Allied Assault VR on Quest 3 – Omaha Beach Gameplay (Native Port)"
+    channel: Martin Seman
+    url: https://www.youtube.com/watch?v=XUnQmclqiyM
+added_by: bot
+discovered_via: https://questports.vercel.app/ports/openmohaa-vr
+last_checked: "2026-12-10"

@@ -1,0 +1,33 @@
+name: Quest SWVR
+games:
+  - Star Wars (Atari, 1983)
+category: source-port
+authors:
+  - name: cyberheater
+    url: https://github.com/cyberheater
+platform: standalone
+headsets:
+  - Quest 2
+  - Quest 3
+  - Quest 3S
+  - Quest Pro
+controls: 3dof
+status: alpha
+version: "v0.3.2"
+version_date: "2026-10-15"
+download_url: https://github.com/cyberheater/Quest-SWVR/releases/latest
+source_url: https://github.com/cyberheater/Quest-SWVR
+homepage: https://questports.vercel.app/ports/star-wars-arcade-vr
+license: GPL-2.0
+required_files: Own MAME starwars ROM set (starwars.zip)
+known_bugs: []
+notes: Native Quest app; arcade vectors drawn in 3-D around the player with a Touch controller or USB joystick as flight stick.
+images:
+  - game: Star Wars (Atari, 1983)
+    file: images/quest-swvr/star-wars.png
+    credit: Star Wars grid by Smellbringer (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/777660
+reviews: []
+added_by: bot
+discovered_via: https://questports.vercel.app/ports/star-wars-arcade-vr
+last_checked: "2026-12-10"

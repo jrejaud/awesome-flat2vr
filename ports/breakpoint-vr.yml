@@ -8,8 +8,8 @@ authors:
 platform: pcvr
 controls: 6dof
 status: alpha
-version: "alpha-1"
-version_date: "2026-12-07"
+version: "alpha-2"
+version_date: "2026-12-09"
 download_url: https://github.com/CaptainBrannigan/Breakpoint-VR/releases/latest
 source_url: https://github.com/CaptainBrannigan/Breakpoint-VR
 license: unknown
@@ -29,4 +29,4 @@ reviews:
     url: https://www.youtube.com/watch?v=UpvGJAPJgZ8
 added_by: bot
 discovered_via: https://github.com/CaptainBrannigan/Breakpoint-VR
-last_checked: "2026-12-09"
+last_checked: "2026-12-10"

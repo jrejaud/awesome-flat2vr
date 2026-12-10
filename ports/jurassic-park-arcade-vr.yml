@@ -1,0 +1,33 @@
+name: Jurassic Park Arcade VR
+games:
+  - Jurassic Park Arcade
+category: source-port
+authors:
+  - name: Lovecore
+    url: https://github.com/Lovecore
+platform: standalone
+headsets:
+  - Quest 3
+controls: 6dof
+status: alpha
+version: "v1.0"
+version_date: "2026-10-21"
+download_url: https://github.com/Lovecore/jurassic-park-arcade-quest
+source_url: https://github.com/Lovecore/jurassic-park-arcade-quest
+homepage: https://questports.vercel.app/ports/jurassic-park-arcade-vr
+license: unknown
+required_files: Own copy of Raw Thrills' Jurassic Park Arcade (2015) game files; APK must be built yourself on a PC with Android SDK/NDK.
+known_bugs: []
+notes: Game is shown on a 4-meter virtual cinema screen at 72 fps; no prebuilt APK is distributed.
+images:
+  - game: Jurassic Park Arcade
+    file: images/jurassic-park-arcade-vr/jurassic-park-arcade.jpg
+    credit: Jurassic Park Arcade (Wikipedia)
+    source_url: https://en.wikipedia.org/wiki/Jurassic_Park_Arcade
+reviews:
+  - title: Jurassic Park Arcade VR Gameplay - Teknoparrot / Meta Quest 3 + Virtual Desktop
+    channel: NotAGameAddict
+    url: https://www.youtube.com/watch?v=05vMtzQmlGI
+added_by: bot
+discovered_via: https://questports.vercel.app/ports/jurassic-park-arcade-vr
+last_checked: "2026-12-10"

@@ -1,0 +1,40 @@
+name: Daggerfall Unity VR (Quest 3)
+games:
+  - "The Elder Scrolls II: Daggerfall"
+category: source-port
+authors:
+  - name: rwcrosk-arch
+    url: https://github.com/rwcrosk-arch
+platform: standalone
+headsets:
+  - Quest 3
+  - Quest 3S
+controls: 6dof
+status: beta
+version: "v0.1.0-beta3"
+version_date: "2026-10-02"
+download_url: https://github.com/rwcrosk-arch/dfu-quest3/releases/latest
+source_url: https://github.com/rwcrosk-arch/dfu-quest3
+homepage: https://questports.vercel.app/ports/daggerfall-unity-vr
+license: MIT
+required_files: Classic DOS Daggerfall data (arena2 folder, ~500 MB) from your own copy (free on Steam, also on GOG)
+known_bugs:
+  - Antialiasing must stay off (AntialiasingMethod=0) or stereo breaks under OpenXR multi-pass
+  - Start-menu background can show a faint mirror-like reflection (cosmetic)
+  - Performance not yet tuned; dips in dense areas
+notes: Real Daggerfall Unity engine compiled for Android ARM64 with OpenXR; beta 3 adds true dual wield and shield guard.
+images:
+  - game: "The Elder Scrolls II: Daggerfall"
+    file: images/daggerfall-unity-vr-quest-3/the-elder-scrolls-ii-daggerfall.png
+    credit: "The Elder Scrolls II: Daggerfall grid by tscar (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/145058
+reviews:
+  - title: My Daggerfall Unity VR mod is finally out in early access! | Unedited gameplay footage
+    channel: LokiusV
+    url: https://www.youtube.com/watch?v=kssQ8SPzNMM
+  - title: From Daggerfall to Daggerfall Unity VR
+    channel: Michelangelo Draconis
+    url: https://www.youtube.com/watch?v=HV1DEM4dhDo
+added_by: bot
+discovered_via: https://questports.vercel.app/ports/daggerfall-unity-vr
+last_checked: "2026-12-10"

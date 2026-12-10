@@ -1,0 +1,27 @@
+name: Zero To South VR
+games:
+  - Zero To South
+category: mod
+authors:
+  - name: King-EJ
+    url: https://github.com/King-EJ
+platform: pcvr
+controls: mixed
+status: alpha
+version: "v0.1.7"
+version_date: "2026-12-10"
+download_url: https://github.com/King-EJ/Zero-To-South-VR/releases/latest
+source_url: https://github.com/King-EJ/Zero-To-South-VR
+license: unknown
+required_files: Zero To South game install
+known_bugs: []
+notes: Uses Astien's OpenXR bridge; VR controllers act as a gamepad with point-to-interact right hand and flashlight in left hand; only tested with Virtual Desktop XR.
+images:
+  - game: Zero To South
+    file: images/zero-to-south-vr/zero-to-south.jpg
+    credit: Zero To South store art
+    source_url: https://store.steampowered.com/app/4229040/
+reviews: []
+added_by: bot
+discovered_via: https://github.com/King-EJ/Zero-To-South-VR
+last_checked: "2026-12-10"

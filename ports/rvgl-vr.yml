@@ -1,0 +1,40 @@
+name: RVGL-VR
+games:
+  - Re-Volt
+category: source-port
+authors:
+  - name: SgtBilko76
+    url: https://github.com/SgtBilko76
+platform: standalone
+headsets:
+  - Quest 2
+  - Quest 3
+  - Quest 3S
+  - Quest Pro
+controls: gamepad
+status: beta
+version: "v0.1.1"
+version_date: "2026-10-23"
+download_url: https://github.com/SgtBilko76/RVGL-VR/releases/latest
+source_url: https://github.com/SgtBilko76/RVGL-VR
+homepage: https://portroyale.online/rvgl.html
+license: unknown
+required_files: None; game data and RV25 pack are downloaded in-app on first launch from Re-Volt I/O and Re-Volt World.
+known_bugs:
+  - PICO support is untested on hardware
+notes: Runs the official RVGL Android engine in a native OpenXR host with menus on a virtual screen and head-tracked stereo races.
+images:
+  - game: Re-Volt
+    file: images/rvgl-vr/re-volt.png
+    credit: Re-Volt grid by Kawa The Asparagus (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/100527
+reviews:
+  - title: Re-Volt VR Standalone - (Meta Quest 3) - Gameplay
+    channel: Pixelacos Gameplays and Pixelacos VR
+    url: https://www.youtube.com/watch?v=Bs-e4B2A6_0
+  - title: Re-Volt VR Standalone - (Meta Quest 3) - Gameplay
+    channel: Pixelacos VR and Pixelacos Gameplays
+    url: https://www.youtube.com/watch?v=OmVn96CtnkI
+added_by: bot
+discovered_via: https://questports.vercel.app/ports/rvgl-vr
+last_checked: "2026-12-10"

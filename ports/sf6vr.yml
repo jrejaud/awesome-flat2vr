@@ -11,8 +11,8 @@ headsets:
   - Pimax
 controls: gamepad
 status: stable
-version: "v1.0.2"
-version_date: "2026-12-02"
+version: "v1.0.3"
+version_date: "2026-12-10"
 download_url: https://github.com/scubasteve2365/SF6VR/releases/latest
 source_url: https://github.com/scubasteve2365/SF6VR
 license: MIT
@@ -36,4 +36,4 @@ reviews:
     url: https://www.youtube.com/watch?v=qUq2RFmZ_nA
 added_by: bot
 discovered_via: https://discord.gg/flat2vr
-last_checked: "2026-12-02"
+last_checked: "2026-12-10"

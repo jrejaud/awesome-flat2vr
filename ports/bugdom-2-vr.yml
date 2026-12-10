@@ -1,0 +1,30 @@
+name: Bugdom 2 VR
+games:
+  - Bugdom 2
+category: source-port
+authors:
+  - name: SgtBilko76
+    url: https://github.com/SgtBilko76
+platform: standalone
+headsets:
+  - Quest 3
+controls: gamepad
+status: beta
+version: "v4.0.1-vr-beta1"
+version_date: "2026-10-01"
+download_url: https://github.com/SgtBilko76/Bugdom2/releases/latest
+source_url: https://github.com/SgtBilko76/Bugdom2
+homepage: https://portroyale.online/bugdom2.html
+license: CC-BY-NC-SA-4.0
+required_files: None; game data is bundled in the APK.
+known_bugs: []
+notes: Based on jorio/Bugdom2; sideload APK, stereo 3D with head tracking and thumbstick/button controls.
+images:
+  - game: Bugdom 2
+    file: images/bugdom-2-vr/bugdom-2.jpg
+    credit: Bugdom 2 grid by Niejcas (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/290698
+reviews: []
+added_by: bot
+discovered_via: https://questports.vercel.app/ports/bugdom-2-vr
+last_checked: "2026-12-10"

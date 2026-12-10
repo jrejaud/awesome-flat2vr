@@ -1,0 +1,32 @@
+name: Pikmin 2 VR (Project Honeydew 2)
+games:
+  - Pikmin 2
+category: source-port
+authors:
+  - name: Project Honeydew
+platform: standalone
+headsets:
+  - Quest 3
+  - Quest 3S
+controls: 6dof
+status: alpha
+version: "v0.1.0"
+version_date: "2026-12-10"
+download_url: https://questports.vercel.app/ports/pikmin-2-vr
+source_url: https://questports.vercel.app/ports/pikmin-2-vr
+license: unknown
+required_files: Own Pikmin 2 (GameCube) disc image, USA (GPVE01) or Europe (GPVP01), as plain .iso or .gcm
+known_bugs: []
+notes: Early 0.1.0 preview that runs on the headset without a PC; uninstalling the app deletes its saves.
+images:
+  - game: Pikmin 2
+    file: images/pikmin-2-vr-project-honeydew-2/pikmin-2.jpg
+    credit: Pikmin 2 grid by sarah_vulgaris (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/847680
+reviews:
+  - title: Pikmin 2 VR Changed my Life...
+    channel: TheMitzez
+    url: https://www.youtube.com/watch?v=0XPcfiP0E70
+added_by: bot
+discovered_via: https://questports.vercel.app/ports/pikmin-2-vr
+last_checked: "2026-12-10"
