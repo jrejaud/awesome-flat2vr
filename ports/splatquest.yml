@@ -1,0 +1,38 @@
+name: SplatQuest
+games:
+  - Splatoon (Wii U)
+category: source-port
+authors:
+  - name: cpstest-tech
+    url: https://github.com/cpstest-tech
+platform: standalone
+headsets:
+  - Quest 3
+  - Quest 3S
+controls: 6dof
+status: alpha
+version: "v0.1.2"
+version_date: "2026-12-10"
+download_url: https://github.com/cpstest-tech/SplatQuest/releases/latest
+source_url: https://github.com/cpstest-tech/SplatQuest
+license: MPL-2.0
+required_files: Own dump of Splatoon (Wii U), European version, base game v16 + update 288
+known_bugs:
+  - Glitches, missing effects, stutter and occasional crashes
+  - US and Japanese versions not supported
+notes: Statically recompiled native ARM64 port with Vulkan and OpenXR; continues RebrewU and SplatPC.
+images:
+  - game: Splatoon (Wii U)
+    file: images/splatquest/splatoon.png
+    credit: Splatoon grid by mitchstar3 (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/26226
+reviews:
+  - title: FREE Splatoon VR Game on Meta Quest 2 + 3
+    channel: TacticalVR Gaming
+    url: https://www.youtube.com/watch?v=83wswaYZNTU
+  - title: SPLATOON 2 - SPLAT QUEST - REGULAR BATTLE
+    channel: BigReally925
+    url: https://www.youtube.com/watch?v=QBgj1pAa9cM
+added_by: bot
+discovered_via: https://github.com/cpstest-tech/SplatQuest
+last_checked: "2026-12-11"

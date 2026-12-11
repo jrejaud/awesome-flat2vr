@@ -1,0 +1,34 @@
+name: "REDRIVER: VR ENHANCED"
+games:
+  - Driver
+  - Driver 2
+category: source-port
+authors:
+  - name: zobnin
+    url: https://github.com/zobnin
+platform: both
+headsets:
+  - Quest 3
+controls: gamepad
+status: alpha
+version: "v0.2.0"
+version_date: "2026-12-10"
+download_url: https://github.com/zobnin/redriver-vr-enhanced/releases/latest
+source_url: https://github.com/zobnin/redriver-vr-enhanced
+license: MIT
+required_files: Original PlayStation Driver (USA) and Driver 2 discs/images to import
+known_bugs: []
+notes: Built on REDRIVER2; Linux desktop (SDL) and standalone Quest 3 (OpenXR) builds, ~72 FPS stereo on Quest 3.
+images:
+  - game: Driver
+    file: images/redriver-vr-enhanced/driver.png
+    credit: Driver grid by Gector(lint)Nathan (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/185939
+  - game: Driver 2
+    file: images/redriver-vr-enhanced/driver-2.png
+    credit: Driver 2 grid by Gector(lint)Nathan (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/187309
+reviews: []
+added_by: bot
+discovered_via: https://github.com/zobnin/redriver-vr-enhanced
+last_checked: "2026-12-11"

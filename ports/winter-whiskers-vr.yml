@@ -1,0 +1,27 @@
+name: Winter Whiskers VR
+games:
+  - Winter Whiskers
+category: mod
+authors:
+  - name: King-EJ
+    url: https://github.com/King-EJ
+platform: pcvr
+controls: mixed
+status: alpha
+version: "v0.1.0"
+version_date: "2026-12-11"
+download_url: https://github.com/King-EJ/Winter-Whiskers-VR/releases/latest
+source_url: https://github.com/King-EJ/Winter-Whiskers-VR
+license: unknown
+required_files: Winter Whiskers game install
+known_bugs: []
+notes: Uses Astien's OpenXR bridge; only tested with Virtual Desktop XR; offers switchable 1st/3rd person views.
+images:
+  - game: Winter Whiskers
+    file: images/winter-whiskers-vr/winter-whiskers.jpg
+    credit: Winter Whiskers store art
+    source_url: https://store.steampowered.com/app/4484810/
+reviews: []
+added_by: bot
+discovered_via: https://github.com/King-EJ/Winter-Whiskers-VR
+last_checked: "2026-12-11"

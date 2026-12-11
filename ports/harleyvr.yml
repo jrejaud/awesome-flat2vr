@@ -10,8 +10,8 @@ headsets:
   - Quest (via Quest Link/Air Link or Steam Link)
 controls: mixed
 status: beta
-version: "v0.1.0-beta.2"
-version_date: "2026-11-24"
+version: "v0.1.0-beta.3"
+version_date: "2026-12-11"
 download_url: https://github.com/WiseSoundDaryl/harley-supermodel-vr/releases/latest
 source_url: https://github.com/WiseSoundDaryl/harley-supermodel-vr
 license: unknown
@@ -33,4 +33,4 @@ reviews:
     url: https://www.youtube.com/watch?v=CxdEWHtKQiE
 added_by: bot
 discovered_via: https://discord.gg/flat2vr
-last_checked: "2026-11-25"
+last_checked: "2026-12-11"

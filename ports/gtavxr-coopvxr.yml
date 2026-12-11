@@ -1,0 +1,35 @@
+name: GTAVXR-CoopVXR
+games:
+  - Grand Theft Auto V
+category: mod
+authors:
+  - name: thejollyfatso
+    url: https://github.com/thejollyfatso
+platform: pcvr
+controls: 6dof
+status: alpha
+version: "v2.0.3"
+version_date: "2026-12-11"
+download_url: https://github.com/thejollyfatso/GTAVXR-CoopVXR/releases/latest
+source_url: https://github.com/thejollyfatso/GTAVXR-CoopVXR
+license: unknown
+required_files: GTA V with the GTAVXR Suite (built-in Script Host); ZeroTier One on both PCs
+known_bugs:
+  - Rough around the edges; many later features not yet confirmed in a two-player session
+  - Both players must use the same CoopVXR version
+notes: Two-player co-op add-on for GTAVXR using ScriptHookVDotNet 3 scripts over a private ZeroTier network.
+images:
+  - game: Grand Theft Auto V
+    file: images/gtavxr-coopvxr/grand-theft-auto-v.png
+    credit: Grand Theft Auto V grid by r_dsgnd (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/697152
+reviews:
+  - title: Grand Theft Auto V VR - GTAVXR / Is this The Perfect GTA V VR Mod? / 6DOF Motion Controls / PCVR
+    channel: NotAGameAddict
+    url: https://www.youtube.com/watch?v=jzejXf7YsXg
+  - title: "Grand Theft Auto V Legacy VR Mod WIP - Gameplay & Impressions on the Meta Quest 3 (PCVR) #gta5 #vr"
+    channel: FastLawyer
+    url: https://www.youtube.com/watch?v=mDGqyIAw-Ws
+added_by: bot
+discovered_via: https://github.com/thejollyfatso/GTAVXR-CoopVXR
+last_checked: "2026-12-11"

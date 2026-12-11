@@ -1,0 +1,31 @@
+name: DoWVR
+games:
+  - "Warhammer 40,000: Dawn of War – Definitive Edition"
+category: mod
+authors:
+  - name: tyoripoko
+    url: https://github.com/tyoripoko
+platform: pcvr
+headsets:
+  - Quest 3
+controls: 6dof
+status: stable
+version: "v1.0.1"
+version_date: "2026-12-10"
+download_url: https://github.com/tyoripoko/DoWVR/releases/latest
+source_url: https://github.com/tyoripoko/DoWVR
+license: unknown
+required_files: "Dawn of War: Definitive Edition (Steam), W40k.exe 2.11.0.4, game set to 2560x1440 with Modern hotkey preset"
+known_bugs:
+  - Only works with W40k.exe 2.11.0.4; a game update can break VR features
+  - Only 2560x1440 resolution is supported
+notes: Stereoscopic VR via OpenXR with two motion controllers; runs from a separate hard-linked VR copy of the game.
+images:
+  - game: "Warhammer 40,000: Dawn of War – Definitive Edition"
+    file: images/dowvr/warhammer-40-000-dawn-of-war-definitive-edition.png
+    credit: "Warhammer 40,000: Dawn of War - Definitive Edition grid by Moohoo (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/732710
+reviews: []
+added_by: bot
+discovered_via: https://github.com/tyoripoko/DoWVR
+last_checked: "2026-12-11"

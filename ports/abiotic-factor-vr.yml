@@ -8,8 +8,8 @@ authors:
 platform: pcvr
 controls: 6dof
 status: stable
-version: "Abiotic"
-version_date: "2026-12-02"
+version: "Truevr"
+version_date: "2026-12-10"
 download_url: https://github.com/Mcgooberston/AbioticFactorVR/releases/latest
 source_url: https://github.com/Mcgooberston/AbioticFactorVR
 license: unknown
@@ -30,4 +30,4 @@ reviews:
     url: https://www.youtube.com/watch?v=m6jepBRpA30
 added_by: bot
 discovered_via: https://github.com/Mcgooberston/AbioticFactorVR
-last_checked: "2026-12-03"
+last_checked: "2026-12-11"

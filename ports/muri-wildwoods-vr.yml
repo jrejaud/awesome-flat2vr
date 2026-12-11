@@ -1,0 +1,30 @@
+name: Muri Wildwoods VR
+games:
+  - Muri Wildwoods
+category: mod
+authors:
+  - name: King-EJ
+    url: https://github.com/King-EJ
+platform: pcvr
+controls: mixed
+status: alpha
+version: "v0.1.2"
+version_date: "2026-12-10"
+download_url: https://github.com/King-EJ/Muri-Wildwoods-VR/releases/latest
+source_url: https://github.com/King-EJ/Muri-Wildwoods-VR
+license: unknown
+required_files: Muri Wildwoods (PC) installed
+known_bugs: []
+notes: Uses Astien's OpenXR bridge; only tested with Virtual Desktop XR.
+images:
+  - game: Muri Wildwoods
+    file: images/muri-wildwoods-vr/muri-wildwoods.jpg
+    credit: "Muri: Wildwoods store art"
+    source_url: https://store.steampowered.com/app/3284200/
+reviews:
+  - title: Muri Wildwoods VR
+    channel: KingVR_PC
+    url: https://www.youtube.com/watch?v=OkTMcKdYdws
+added_by: bot
+discovered_via: https://github.com/King-EJ/Muri-Wildwoods-VR
+last_checked: "2026-12-11"

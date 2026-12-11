@@ -1,0 +1,33 @@
+name: Mik VR
+games:
+  - Mik
+category: mod
+authors:
+  - name: King-EJ
+    url: https://github.com/King-EJ
+platform: pcvr
+controls: 6dof
+status: alpha
+version: "Mik_VR"
+version_date: "2026-12-10"
+download_url: https://github.com/King-EJ/Mik-VR/releases/latest
+source_url: https://github.com/King-EJ/Mik-VR
+license: unknown
+required_files: Original Mik game install (PC)
+known_bugs: []
+notes: README v0.1.7; only tested with Virtual Desktop XR; uses Astien's OpenXR bridge and BepInEx.
+images:
+  - game: Mik
+    file: images/mik-vr/mik.jpg
+    credit: Mik store art
+    source_url: https://store.steampowered.com/app/2547010/
+reviews:
+  - title: Test Your Fear of Heights in MIK VR Mod - Native Stereo, Head-Tracking, and Motion Controls
+    channel: FastLawyer
+    url: https://www.youtube.com/watch?v=PdQBIHrykvE
+  - title: Geniesoft VR Rhythm Game with K-Pop at MIK 2020
+    channel: Geekazine
+    url: https://www.youtube.com/watch?v=aiaNdDDEz9M
+added_by: bot
+discovered_via: https://github.com/King-EJ/Mik-VR
+last_checked: "2026-12-11"

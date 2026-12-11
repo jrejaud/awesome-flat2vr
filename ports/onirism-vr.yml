@@ -1,0 +1,30 @@
+name: Onirism VR
+games:
+  - Onirism
+category: mod
+authors:
+  - name: ObeseCatLord
+    url: https://github.com/ObeseCatLord
+platform: pcvr
+controls: 6dof
+status: alpha
+version: "v0.1.0"
+version_date: "2026-12-11"
+download_url: https://github.com/ObeseCatLord/Onirism-VR/releases/latest
+source_url: https://github.com/ObeseCatLord/Onirism-VR
+license: unknown
+required_files: Onirism (Steam build 26486756), BepInEx 5.4.23.4 Unity Mono 64-bit (installer can set it up)
+known_bugs: []
+notes: BepInEx plugin using OpenXR on Direct3D 11, with Windows and Linux (Proton) installers.
+images:
+  - game: Onirism
+    file: images/onirism-vr/onirism.png
+    credit: Onirism grid by Akela (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/105353
+reviews:
+  - title: "Onirism UEVR Quest 3 #Onirism #keymailer #vr #vrgaming"
+    channel: Fitze VR
+    url: https://www.youtube.com/watch?v=czrCNB9UCh0
+added_by: bot
+discovered_via: https://github.com/ObeseCatLord/Onirism-VR
+last_checked: "2026-12-11"
