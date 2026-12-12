@@ -8,7 +8,7 @@ authors:
 platform: pcvr
 controls: 6dof
 status: alpha
-version: "v0.2.36"
+version: "v0.3.0-shura"
 version_date: "2026-12-11"
 download_url: https://github.com/endynamoo/tsushimavr/releases/latest
 source_url: https://github.com/endynamoo/tsushimavr
@@ -31,4 +31,4 @@ reviews:
     url: https://www.youtube.com/watch?v=L7NIei0xkEs
 added_by: bot
 discovered_via: https://github.com/endynamoo/tsushimavr
-last_checked: "2026-12-11"
+last_checked: "2026-12-12"

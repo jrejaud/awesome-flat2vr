@@ -1,0 +1,38 @@
+name: "TimeSplitters: Future Perfect VR"
+games:
+  - "TimeSplitters: Future Perfect"
+category: source-port
+authors:
+  - name: Yurgil
+    url: https://github.com/Yurgil
+platform: standalone
+headsets:
+  - Quest 3
+controls: 6dof
+status: alpha
+version: "quest-v0.3.110"
+version_date: "2026-11-27"
+download_url: https://github.com/Yurgil/timesplitters-future-perfect-quest3/releases/latest
+source_url: https://github.com/Yurgil/timesplitters-future-perfect-quest3
+license: GPL-3.0
+required_files: "Your own US Xbox copy of TimeSplitters: Future Perfect (title ID 45410066), as an ISO or extracted game folder"
+known_bugs:
+  - Quest 2 user reported a black screen after pressing Play
+  - Full campaign, every Arcade mode and sustained frame rate not established
+  - XMV videos are skipped
+notes: Statically recompiled to ARM64 with Vulkan and OpenXR, building on TheDoffman's PC recompilation.
+images:
+  - game: "TimeSplitters: Future Perfect"
+    file: images/timesplitters-future-perfect-vr/timesplitters-future-perfect.png
+    credit: "TimeSplitters: Future Perfect grid by Haxy (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/319538
+reviews:
+  - title: "Timesplitters: Future Perfect- VR"
+    channel: xHGNxKevin
+    url: https://www.youtube.com/watch?v=RgwIgnAQivY
+  - title: "TimeSplitters: Future Perfect VR on Quest 3 Standalone"
+    channel: Yurgil Viper
+    url: https://www.youtube.com/watch?v=yMOOt4O6xBM
+added_by: bot
+discovered_via: https://questports.vercel.app/ports/timesplitters-future-perfect-vr
+last_checked: "2026-12-12"

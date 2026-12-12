@@ -1,0 +1,27 @@
+name: DERELIKT VR
+games:
+  - DERELIKT
+category: mod
+authors:
+  - name: jfenton
+    url: https://github.com/jfenton
+platform: pcvr
+controls: 6dof
+status: stable
+version: "v1.0.0"
+version_date: "2026-12-11"
+download_url: https://github.com/jfenton/DERELIKTVR/releases/latest
+source_url: https://github.com/jfenton/DERELIKTVR
+license: MIT
+required_files: DERELIKT (full release) on Steam for Windows, plus a PC VR headset with an OpenXR runtime (SteamVR, Quest Link/Air Link, or Virtual Desktop)
+known_bugs: []
+notes: Unofficial mod with two-handed gun wielding, holstering, physical reloading and haptics.
+images:
+  - game: DERELIKT
+    file: images/derelikt-vr/derelikt.jpg
+    credit: DERELIKT store art
+    source_url: https://store.steampowered.com/app/3810510/
+reviews: []
+added_by: bot
+discovered_via: https://github.com/jfenton/DERELIKTVR
+last_checked: "2026-12-12"

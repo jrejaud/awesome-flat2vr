@@ -8,8 +8,8 @@ authors:
 platform: pcvr
 controls: 6dof
 status: beta
-version: "v1669"
-version_date: "2026-12-07"
+version: "v1739"
+version_date: "2026-12-11"
 download_url: https://github.com/Hollownett/dishonored2-vr/releases/latest
 source_url: https://github.com/Hollownett/dishonored2-vr
 license: unknown
@@ -31,4 +31,4 @@ reviews:
     url: https://www.youtube.com/watch?v=SIVYcIaLrgU
 added_by: bot
 discovered_via: https://github.com/Hollownett/dishonored2-vr
-last_checked: "2026-12-09"
+last_checked: "2026-12-12"

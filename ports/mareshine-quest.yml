@@ -1,0 +1,30 @@
+name: Mareshine Quest
+games:
+  - Super Mario Sunshine
+category: source-port
+authors:
+  - name: Trastorillo
+    url: https://github.com/Trastorillo
+platform: standalone
+headsets:
+  - Quest 3
+controls: 6dof
+status: beta
+version: "v2.5-quest"
+version_date: "2026-12-11"
+download_url: https://github.com/Trastorillo/mareshinequest/releases/latest
+source_url: https://github.com/Trastorillo/mareshinequest
+homepage: https://questports.vercel.app/ports/mareshine-quest
+license: unknown
+required_files: Own Super Mario Sunshine disc image (North America, GMSE01, revision 0, .iso); European disc (GMSP01) for other languages
+known_bugs: []
+notes: Offers window, tabletop diorama and immersive modes, built on OpenXR from the Super Mario Sunshine decompilation.
+images:
+  - game: Super Mario Sunshine
+    file: images/mareshine-quest/super-mario-sunshine.png
+    credit: Super Mario Sunshine grid by Trimint123 (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/106342
+reviews: []
+added_by: bot
+discovered_via: https://questports.vercel.app/ports/mareshine-quest
+last_checked: "2026-12-12"

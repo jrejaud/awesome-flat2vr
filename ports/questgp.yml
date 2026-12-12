@@ -1,0 +1,38 @@
+name: QuestGP
+games:
+  - Mario Kart Arcade GP
+  - Mario Kart Arcade GP 2
+category: source-port
+authors:
+  - name: Trastorillo
+    url: https://github.com/Trastorillo
+platform: standalone
+headsets:
+  - Quest 3
+controls: 3dof
+status: beta
+version: "v1.4"
+version_date: "2026-12-05"
+download_url: https://github.com/Trastorillo/QuestGP/releases/latest
+source_url: https://github.com/Trastorillo/QuestGP
+homepage: https://opengp.officiallysp.net
+license: GPL-3.0
+required_files: Your own disc images (.iso or .gcm) of Mario Kart Arcade GP and/or GP 2; a Windows PC is needed to build the APK from them.
+known_bugs: []
+notes: Static recompilation based on OpenGP; release is a Windows build kit that builds the APK from the user's own disc images.
+images:
+  - game: Mario Kart Arcade GP
+    file: images/questgp/mario-kart-arcade-gp.png
+    credit: Mario Kart Arcade GP grid by David0Mario (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/182414
+  - game: Mario Kart Arcade GP 2
+    file: images/questgp/mario-kart-arcade-gp-2.png
+    credit: Mario Kart Arcade GP 2 grid by Choko (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/28870
+reviews:
+  - title: Mario Kart Arcade GP 2 VR Quest 3
+    channel: SuperGamer Shin
+    url: https://www.youtube.com/watch?v=u82QpzGBpjs
+added_by: bot
+discovered_via: https://questports.vercel.app/ports/mario-kart-arcade-gp-vr
+last_checked: "2026-12-12"

@@ -8,8 +8,8 @@ authors:
 platform: pcvr
 controls: gamepad
 status: beta
-version: "build-151"
-version_date: "2026-12-09"
+version: "build-153"
+version_date: "2026-12-12"
 download_url: https://github.com/preseznik/StuntRaceFXPC/releases/latest
 source_url: https://github.com/preseznik/StuntRaceFXPC
 license: unknown
@@ -24,4 +24,4 @@ images:
 reviews: []
 added_by: bot
 discovered_via: https://github.com/preseznik/StuntRaceFXPC
-last_checked: "2026-12-10"
+last_checked: "2026-12-12"

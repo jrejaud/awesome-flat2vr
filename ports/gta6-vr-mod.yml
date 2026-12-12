@@ -1,0 +1,33 @@
+name: gta6-vr-mod
+games:
+  - Grand Theft Auto VI
+category: mod
+authors:
+  - name: jokinclown1
+    url: https://github.com/jokinclown1
+platform: pcvr
+headsets:
+  - PS VR2
+controls: gamepad
+status: alpha
+version: "v69"
+version_date: "2026-12-12"
+download_url: https://github.com/jokinclown1/gta6-vr-mod/releases/latest
+source_url: https://github.com/jokinclown1/gta6-vr-mod
+license: MIT
+required_files: GTA VI PC-translated Xbox build 1.0.2.1 (game_scarlett_master.exe) running on the Vodka runtime; NVIDIA GPU with DLSS; SteamVR
+known_bugs:
+  - Motion controls are not implemented; Sense controllers work only as a regular gamepad
+  - Without DLSS you get head tracking but no 3D
+  - Only works on game build 1.0.2.1
+  - Tested on one PC only (PS VR2)
+notes: Head tracking and depth-based stereo 3D with the HUD as a flat layer; head aiming in first person.
+images:
+  - game: Grand Theft Auto VI
+    file: images/gta6-vr-mod/grand-theft-auto-vi.png
+    credit: Grand Theft Auto VI grid by Zodiac95 (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/791834
+reviews: []
+added_by: bot
+discovered_via: https://github.com/jokinclown1/gta6-vr-mod
+last_checked: "2026-12-12"

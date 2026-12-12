@@ -1,0 +1,33 @@
+name: Borderlands 2 VR Standalone
+games:
+  - Borderlands 2 VR
+category: source-port
+authors:
+  - name: Charliebear31
+    url: https://github.com/Charliebear31
+platform: standalone
+headsets:
+  - Quest 2
+  - Quest 3
+controls: 6dof
+status: beta
+version: "v0.4"
+version_date: "2026-12-11"
+download_url: https://github.com/Charliebear31/borderlands2-vr-standalone/releases/latest
+source_url: https://github.com/Charliebear31/borderlands2-vr-standalone
+homepage: https://questports.vercel.app/ports/borderlands-2-vr-standalone
+license: MIT
+required_files: Own copy of Borderlands 2 VR on Steam (app 991260), about 10.8 GB of game files
+known_bugs:
+  - About 30 fps in levels on Quest 2
+  - Work in progress; first launch takes longer
+notes: Static recompile of the PC exe to ARM64 with DXVK and OpenVR-to-OpenXR translation; runs natively on Quest.
+images:
+  - game: Borderlands 2 VR
+    file: images/borderlands-2-vr-standalone/borderlands-2-vr.png
+    credit: Borderlands 2 VR grid by Snakerov (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/468690
+reviews: []
+added_by: bot
+discovered_via: https://questports.vercel.app/ports/borderlands-2-vr-standalone
+last_checked: "2026-12-12"

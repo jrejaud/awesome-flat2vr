@@ -1,0 +1,37 @@
+name: First Light VR
+games:
+  - 007 First Light
+category: mod
+authors:
+  - name: gjc9620
+    url: https://github.com/gjc9620
+platform: pcvr
+controls: gamepad
+status: alpha
+version: "0.1.0-preview.11"
+version_date: "2026-12-12"
+download_url: https://github.com/gjc9620/007-first-light-vr/releases/latest
+source_url: https://github.com/gjc9620/007-first-light-vr
+license: unknown
+required_files: 007 First Light Windows x64 Retail 1.4.0.0 plus the ZKntSDK build (ZKntSdk-0.0.0-e4af600-Release); SteamVR headset
+known_bugs:
+  - Faces or floors may be too bright in chapter 14
+  - Some levels lack buildings, lighting or HUD
+  - Cutscene camera and brightness may differ
+  - No head 6DoF or motion controller support yet
+notes: Menus show on a SteamVR theatre screen; supported story scenes render stereo via two game cameras, using original gamepad or keyboard/mouse controls.
+images:
+  - game: 007 First Light
+    file: images/first-light-vr/007-first-light.png
+    credit: 007 First Light grid by lrnolivia (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/829699
+reviews:
+  - title: "007 First Light VR Mod (Luke Ross) #VRMod"
+    channel: Paradise Decay
+    url: https://www.youtube.com/watch?v=hfN2wu9eVyI
+  - title: 007 First Light VR Performance / R.E.A.L. VR Mod / Meta Quest 3 + RTX 4080 Super
+    channel: NotAGameAddict
+    url: https://www.youtube.com/watch?v=bkY1nSzsIW8
+added_by: bot
+discovered_via: https://github.com/gjc9620/007-first-light-vr
+last_checked: "2026-12-12"

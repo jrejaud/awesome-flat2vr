@@ -8,7 +8,7 @@ authors:
 platform: pcvr
 controls: mixed
 status: alpha
-version: "v0.1.0"
+version: "WinterWhiskersVR"
 version_date: "2026-12-11"
 download_url: https://github.com/King-EJ/Winter-Whiskers-VR/releases/latest
 source_url: https://github.com/King-EJ/Winter-Whiskers-VR
@@ -24,4 +24,4 @@ images:
 reviews: []
 added_by: bot
 discovered_via: https://github.com/King-EJ/Winter-Whiskers-VR
-last_checked: "2026-12-11"
+last_checked: "2026-12-12"

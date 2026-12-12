@@ -1,0 +1,33 @@
+name: Journey VR (Unofficial)
+games:
+  - Journey
+category: mod
+authors:
+  - name: jfenton
+    url: https://github.com/jfenton
+platform: pcvr
+controls: 6dof
+status: stable
+version: "v1.0.0"
+version_date: "2026-12-11"
+download_url: https://github.com/jfenton/JourneyVR/releases/latest
+source_url: https://github.com/jfenton/JourneyVR
+license: MIT
+required_files: Journey for Windows (Epic Games Store or Steam release)
+known_bugs: []
+notes: Proxy d3d11.dll overlay with OpenXR; includes an experimental first-person view and spatial audio on the Steam version.
+images:
+  - game: Journey
+    file: images/journey-vr-unofficial/journey.png
+    credit: Journey grid by CrAzYpEnGuIn (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/311367
+reviews:
+  - title: "Robinson: The Journey VR Gameplay: Let's Play Robinson The Journey on PSVR - PET DINOSAUR 4D"
+    channel: Outside Xtra
+    url: https://www.youtube.com/watch?v=jJRQY4ASUBM
+  - title: Portals of Wandering VR — Immersive Stereo 3D Journey • Space Ambient Music | 4K
+    channel: VIATMOS
+    url: https://www.youtube.com/watch?v=Iz9ZBeztol0
+added_by: bot
+discovered_via: https://github.com/jfenton/JourneyVR
+last_checked: "2026-12-12"

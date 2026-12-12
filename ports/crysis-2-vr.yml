@@ -1,0 +1,36 @@
+name: Crysis 2 VR
+games:
+  - Crysis 2
+category: mod
+authors:
+  - name: Archi3KGB
+    url: https://github.com/Archi3KGB
+platform: pcvr
+headsets:
+  - Quest 3
+controls: 6dof
+status: alpha
+version: "v0.2.0-preview.2-test.1"
+version_date: "2026-12-11"
+download_url: https://github.com/Archi3KGB/crysis2-vr/releases/latest
+source_url: https://github.com/Archi3KGB/crysis2-vr
+license: unknown
+required_files: Original Crysis 2 (2011) patched to 1.9 and Crysis 2 Mod SDK 1.1
+known_bugs:
+  - Campaign coverage is still in progress (early preview)
+notes: Adds stereoscopic rendering, tracked hands, two-handed weapons, wrist HUD and VR menus; works via Virtual Desktop, Quest Link or system OpenXR.
+images:
+  - game: Crysis 2
+    file: images/crysis-2-vr/crysis-2.png
+    credit: Crysis 2 grid by Jesus (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/25842
+reviews:
+  - title: 3D Crysis 2 - VR Virtual Reality Vídeo Google Cardboard VR Box
+    channel: 3D 'n' Play
+    url: https://www.youtube.com/watch?v=XfdVrg3zkp0
+  - title: Crysis 2 - Maximum Edition VR Performance / New VR Mod with 6DOF Motion Controls / PCVR
+    channel: NotAGameAddict
+    url: https://www.youtube.com/watch?v=qolUcmw0tnI
+added_by: bot
+discovered_via: https://github.com/Archi3KGB/crysis2-vr
+last_checked: "2026-12-12"
