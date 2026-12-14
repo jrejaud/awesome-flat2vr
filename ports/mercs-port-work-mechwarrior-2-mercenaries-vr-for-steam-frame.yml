@@ -1,0 +1,29 @@
+name: "Mercs-Port-work (MechWarrior 2: Mercenaries VR for Steam Frame)"
+games:
+  - "MechWarrior 2: Mercenaries"
+category: source-port
+authors:
+  - name: astromaddie
+    url: https://github.com/astromaddie
+platform: standalone
+headsets:
+  - Steam Frame
+controls: mixed
+status: alpha
+version: "frame-v0.1.1"
+version_date: "2026-12-13"
+download_url: https://github.com/astromaddie/Mercs-Port-work/releases/latest
+source_url: https://github.com/astromaddie/Mercs-Port-work
+license: unknown
+required_files: "Original MechWarrior 2: Mercenaries DOS retail CD (BIN/CUE, ISO or extracted disc)"
+known_bugs: []
+notes: Adapted from BatMahn's Mercs-Port; runs as a native ARM64 SteamOS OpenXR app on Steam Frame.
+images:
+  - game: "MechWarrior 2: Mercenaries"
+    file: images/mercs-port-work-mechwarrior-2-mercenaries-vr-for-steam-frame/mechwarrior-2-mercenaries.png
+    credit: "MechWarrior 2: Mercenaries grid by Deus_Maximus (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/317682
+reviews: []
+added_by: bot
+discovered_via: https://github.com/astromaddie/Mercs-Port-work
+last_checked: "2026-12-14"

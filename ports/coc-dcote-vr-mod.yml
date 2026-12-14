@@ -1,0 +1,37 @@
+name: coc-dcote-vr-mod
+games:
+  - "Call of Cthulhu: Dark Corners of the Earth"
+category: mod
+authors:
+  - name: Matheus-96
+    url: https://github.com/Matheus-96
+platform: pcvr
+headsets:
+  - Quest 2
+controls: 6dof
+status: alpha
+version: "v0.5.0"
+version_date: "2026-12-13"
+download_url: https://github.com/Matheus-96/coc-dcote-vr-mod/releases/latest
+source_url: https://github.com/Matheus-96/coc-dcote-vr-mod
+license: unknown
+required_files: "GOG version 1.0(A) of Call of Cthulhu: Dark Corners of the Earth with HD Patch 1.3; Virtual Desktop and Streamer"
+known_bugs:
+  - Two-handed flashlight lightly tested on headset; lightning gun not checked
+  - Zip not tested on a clean install
+notes: Stereo VR with head-tracked camera, Touch controller arms and weapons, weapon wheel, and a config GUI; streams via Virtual Desktop.
+images:
+  - game: "Call of Cthulhu: Dark Corners of the Earth"
+    file: images/coc-dcote-vr-mod/call-of-cthulhu-dark-corners-of-the-earth.png
+    credit: "Call of Cthulhu: Dark Corners of the Earth grid by Adam (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/2214
+reviews:
+  - title: "Call of Cthulhu: Dark Corners of the Earth VR Performance / New VR Mod with 6DOF Motion Controls"
+    channel: NotAGameAddict
+    url: https://www.youtube.com/watch?v=EYpwH1fpZeI
+  - title: "Call of Cthulhu: Dark Corners of the Earth [PART 3] - VR Gameplay No commentary"
+    channel: MouthlessScream Games
+    url: https://www.youtube.com/watch?v=26W7hCpKA0w
+added_by: bot
+discovered_via: https://github.com/Matheus-96/coc-dcote-vr-mod
+last_checked: "2026-12-14"

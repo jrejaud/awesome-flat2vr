@@ -8,8 +8,8 @@ authors:
 platform: pcvr
 controls: gamepad
 status: alpha
-version: "0.1.0-preview.11"
-version_date: "2026-12-12"
+version: "v0.1.0-dev.openxr.26"
+version_date: "2026-12-13"
 download_url: https://github.com/gjc9620/007-first-light-vr/releases/latest
 source_url: https://github.com/gjc9620/007-first-light-vr
 license: unknown
@@ -34,4 +34,4 @@ reviews:
     url: https://www.youtube.com/watch?v=bkY1nSzsIW8
 added_by: bot
 discovered_via: https://github.com/gjc9620/007-first-light-vr
-last_checked: "2026-12-12"
+last_checked: "2026-12-14"

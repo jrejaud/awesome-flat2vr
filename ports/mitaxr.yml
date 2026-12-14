@@ -1,0 +1,30 @@
+name: MitaXR
+games:
+  - MiSide
+category: source-port
+authors:
+  - name: alferiko
+    url: https://github.com/alferiko
+platform: standalone
+headsets:
+  - Quest 3
+controls: 6dof
+status: alpha
+version: "v0.6.2"
+version_date: "2026-12-14"
+download_url: https://github.com/alferiko/mitaxr-releases/releases/latest
+source_url: https://github.com/alferiko/mitaxr-releases
+homepage: https://alferiko.github.io/mitaxr-releases/
+license: unknown
+required_files: Owned copy of MiSide on Steam (downloaded to the headset via the launcher's Steam sign-in)
+known_bugs: []
+notes: Built on the Kir Alban Team Android port; repo contains APK releases and docs only, no source.
+images:
+  - game: MiSide
+    file: images/mitaxr/miside.png
+    credit: MiSide grid by Snakerov (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/524972
+reviews: []
+added_by: bot
+discovered_via: https://github.com/alferiko/mitaxr-releases
+last_checked: "2026-12-14"

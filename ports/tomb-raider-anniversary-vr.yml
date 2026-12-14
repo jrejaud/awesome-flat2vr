@@ -1,0 +1,33 @@
+name: "Tomb Raider: Anniversary VR"
+games:
+  - "Tomb Raider: Anniversary"
+category: mod
+authors:
+  - name: RototRobot
+    url: https://github.com/RototRobot
+platform: pcvr
+controls: 6dof
+status: beta
+version: "0.0.10"
+version_date: "2026-12-14"
+download_url: https://github.com/RototRobot/Tomb-Raider-Anniversary-VR-Port/releases/latest
+source_url: https://github.com/RototRobot/Tomb-Raider-Anniversary-VR-Port
+license: Apache-2.0
+required_files: "Tomb Raider: Anniversary for PC (Steam or GOG)"
+known_bugs: []
+notes: D3D9 proxy with a DXVK fork, using OpenXR with an OpenVR fallback. It has a VR third-person camera and an optional first-person mode with physical ledge and ladder climbing.
+images:
+  - game: "Tomb Raider: Anniversary"
+    file: images/tomb-raider-anniversary-vr/tomb-raider-anniversary.png
+    credit: "Tomb Raider: Anniversary grid by Flammington Studios (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/99261
+reviews:
+  - title: What if Tomb Raider Anniversary was remade as a VR title?!
+    channel: Greg Wagner
+    url: https://www.youtube.com/watch?v=563dJZ2nq8M
+  - title: Happy late Tomb Raider anniversary!  Tomb Raider Legend VR!
+    channel: Midnight Mechanic
+    url: https://www.youtube.com/watch?v=eLooJVZGDK4
+added_by: bot
+discovered_via: https://github.com/RototRobot/Tomb-Raider-Anniversary-VR-Port
+last_checked: "2026-12-14"

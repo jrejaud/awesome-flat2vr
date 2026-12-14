@@ -1,0 +1,34 @@
+name: ac7-uevr-fixes
+games:
+  - "Ace Combat 7: Skies Unknown"
+category: profile
+authors:
+  - name: strayer
+    url: https://github.com/strayer
+platform: pcvr
+controls: gamepad
+status: beta
+version: "v0.1.0-rc.1"
+version_date: "2026-12-13"
+download_url: https://github.com/strayer/ac7-uevr-fixes/releases/latest
+source_url: https://github.com/strayer/ac7-uevr-fixes
+license: MIT
+required_files: "Ace Combat 7: Skies Unknown (Steam), UEVR, and an existing AC7 UEVR profile (Kosnag's UEVR Compatibility Mod, Pande4360's HMCS HUD profile)"
+known_bugs:
+  - Not every weapon has been tested yet
+notes: Adds a 3D lead-computing gun sight, bunker buster indicator, first and third person views, subtitles, readable menus and a desktop window on top of an existing UEVR profile.
+images:
+  - game: "Ace Combat 7: Skies Unknown"
+    file: images/ac7-uevr-fixes/ace-combat-7-skies-unknown.png
+    credit: "Ace Combat 7: Skies Unknown grid by Naymarak (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/425784
+reviews:
+  - title: "Ace Combat 7: Skies Unknown / UEVR Mod / This is Essential VR Gaming!!"
+    channel: Headset-VR
+    url: https://www.youtube.com/watch?v=BTHxwMs30xg
+  - title: "ODRZUTOWCEM na PS VR! Ace Combat 7: Skies Unknown"
+    channel: Demonidias
+    url: https://www.youtube.com/watch?v=V37nfdaTQD8
+added_by: bot
+discovered_via: https://github.com/strayer/ac7-uevr-fixes
+last_checked: "2026-12-14"

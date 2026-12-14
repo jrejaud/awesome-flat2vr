@@ -10,8 +10,8 @@ headsets:
   - Quest 3
 controls: 6dof
 status: alpha
-version: "v0.2.0-preview.2-test.1"
-version_date: "2026-12-11"
+version: "v0.2.1"
+version_date: "2026-12-13"
 download_url: https://github.com/Archi3KGB/crysis2-vr/releases/latest
 source_url: https://github.com/Archi3KGB/crysis2-vr
 license: unknown
@@ -33,4 +33,4 @@ reviews:
     url: https://www.youtube.com/watch?v=qolUcmw0tnI
 added_by: bot
 discovered_via: https://github.com/Archi3KGB/crysis2-vr
-last_checked: "2026-12-12"
+last_checked: "2026-12-14"

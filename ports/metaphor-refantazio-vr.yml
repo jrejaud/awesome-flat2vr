@@ -1,0 +1,27 @@
+name: "Metaphor: ReFantazio VR"
+games:
+  - "Metaphor: ReFantazio"
+category: mod
+authors:
+  - name: BerZerker96
+    url: https://github.com/BerZerker96
+platform: pcvr
+controls: mixed
+status: alpha
+version: "v1"
+version_date: "2026-12-12"
+download_url: https://github.com/BerZerker96/Metaphor-ReFantazio-VR/releases/latest
+source_url: https://github.com/BerZerker96/Metaphor-ReFantazio-VR
+license: GPL-3.0
+required_files: "Metaphor: ReFantazio (Steam, Windows x64)"
+known_bugs: []
+notes: Stereo 3D with head tracking, first person, VR menu and theater mode for any OpenXR headset; README badge shows 0.7.5-alpha.
+images:
+  - game: "Metaphor: ReFantazio"
+    file: images/metaphor-refantazio-vr/metaphor-refantazio.jpg
+    credit: "Metaphor: ReFantazio grid by MassiveGoods (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/399011
+reviews: []
+added_by: bot
+discovered_via: https://github.com/BerZerker96/Metaphor-ReFantazio-VR
+last_checked: "2026-12-14"

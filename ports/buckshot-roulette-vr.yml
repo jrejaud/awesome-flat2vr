@@ -10,8 +10,8 @@ headsets:
   - Quest 3
 controls: 6dof
 status: stable
-version: "v1.0.3"
-version_date: "2026-11-06"
+version: "v2.0.0"
+version_date: "2026-12-12"
 download_url: https://github.com/KMielnik/Buckshot-Roulette-VR-Mod/releases/latest
 source_url: https://github.com/KMielnik/Buckshot-Roulette-VR-Mod
 license: MIT
@@ -32,4 +32,4 @@ reviews:
     url: https://www.youtube.com/watch?v=CblZIoXzV44
 added_by: bot
 discovered_via: https://github.com/KMielnik/Buckshot-Roulette-VR-Mod
-last_checked: "2026-11-07"
+last_checked: "2026-12-14"

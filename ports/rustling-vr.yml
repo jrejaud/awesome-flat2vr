@@ -1,0 +1,29 @@
+name: Rustling VR
+games:
+  - "Minecraft: Java Edition"
+category: source-port
+authors:
+  - name: gman-667
+    url: https://github.com/gman-667
+platform: standalone
+headsets:
+  - Quest
+controls: 6dof
+status: alpha
+version: "beta"
+version_date: "2026-12-13"
+download_url: https://github.com/gman-667/Rustling-vr/releases/latest
+source_url: https://github.com/gman-667/Rustling-vr
+license: unknown
+required_files: "Your own legally obtained copy of Minecraft: Java Edition 26.3"
+known_bugs: []
+notes: Fork of Starling (Rust-based Android Minecraft port) with a Rust port of Vivecraft's features over OpenXR; the release notes just say 'test'.
+images:
+  - game: "Minecraft: Java Edition"
+    file: images/rustling-vr/minecraft-java-edition.png
+    credit: "Minecraft: Java Edition grid by CheatFreak (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/65746
+reviews: []
+added_by: bot
+discovered_via: https://github.com/gman-667/Rustling-vr
+last_checked: "2026-12-14"

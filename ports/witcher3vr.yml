@@ -1,0 +1,38 @@
+name: Witcher3VR
+games:
+  - "The Witcher 3: Wild Hunt"
+category: mod
+authors:
+  - name: CastleTroy28
+    url: https://github.com/CastleTroy28
+platform: pcvr
+headsets:
+  - Quest 3
+controls: 6dof
+status: alpha
+version: "v0.97.358-pre-alpha"
+version_date: "2026-12-14"
+download_url: https://github.com/CastleTroy28/Witcher3VR/releases/latest
+source_url: https://github.com/CastleTroy28/Witcher3VR
+license: proprietary
+required_files: The Witcher 3 on Steam, version 5.02, DirectX 12 executable; NVIDIA RTX card with DLSS
+known_bugs:
+  - People's bodies can jerk for a moment while the head is held still
+  - Not every game mechanic is done; the game likely can't be finished
+  - Not tested with other mods
+notes: Source code not published; free to download, all rights reserved; Quest 3 tethered to PC only tested.
+images:
+  - game: "The Witcher 3: Wild Hunt"
+    file: images/witcher3vr/the-witcher-3-wild-hunt.png
+    credit: "The Witcher 3: Wild Hunt grid by r_dsgnd (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/696973
+reviews:
+  - title: I Finally Tried The Witcher 3 VR Mod!
+    channel: ReaperzVR
+    url: https://www.youtube.com/watch?v=owIvBBtChic
+  - title: "The Witcher 3: Wild Hunt VR Performance / NEW VR Mod in 2026 / Meta Quest 3 + RTX 4080 Super"
+    channel: NotAGameAddict
+    url: https://www.youtube.com/watch?v=ZghPdR9i1D4
+added_by: bot
+discovered_via: https://github.com/CastleTroy28/Witcher3VR
+last_checked: "2026-12-14"

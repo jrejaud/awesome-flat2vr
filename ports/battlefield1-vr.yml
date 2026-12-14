@@ -1,0 +1,35 @@
+name: Battlefield1-VR
+games:
+  - Battlefield 1
+category: mod
+authors:
+  - name: WeeklyTeen
+    url: https://github.com/WeeklyTeen
+platform: pcvr
+headsets:
+  - Pico 4
+controls: 6dof
+status: alpha
+version: "v0.0.1"
+version_date: "2026-12-13"
+download_url: https://github.com/WeeklyTeen/Battlefield1-VR/releases/latest
+source_url: https://github.com/WeeklyTeen/Battlefield1-VR
+license: unknown
+required_files: Legitimate copy of Battlefield 1 (Steam or EA App), set to DirectX 11
+known_bugs: []
+notes: Single-player campaign only, offline. The launcher can restore the original files for online multiplayer.
+images:
+  - game: Battlefield 1
+    file: images/battlefield1-vr/battlefield-1.png
+    credit: Battlefield 1 grid by QuiGonJinnah (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/28371
+reviews:
+  - title: So They Made Battlefield 1 Vr
+    channel: Downloadable Content
+    url: https://www.youtube.com/watch?v=YImrSXRAYzM
+  - title: BATTLEFIELD 1 - VR MODE CHEAP AND EASY
+    channel: Dunem
+    url: https://www.youtube.com/watch?v=VyzEz76hgmY
+added_by: bot
+discovered_via: https://github.com/WeeklyTeen/Battlefield1-VR
+last_checked: "2026-12-14"

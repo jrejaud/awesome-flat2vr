@@ -1,0 +1,36 @@
+name: HSFVR
+games:
+  - Starfield
+category: mod
+authors:
+  - name: Homflattovr
+    url: https://github.com/Homflattovr
+platform: pcvr
+headsets:
+  - Quest 3
+controls: 6dof
+status: alpha
+version: "v0.1.1-alpha"
+version_date: "2026-12-13"
+download_url: https://github.com/Homflattovr/HSFVR/releases/latest
+source_url: https://github.com/Homflattovr/HSFVR
+license: MIT
+required_files: Starfield on Steam, version 1.16.244
+known_bugs:
+  - Frame Generation does not work with the mod
+notes: OpenXR only, tested with VDXR via Virtual Desktop on Quest 3; install by unzipping dxgi.dll and openxr_loader.dll next to Starfield.exe.
+images:
+  - game: Starfield
+    file: images/hsfvr/starfield.png
+    credit: Starfield grid by TheWaslijn (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/337523
+reviews:
+  - title: "Starfield In VR Is An INSANE Experience! Easy Step By Step Guide! #vr #virtualreality"
+    channel: CITIZXN TV
+    url: https://www.youtube.com/watch?v=UKt2utvotxA
+  - title: GENESIS - A Star Wars FULL CONVERSION MOD for Starfield in VR!
+    channel: Paradise Decay
+    url: https://www.youtube.com/watch?v=cJ9ccj92xNM
+added_by: bot
+discovered_via: https://github.com/Homflattovr/HSFVR
+last_checked: "2026-12-14"

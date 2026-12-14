@@ -1,0 +1,30 @@
+name: Rebel Strike VR for Steam Frame
+games:
+  - "Star Wars Rogue Squadron III: Rebel Strike"
+category: source-port
+authors:
+  - name: astromaddie
+    url: https://github.com/astromaddie
+platform: standalone
+headsets:
+  - Steam Frame
+controls: gamepad
+status: alpha
+version: "v0.1.0"
+version_date: "2026-12-13"
+download_url: https://github.com/astromaddie/rebel-strike-vr-steam-frame/releases/latest
+source_url: https://github.com/astromaddie/rebel-strike-vr-steam-frame
+license: MIT
+required_files: "Your own GameCube dump of Star Wars Rogue Squadron III: Rebel Strike, USA, GLRE64 revision 1 (ISO or CISO)"
+known_bugs:
+  - The Windows build's headset and monitor co-op mode isn't included
+notes: Port of Red Three 0.3.2 running natively on Steam Frame via Linux ARM64, Vulkan and OpenXR, with chase and cockpit views.
+images:
+  - game: "Star Wars Rogue Squadron III: Rebel Strike"
+    file: images/rebel-strike-vr-for-steam-frame/star-wars-rogue-squadron-iii-rebel-strike.png
+    credit: "Star Wars: Rogue Squadron III - Rebel Strike grid by howitzer79 (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/377282
+reviews: []
+added_by: bot
+discovered_via: https://github.com/astromaddie/rebel-strike-vr-steam-frame
+last_checked: "2026-12-14"

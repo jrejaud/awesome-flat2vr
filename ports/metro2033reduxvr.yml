@@ -1,0 +1,33 @@
+name: Metro2033ReduxVR
+games:
+  - Metro 2033 Redux
+category: mod
+authors:
+  - name: D-Rey86
+    url: https://github.com/D-Rey86
+platform: pcvr
+controls: 6dof
+status: beta
+version: "v0.1.0-beta.6"
+version_date: "2026-12-14"
+download_url: https://github.com/D-Rey86/Metro2033ReduxVR/releases/latest
+source_url: https://github.com/D-Rey86/Metro2033ReduxVR
+license: GPL-3.0
+required_files: Metro 2033 Redux Legacy 1.0.0.3 on Steam or GOG (Windows 10/11)
+known_bugs: []
+notes: Supports SteamVR and OpenXR with room-scale tracking, motion-controller aiming and an in-headset VR menu.
+images:
+  - game: Metro 2033 Redux
+    file: images/metro2033reduxvr/metro-2033-redux.jpg
+    credit: Metro 2033 Redux grid by Scout339 (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/31895
+reviews:
+  - title: And Now Even Metro 2033 Redux Has Recieved The VR Treatment...Initial Impressions Anyone?
+    channel: TheReclusiveGamer
+    url: https://www.youtube.com/watch?v=99FBkiSXXm8
+  - title: METRO 2033 Redux VR Performance / New VR Mod with 6DOF Motion Controls / Quest 3 + RTX 4080 Super
+    channel: NotAGameAddict
+    url: https://www.youtube.com/watch?v=4N6bHM1O9Jg
+added_by: bot
+discovered_via: https://github.com/D-Rey86/Metro2033ReduxVR
+last_checked: "2026-12-14"
