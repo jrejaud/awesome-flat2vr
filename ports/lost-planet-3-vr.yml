@@ -10,8 +10,8 @@ headsets:
   - Quest 3
 controls: 6dof
 status: beta
-version: "v0.9"
-version_date: "2026-12-09"
+version: "v0.9.5"
+version_date: "2026-12-14"
 download_url: https://github.com/BenjaminDotzauert/lost-planet-3-vr/releases/latest
 source_url: https://github.com/BenjaminDotzauert/lost-planet-3-vr
 homepage: https://benjamindotzauert.github.io/lost-planet-3-vr/
@@ -31,4 +31,4 @@ reviews:
     url: https://www.youtube.com/watch?v=U7yQCdeuST8
 added_by: bot
 discovered_via: https://github.com/BenjaminDotzauert/lost-planet-3-vr
-last_checked: "2026-12-10"
+last_checked: "2026-12-15"

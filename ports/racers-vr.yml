@@ -1,0 +1,30 @@
+name: Racers VR
+games:
+  - LEGO Racers
+category: source-port
+authors:
+  - name: Craighead Labs
+    url: https://github.com/RyanCraighead
+platform: standalone
+headsets:
+  - Meta Quest
+controls: gamepad
+status: alpha
+version: "v0.1.0-alpha.8"
+version_date: "2026-12-13"
+download_url: https://github.com/RyanCraighead/racers-vr-releases/releases/latest
+source_url: https://github.com/RyanCraighead/racers-vr-releases
+homepage: https://sidequestvr.com/app/64038
+license: unknown
+required_files: Installed PC copy of LEGO Racers (entire game folder copied to the Quest)
+known_bugs: []
+notes: Unofficial fan port; play seated, fast turns and warp effects may cause discomfort.
+images:
+  - game: LEGO Racers
+    file: images/racers-vr/lego-racers.png
+    credit: LEGO Racers grid by CarJem Generations (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/205791
+reviews: []
+added_by: bot
+discovered_via: https://sidequestvr.com/app/64038
+last_checked: "2026-12-15"

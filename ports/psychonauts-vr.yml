@@ -1,0 +1,35 @@
+name: psychonauts-vr
+games:
+  - Psychonauts
+category: mod
+authors:
+  - name: TefMeister
+    url: https://github.com/TefMeister
+platform: pcvr
+controls: 3dof
+status: alpha
+version: "v0.1.8-alpha"
+version_date: "2026-09-12"
+download_url: https://github.com/TefMeister/psychonauts-vr/releases/latest
+source_url: https://github.com/TefMeister/psychonauts-vr
+license: unknown
+required_files: Psychonauts (2005, Double Fine) PC install
+known_bugs:
+  - Picture is stretchy and shaky as the head moves, may cause severe motion sickness
+  - Not ready for a full playthrough
+notes: d3d9.dll proxy rendering stereo to SteamVR with experimental head tracking; development is paused since another Psychonauts VR port was released.
+images:
+  - game: Psychonauts
+    file: images/psychonauts-vr/psychonauts.jpg
+    credit: Psychonauts grid by Rick Deckard (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/346711
+reviews:
+  - title: Psychonauts on PS VR is Smart, Hilarious, and Creative - E3 2016
+    channel: IGN
+    url: https://www.youtube.com/watch?v=7GrUEIL2im8
+  - title: Reinventing Psychonauts for VR
+    channel: GDC Festival of Gaming
+    url: https://www.youtube.com/watch?v=j1r_Og_Q__0
+added_by: bot
+discovered_via: https://github.com/TefMeister/psychonauts-vr
+last_checked: "2026-12-15"

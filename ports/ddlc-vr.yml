@@ -1,0 +1,35 @@
+name: DDLC VR
+games:
+  - Doki Doki Literature Club!
+category: source-port
+authors:
+  - name: deercons
+    url: https://github.com/deercons
+platform: standalone
+headsets:
+  - Quest 2
+  - Quest 3
+  - Quest 3S
+controls: gamepad
+status: stable
+version: "vr"
+version_date: "2026-12-14"
+download_url: https://github.com/deercons/DDLC-VR/releases/latest
+source_url: https://github.com/deercons/DDLC-VR
+license: unknown
+required_files: None stated; port of the free base game only (DDLC Plus content not included).
+known_bugs:
+  - Not compatible with existing mods and translations
+notes: Unofficial Godot 4 port created as an experiment; the author says it will most likely not be updated.
+images:
+  - game: Doki Doki Literature Club!
+    file: images/ddlc-vr/doki-doki-literature-club.png
+    credit: Doki Doki Literature Club grid by CaptainCalamity (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/691025
+reviews:
+  - title: The DDLC VR Experience
+    channel: Okie Doki Club
+    url: https://www.youtube.com/watch?v=mXyin1EIJZ0
+added_by: bot
+discovered_via: https://github.com/deercons/DDLC-VR
+last_checked: "2026-12-15"

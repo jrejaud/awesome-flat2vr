@@ -1,0 +1,30 @@
+name: Deer-Boy-VR
+games:
+  - Deer & Boy
+category: mod
+authors:
+  - name: King-EJ
+    url: https://github.com/King-EJ
+platform: pcvr
+headsets:
+  - Virtual Desktop XR
+controls: mixed
+status: alpha
+version: "v0.1.2"
+version_date: "2026-12-15"
+download_url: https://github.com/King-EJ/Deer-Boy-VR/releases/latest
+source_url: https://github.com/King-EJ/Deer-Boy-VR
+license: unknown
+required_files: Deer & Boy game installed (PC)
+known_bugs:
+  - some graphical issues
+notes: Unzip into the game folder; uses Astien's OpenXR bridge; offers 1st person, game camera and diorama views; only tested with Virtual Desktop.
+images:
+  - game: Deer & Boy
+    file: images/deer-boy-vr/deer-boy.jpg
+    credit: Deer & Boy store art
+    source_url: https://store.steampowered.com/app/1803140/
+reviews: []
+added_by: bot
+discovered_via: https://github.com/King-EJ/Deer-Boy-VR
+last_checked: "2026-12-15"

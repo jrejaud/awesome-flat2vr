@@ -10,8 +10,8 @@ headsets:
   - Quest 2
 controls: 6dof
 status: alpha
-version: "v0.5.0"
-version_date: "2026-12-13"
+version: "v0.7.0"
+version_date: "2026-12-14"
 download_url: https://github.com/Matheus-96/coc-dcote-vr-mod/releases/latest
 source_url: https://github.com/Matheus-96/coc-dcote-vr-mod
 license: unknown
@@ -34,4 +34,4 @@ reviews:
     url: https://www.youtube.com/watch?v=26W7hCpKA0w
 added_by: bot
 discovered_via: https://github.com/Matheus-96/coc-dcote-vr-mod
-last_checked: "2026-12-14"
+last_checked: "2026-12-15"

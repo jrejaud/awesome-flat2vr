@@ -10,8 +10,8 @@ headsets:
   - Pico 4
 controls: 6dof
 status: alpha
-version: "v0.0.1"
-version_date: "2026-12-13"
+version: "v0.0.2"
+version_date: "2026-12-14"
 download_url: https://github.com/WeeklyTeen/Battlefield1-VR/releases/latest
 source_url: https://github.com/WeeklyTeen/Battlefield1-VR
 license: unknown
@@ -32,4 +32,4 @@ reviews:
     url: https://www.youtube.com/watch?v=VyzEz76hgmY
 added_by: bot
 discovered_via: https://github.com/WeeklyTeen/Battlefield1-VR
-last_checked: "2026-12-14"
+last_checked: "2026-12-15"

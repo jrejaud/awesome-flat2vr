@@ -1,0 +1,34 @@
+name: Speed Dreams VR
+games:
+  - Speed Dreams
+category: source-port
+authors:
+  - name: SgtBilko76
+    url: https://github.com/SgtBilko76
+platform: standalone
+headsets:
+  - Quest 3
+  - Quest 2
+  - Quest Pro
+  - Pico 4
+  - Pico Neo 3
+controls: gamepad
+status: beta
+version: "0.10.0-beta"
+version_date: "2026-10-20"
+download_url: https://github.com/SgtBilko76/SpeedDreams-VR/releases/latest
+source_url: https://github.com/SgtBilko76/SpeedDreams-VR
+homepage: https://sidequestvr.com/app/65571
+license: unknown
+required_files: None; the APK includes the base game, a car and a track. More content downloads in-headset.
+known_bugs: []
+notes: Quest 3 is tested; Pico support is included but untested. Includes player-hosted online races.
+images:
+  - game: Speed Dreams
+    file: images/speed-dreams-vr/speed-dreams.png
+    credit: Speed Dreams grid by Monstanner (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/451926
+reviews: []
+added_by: bot
+discovered_via: https://sidequestvr.com/app/65571
+last_checked: "2026-12-15"

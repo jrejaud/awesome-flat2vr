@@ -1,0 +1,33 @@
+name: SiegeVR
+games:
+  - Tom Clancy's Rainbow Six Siege
+category: mod
+authors:
+  - name: Monsterdeadwood
+    url: https://github.com/Monsterdeadwood
+platform: pcvr
+controls: 6dof
+status: alpha
+version: "r536-launcher-1.2.24"
+version_date: "2026-12-14"
+download_url: https://github.com/Monsterdeadwood/SiegeVR/releases/latest
+source_url: https://github.com/Monsterdeadwood/SiegeVR
+license: unknown
+required_files: Steam copy of Rainbow Six Siege with Y5S3 Shadow Legacy (build 15018155) installed via Throwback Launcher
+known_bugs: []
+notes: Public test build with solo PvE and LAN PvE/PvP; includes a Windows launcher and tracked two-handed weapon handling.
+images:
+  - game: Tom Clancy's Rainbow Six Siege
+    file: images/siegevr/tom-clancy-s-rainbow-six-siege.png
+    credit: Tom Clancy's Rainbow Six Siege grid by wha (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/608451
+reviews:
+  - title: Tom Clancy's Rainbow Six Siege VR Performance / New VR Mod with 6DOF Motion Controls / PCVR
+    channel: NotAGameAddict
+    url: https://www.youtube.com/watch?v=R8859wtNvrk
+  - title: Rainbow Six Siege VR Mod 6DOF Motion Controls Pre-Alpha
+    channel: Uruzz
+    url: https://www.youtube.com/watch?v=l50dDIEp35k
+added_by: bot
+discovered_via: https://github.com/Monsterdeadwood/SiegeVR
+last_checked: "2026-12-15"

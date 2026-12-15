@@ -1,0 +1,31 @@
+name: Drunken Robot Pornography VR
+games:
+  - Drunken Robot Pornography
+category: mod
+authors:
+  - name: astromaddie
+    url: https://github.com/astromaddie
+platform: standalone
+headsets:
+  - Steam Frame
+controls: 6dof
+status: alpha
+version: "v0.1.0"
+version_date: "2026-12-12"
+download_url: https://github.com/astromaddie/Drunken-Robot-Pornography-VR/releases/latest
+source_url: https://github.com/astromaddie/Drunken-Robot-Pornography-VR
+license: unknown
+required_files: Windows copy of Drunken Robot Pornography from Steam (patcher creates a separate VR copy)
+known_bugs:
+  - Busy fights can run below 90 fps
+  - Some scripted tests logged a crash on exit after Steam shutdown
+notes: Adds stereo rendering, tracked aiming, snap turning and a head-relative HUD; runs via Proton Experimental (ARM64).
+images:
+  - game: Drunken Robot Pornography
+    file: images/drunken-robot-pornography-vr/drunken-robot-pornography.png
+    credit: Drunken Robot Pornography grid by Destinobn028 (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/8770
+reviews: []
+added_by: bot
+discovered_via: https://github.com/astromaddie/Drunken-Robot-Pornography-VR
+last_checked: "2026-12-15"

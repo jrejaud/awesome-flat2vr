@@ -1,0 +1,29 @@
+name: GBL-Port-work
+games:
+  - "MechWarrior 2: Ghost Bear's Legacy"
+category: source-port
+authors:
+  - name: astromaddie
+    url: https://github.com/astromaddie
+platform: standalone
+headsets:
+  - Steam Frame
+controls: mixed
+status: alpha
+version: "frame-v0.1.1"
+version_date: "2026-12-13"
+download_url: https://github.com/astromaddie/GBL-Port-work/releases/latest
+source_url: https://github.com/astromaddie/GBL-Port-work
+license: unknown
+required_files: "Original MechWarrior 2: Ghost Bear's Legacy DOS expansion disc (BIN/CUE, ISO, extracted disc or game folder with cd/)"
+known_bugs: []
+notes: Native ARM64 SteamOS OpenXR build adapted from BatMahn's GBL-Port for seated play; all 22 missions are playable as practice sorties, while campaign progression and the Mech Lab stay in the desktop game.
+images:
+  - game: "MechWarrior 2: Ghost Bear's Legacy"
+    file: images/gbl-port-work/mechwarrior-2-ghost-bear-s-legacy.png
+    credit: "MechWarrior 2: Ghost Bear's Legacy grid by Onyx8011 (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/147069
+reviews: []
+added_by: bot
+discovered_via: https://github.com/astromaddie/GBL-Port-work
+last_checked: "2026-12-15"
