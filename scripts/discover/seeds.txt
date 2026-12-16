@@ -37,6 +37,7 @@ https://github.com/lvonasek/PreyVR                      # Prey (2006)
 https://github.com/Ashok0/SystemShock-UEVR              # System Shock (2023)
 https://github.com/plaidpants/ANKH-VR                   # Ultima IV
 https://github.com/whateverusername0/VRTRAKILL          # Ultrakill
+https://github.com/koolandfresh/TimeSplitters-2-VR      # TimeSplitters 2 (Quest standalone; Reddit post aged out of the bot's window)
 https://mod.io/g/drg/m/vrg                              # Deep Rock Galactic
 https://farcryvr.de/                                    # Far Cry
 https://raicuparta.com/shipbreaker-vr-mod               # Hardspace: Shipbreaker
