@@ -1,0 +1,33 @@
+name: Underworld Revisited VR
+games:
+  - "Ultima Underworld: The Stygian Abyss"
+  - "Ultima Underworld II: Labyrinth of Worlds"
+category: source-port
+authors:
+  - name: DennisMac
+platform: both
+headsets:
+  - Quest
+controls: 6dof
+status: alpha
+version: "0.0.1"
+version_date: "2026-12-15"
+download_url: https://sidequestvr.com/app/65697
+source_url: https://sidequestvr.com/app/65697
+license: unknown
+required_files: Own copy of Ultima Underworld (GOG game.gog, Steam/EA game.bin, or original DOS files)
+known_bugs: []
+notes: Built on PQMarine's Underworld Revisited; Ultima Underworld II support is work in progress; a PC VR zip is also provided.
+images:
+  - game: "Ultima Underworld: The Stygian Abyss"
+    file: images/underworld-revisited-vr/ultima-underworld-the-stygian-abyss.jpg
+    credit: "Ultima Underworld: The Stygian Abyss grid by Luckspeare (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/382764
+  - game: "Ultima Underworld II: Labyrinth of Worlds"
+    file: images/underworld-revisited-vr/ultima-underworld-ii-labyrinth-of-worlds.jpg
+    credit: "Ultima Underworld II: Labyrinth of Worlds grid by Luckspeare (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/382743
+reviews: []
+added_by: bot
+discovered_via: https://sidequestvr.com/app/65697
+last_checked: "2026-12-16"

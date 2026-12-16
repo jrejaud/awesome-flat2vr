@@ -10,8 +10,8 @@ headsets:
   - Virtual Desktop XR
 controls: mixed
 status: alpha
-version: "v0.1.2"
-version_date: "2026-12-15"
+version: "DeerAndBoyVRa"
+version_date: "2026-12-16"
 download_url: https://github.com/King-EJ/Deer-Boy-VR/releases/latest
 source_url: https://github.com/King-EJ/Deer-Boy-VR
 license: unknown
@@ -27,4 +27,4 @@ images:
 reviews: []
 added_by: bot
 discovered_via: https://github.com/King-EJ/Deer-Boy-VR
-last_checked: "2026-12-15"
+last_checked: "2026-12-16"

@@ -1,0 +1,35 @@
+name: LEGO Racers VR
+games:
+  - LEGO Racers
+category: source-port
+authors:
+  - name: Ryan Craighead
+    url: https://github.com/RyanCraighead
+platform: pcvr
+controls: mixed
+status: stable
+version: "v1.0.0"
+version_date: "2026-12-15"
+download_url: https://github.com/RyanCraighead/lego-racers-vr/releases/latest
+source_url: https://github.com/RyanCraighead/lego-racers-vr
+license: LGPL-3.0
+required_files: Installed copy of LEGO Racers (1999) containing LEGO.JAM and the .TUN music files
+known_bugs:
+  - Menus, HUD and pause screen stay on the monitor and are not shown in VR
+  - Only single-player racing is supported in VR
+notes: Native OpenXR stereo rendering with 6DoF head tracking and VR controller input; Quest headsets work via PC link.
+images:
+  - game: LEGO Racers
+    file: images/lego-racers-vr/lego-racers.png
+    credit: LEGO Racers grid by CarJem Generations (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/205791
+reviews:
+  - title: LEGO Racers! // Audi Quattro vs Hot Rod // Assetto Corsa VR
+    channel: GregzVR
+    url: https://www.youtube.com/watch?v=OsFrTRoIJAc
+  - title: Lego Racers - Virtual Reality Headset!
+    channel: BillyAndZakGaming
+    url: https://www.youtube.com/watch?v=kKNHD2elKIE
+added_by: bot
+discovered_via: https://github.com/RyanCraighead/lego-racers-vr
+last_checked: "2026-12-16"

@@ -1,0 +1,33 @@
+name: BF2-VR
+games:
+  - Battlefield 2
+category: mod
+authors:
+  - name: Gawkyorange5
+    url: https://github.com/Gawkyorange5
+platform: pcvr
+controls: 6dof
+status: stable
+version: "v1.3.0"
+version_date: "2026-12-16"
+download_url: https://github.com/Gawkyorange5/BF2-VR/releases/latest
+source_url: https://github.com/Gawkyorange5/BF2-VR
+license: unknown
+required_files: Battlefield 2 v1.5 installed with a working BF2.exe and a local profile
+known_bugs: []
+notes: OpenXR mod with motion controls, manual reloads, vehicle aiming, sniper scopes and cinematic bullet/shell cameras; works with base BF2, Special Forces and DZB2.
+images:
+  - game: Battlefield 2
+    file: images/bf2-vr/battlefield-2.png
+    credit: Battlefield 2 grid by TokatFranek (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/387005
+reviews:
+  - title: The VR Battlefield Clone feels like Bad Company 2 - Forefront
+    channel: habie147
+    url: https://www.youtube.com/watch?v=5J0jgpBwheg
+  - title: Battlefield 2 VR v1.2.0 Performance / VR Mod with 6DOF Motion Controls / Quest 3 + RTX 4080 Super
+    channel: NotAGameAddict
+    url: https://www.youtube.com/watch?v=MAS2dZ6BgEo
+added_by: bot
+discovered_via: https://github.com/Gawkyorange5/BF2-VR
+last_checked: "2026-12-16"
