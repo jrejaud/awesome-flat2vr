@@ -1,0 +1,33 @@
+name: "Sherlock Holmes: The Awakened VR (shvr)"
+games:
+  - "Sherlock Holmes: The Awakened"
+category: mod
+authors:
+  - name: Matheus-96
+    url: https://github.com/Matheus-96
+platform: pcvr
+headsets:
+  - Quest 2
+controls: 6dof
+status: alpha
+version: "v0.1.0"
+version_date: "2026-12-17"
+download_url: https://github.com/Matheus-96/sherlock-holmes-the-awakened-vr/releases/latest
+source_url: https://github.com/Matheus-96/sherlock-holmes-the-awakened-vr
+license: unknown
+required_files: "GOG edition of Sherlock Holmes: The Awakened Remastered (original 32-bit version) and NVIDIA PhysX System Software; Virtual Desktop and Streamer"
+known_bugs:
+  - Release zip not tested on a clean install
+notes: Runs via Virtual Desktop (VDXR 32-bit OpenXR) using an ASI loader; the 2023 remake is not supported.
+images:
+  - game: "Sherlock Holmes: The Awakened"
+    file: images/sherlock-holmes-the-awakened-vr-shvr/sherlock-holmes-the-awakened.png
+    credit: "Sherlock Holmes: The Awakened grid by BadGer (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/118165
+reviews:
+  - title: Sherlock Holmes the Awakened in VR! 1st/3rd Person on the UEVR Mod - Meta Quest 3/RTX 4090 PC Live!
+    channel: YouGotColdYogurt
+    url: https://www.youtube.com/watch?v=xgtCYZoK5O4
+added_by: bot
+discovered_via: https://github.com/Matheus-96/sherlock-holmes-the-awakened-vr
+last_checked: "2026-12-17"

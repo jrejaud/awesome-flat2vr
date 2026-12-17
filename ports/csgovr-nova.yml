@@ -1,0 +1,27 @@
+name: CSGOVR (NOVA)
+games:
+  - "Counter-Strike: Global Offensive (Legacy)"
+category: mod
+authors:
+  - name: Monsterdeadwood
+    url: https://github.com/Monsterdeadwood
+platform: pcvr
+controls: 6dof
+status: beta
+version: "csgo-launcher-1.2.33"
+version_date: "2026-12-16"
+download_url: https://github.com/Monsterdeadwood/CSGOVR/releases/latest
+source_url: https://github.com/Monsterdeadwood/CSGOVR
+license: unknown
+required_files: "Counter-Strike: Global Offensive (CS:GO Legacy) installed on Steam"
+known_bugs: []
+notes: Launcher downloads the NOVA R57 VR module; also includes a Siege VR package that needs a separate Siege install.
+images:
+  - game: "Counter-Strike: Global Offensive (Legacy)"
+    file: images/csgovr-nova/counter-strike-global-offensive.png
+    credit: "Counter-Strike: Global Offensive grid by thatRdude (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/353816
+reviews: []
+added_by: bot
+discovered_via: https://github.com/Monsterdeadwood/CSGOVR
+last_checked: "2026-12-17"

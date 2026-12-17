@@ -1,0 +1,29 @@
+name: ReStoryVR
+games:
+  - "ReStory: Chill Electronics Repairs"
+category: mod
+authors:
+  - name: Candlelight
+    url: https://github.com/crovercandlelight
+platform: pcvr
+headsets:
+  - Pico 4
+controls: 6dof
+status: alpha
+version: "v0.1.7.87"
+version_date: "2026-12-16"
+download_url: https://github.com/crovercandlelight/ReStoryVR/releases/latest
+source_url: https://github.com/crovercandlelight/ReStoryVR
+license: unknown
+required_files: "Own copy of ReStory: Chill Electronics Repairs on Steam"
+known_bugs: []
+notes: Free playtest tested on PICO 4 via SteamVR and Steam Link; other headsets unverified. Installed via Rai Pal or a guided installer.
+images:
+  - game: "ReStory: Chill Electronics Repairs"
+    file: images/restoryvr/restory-chill-electronics-repairs.jpg
+    credit: "ReStory: Chill Electronics Repairs store art"
+    source_url: https://store.steampowered.com/app/3812600/
+reviews: []
+added_by: bot
+discovered_via: https://github.com/crovercandlelight/ReStoryVR
+last_checked: "2026-12-17"

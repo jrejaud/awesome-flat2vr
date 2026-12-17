@@ -10,8 +10,8 @@ headsets:
   - Quest 3
 controls: 6dof
 status: alpha
-version: "v0.1.1-alpha"
-version_date: "2026-12-13"
+version: "v0.1.2-alpha"
+version_date: "2026-12-16"
 download_url: https://github.com/Homflattovr/HSFVR/releases/latest
 source_url: https://github.com/Homflattovr/HSFVR
 license: MIT
@@ -33,4 +33,4 @@ reviews:
     url: https://www.youtube.com/watch?v=cJ9ccj92xNM
 added_by: bot
 discovered_via: https://github.com/Homflattovr/HSFVR
-last_checked: "2026-12-14"
+last_checked: "2026-12-17"

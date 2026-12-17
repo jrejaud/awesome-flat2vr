@@ -11,8 +11,8 @@ headsets:
   - Quest 3
 controls: 3dof
 status: beta
-version: "v1.4"
-version_date: "2026-12-05"
+version: "v1.5"
+version_date: "2026-12-16"
 download_url: https://github.com/Trastorillo/QuestGP/releases/latest
 source_url: https://github.com/Trastorillo/QuestGP
 homepage: https://opengp.officiallysp.net
@@ -35,4 +35,4 @@ reviews:
     url: https://www.youtube.com/watch?v=u82QpzGBpjs
 added_by: bot
 discovered_via: https://questports.vercel.app/ports/mario-kart-arcade-gp-vr
-last_checked: "2026-12-12"
+last_checked: "2026-12-17"

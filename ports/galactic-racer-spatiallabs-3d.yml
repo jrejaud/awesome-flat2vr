@@ -1,0 +1,33 @@
+name: galactic-racer-spatiallabs-3d
+games:
+  - STAR WARS Galactic Racer
+category: profile
+authors:
+  - name: becomesapien
+    url: https://github.com/becomesapien
+platform: pcvr
+controls: gamepad
+status: stable
+version: "v1.0.0"
+version_date: "2026-12-16"
+download_url: https://github.com/becomesapien/galactic-racer-spatiallabs-3d/releases/latest
+source_url: https://github.com/becomesapien/galactic-racer-spatiallabs-3d
+license: unknown
+required_files: STAR WARS Galactic Racer on Steam, SteamVR, and the SR display software (Acer SpatialLabs, ASUS Spatial Vision or Samsung Odyssey 3D Hub). No VR headset needed.
+known_bugs: []
+notes: Targets glasses-free SR 3D displays rather than VR headsets, using VRto3D and UEVR with a one-click installer.
+images:
+  - game: STAR WARS Galactic Racer
+    file: images/galactic-racer-spatiallabs-3d/star-wars-galactic-racer.png
+    credit: "STAR WARS: Galactic Racer grid by Retrorrific (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/857112
+reviews:
+  - title: Star Wars Galactic Racer Is Incredible… Then I Tried It in VR
+    channel: Gamertag VR
+    url: https://www.youtube.com/watch?v=dVbgbukUnXk
+  - title: "NOW THIS IS PODRACING! Star Wars: Galactic Racer VR + motion simulator"
+    channel: "VR DaD "
+    url: https://www.youtube.com/watch?v=QDjVmBd5KUY
+added_by: bot
+discovered_via: https://github.com/becomesapien/galactic-racer-spatiallabs-3d
+last_checked: "2026-12-17"

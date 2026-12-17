@@ -1,0 +1,38 @@
+name: TimeSplitters 2 VR
+games:
+  - TimeSplitters 2
+category: source-port
+authors:
+  - name: koolandfresh
+    url: https://github.com/koolandfresh
+platform: both
+headsets:
+  - Quest 3
+  - Quest 2
+controls: 6dof
+status: stable
+version: "v1.2.1"
+version_date: "2026-12-15"
+download_url: https://github.com/koolandfresh/TimeSplitters-2-VR/releases/latest
+source_url: https://github.com/koolandfresh/TimeSplitters-2-VR
+homepage: https://buymeacoffee.com/koolandfresh
+license: GPL-3.0
+required_files: TimeSplitters 2 USA Xbox release as a disc image (.iso) or folder of the disc's files (default.xbe SHA-1 3ec95fe3ae9e7794d83a5b489ad8583f352e0c18)
+known_bugs:
+  - PAL release is not supported yet
+notes: Built on the split2-recomp static recompilation of the Xbox game; supports dual wielding, System Link multiplayer and a map generator.
+images:
+  - game: TimeSplitters 2
+    file: images/timesplitters-2-vr/timesplitters-2.jpg
+    credit: TimeSplitters 2 grid by Clarityman (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/872818
+reviews:
+  - title: TimeSplitters 2 VR Performance / New Quest Standalone VR Mod with 6DOF Motion Controls / Quest 3
+    channel: NotAGameAddict
+    url: https://www.youtube.com/watch?v=24HWY3KSzQ8
+  - title: (Xbox) TimeSplitters 2 VR Mod w. 6DOF Motion Controls + Download / Quest Standalone
+    channel: Press start to begin
+    url: https://www.youtube.com/watch?v=U1bmNRcr1hA
+added_by: bot
+discovered_via: https://github.com/koolandfresh/timesplitters-2-vr
+last_checked: "2026-12-17"

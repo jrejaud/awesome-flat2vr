@@ -10,8 +10,8 @@ headsets:
   - Quest 3
 controls: 6dof
 status: alpha
-version: "0.2.0"
-version_date: "2026-12-05"
+version: "v0.2.1"
+version_date: "2026-12-16"
 download_url: https://github.com/p3maker/ff7fs-vr/releases/latest
 source_url: https://github.com/p3maker/ff7fs-vr
 homepage: https://sidequestvr.com/app/64925
@@ -29,4 +29,4 @@ images:
 reviews: []
 added_by: bot
 discovered_via: https://sidequestvr.com/app/64925
-last_checked: "2026-12-06"
+last_checked: "2026-12-17"
