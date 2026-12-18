@@ -1,0 +1,32 @@
+name: Kadesh XR
+games:
+  - Homeworld
+category: source-port
+authors:
+  - name: fantastxu
+    url: https://github.com/fantastxu
+platform: standalone
+headsets:
+  - Quest 3
+controls: 6dof
+status: alpha
+version: "v0.1.0"
+version_date: "2026-12-17"
+download_url: https://github.com/fantastxu/Kadesh_XR/releases/latest
+source_url: https://github.com/fantastxu/Kadesh_XR
+license: unknown
+required_files: "Homeworld Remastered Collection on Steam: Homeworld.big, HW_Comp.vce, HW_Music.wxd copied to the headset"
+known_bugs: []
+notes: Fork of Gardens of Kadesh; battlefield rendered in stereo at table-top scale, played with Touch controllers; distributed under Relic's REULA (non-commercial).
+images:
+  - game: Homeworld
+    file: images/kadesh-xr/homeworld.jpg
+    credit: Homeworld grid by Moohoo (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/715507
+reviews:
+  - title: "Homeworld: Unbound - Meta Quest VR game port on Meta Quest"
+    channel: fornix VR
+    url: https://www.youtube.com/watch?v=Om_TOXhnisA
+added_by: bot
+discovered_via: https://github.com/fantastxu/Kadesh_XR
+last_checked: "2026-12-18"

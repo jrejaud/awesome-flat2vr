@@ -1,0 +1,36 @@
+name: Bionic Commando Rearmed VR
+games:
+  - Bionic Commando Rearmed
+category: mod
+authors:
+  - name: ds9redefined
+    url: https://github.com/ds9redefined
+platform: pcvr
+headsets:
+  - Meta Quest (via Link/Air Link)
+controls: gamepad
+status: stable
+version: "v1.0.0"
+version_date: "2026-12-18"
+download_url: https://github.com/ds9redefined/bcr-vr/releases/latest
+source_url: https://github.com/ds9redefined/bcr-vr
+license: MIT
+required_files: Bionic Commando Rearmed from Steam (version 1.1.0.12714)
+known_bugs:
+  - 2-player coop untested and likely not working; single-player only
+notes: Stereo 3D with head tracking and world-fixed HUD; requires an OpenXR runtime supporting 32-bit apps (tested with SteamVR).
+images:
+  - game: Bionic Commando Rearmed
+    file: images/bionic-commando-rearmed-vr/bionic-commando-rearmed.jpg
+    credit: Bionic Commando Rearmed grid by Rick Deckard (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/385133
+reviews:
+  - title: "VR Drums Ultimate Streamer - Bionic Commando: Rearmed - Drum cover in VR"
+    channel: VR Drums Ultimate Streamer (drum simulator)
+    url: https://www.youtube.com/watch?v=6GpFpdHgYxo
+  - title: Bionic Commando  Rearmed 3D video 1 SBS VR box google cardboard
+    channel: 3D VR TV PC Games Videos
+    url: https://www.youtube.com/watch?v=JKIn4YYL7fM
+added_by: bot
+discovered_via: https://github.com/ds9redefined/bcr-vr
+last_checked: "2026-12-18"

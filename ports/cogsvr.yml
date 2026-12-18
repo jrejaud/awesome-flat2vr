@@ -1,0 +1,32 @@
+name: CogsVR
+games:
+  - Cogs
+category: source-port
+authors:
+  - name: plaidpants
+    url: https://github.com/plaidpants
+platform: standalone
+headsets:
+  - Quest 2
+  - Quest 3
+  - Quest 3S
+  - Quest Pro
+controls: 6dof
+status: alpha
+version: "v0.1.0"
+version_date: "2026-12-16"
+download_url: https://github.com/plaidpants/CogsVR/releases/latest
+source_url: https://github.com/plaidpants/CogsVR
+license: MIT
+required_files: Cogs_Data folder from your own Steam copy of Cogs, copied to the Quest
+known_bugs: []
+notes: Unity re-implementation with an on-device importer for the user's own Cogs data; all 51 puzzles at tabletop scale.
+images:
+  - game: Cogs
+    file: images/cogsvr/cogs.png
+    credit: Cogs grid by TheEvilDoctorCube (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/6225
+reviews: []
+added_by: bot
+discovered_via: https://sidequestvr.com/app/65773
+last_checked: "2026-12-18"

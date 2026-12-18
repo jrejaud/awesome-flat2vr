@@ -1,0 +1,30 @@
+name: GW3-VR
+games:
+  - "Geometry Wars 3: Dimensions Evolved"
+category: mod
+authors:
+  - name: technewsguy
+    url: https://github.com/technewsguy
+platform: pcvr
+controls: gamepad
+status: alpha
+version: "v0.1.0"
+version_date: "2026-12-17"
+download_url: https://github.com/technewsguy/GW3-VR/releases/latest
+source_url: https://github.com/technewsguy/GW3-VR
+license: MIT
+required_files: "Geometry Wars 3: Dimensions Evolved (Steam, Windows)"
+known_bugs: []
+notes: Early test version; d3d9.dll wrapper rendering per-eye views to SteamVR, with HUD on a floating panel.
+images:
+  - game: "Geometry Wars 3: Dimensions Evolved"
+    file: images/gw3-vr/geometry-wars-3-dimensions-evolved.png
+    credit: "Geometry Wars 3: Dimensions Evolved grid by Rick Deckard (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/520325
+reviews:
+  - title: "Geometry Wars 3: Dimensions Evolved - VR Mod - Native Stereo & Head-Tracking"
+    channel: FastLawyer
+    url: https://www.youtube.com/watch?v=jZoZIEyxxFk
+added_by: bot
+discovered_via: https://github.com/technewsguy/GW3-VR
+last_checked: "2026-12-18"

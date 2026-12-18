@@ -1,0 +1,33 @@
+name: Supermarket Simulator VR
+games:
+  - Supermarket Simulator
+category: mod
+authors:
+  - name: D-Rey86
+    url: https://github.com/D-Rey86
+platform: pcvr
+controls: 6dof
+status: stable
+version: "v1.0.0"
+version_date: "2026-12-18"
+download_url: https://github.com/D-Rey86/SupermarketSimulatorVR/releases/latest
+source_url: https://github.com/D-Rey86/SupermarketSimulatorVR
+license: MIT
+required_files: Supermarket Simulator from Steam (tested with v1.6.0(223))
+known_bugs: []
+notes: BepInEx 6 IL2CPP mod with native OpenXR stereo rendering and motion-controller interaction; coded with AI assistance.
+images:
+  - game: Supermarket Simulator
+    file: images/supermarket-simulator-vr/supermarket-simulator.png
+    credit: Supermarket Simulator grid by McShootUrFace (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/803007
+reviews:
+  - title: I Ported SUPERMARKET SIMULATOR to VR in Garry's Mod
+    channel: DRЫNDA
+    url: https://www.youtube.com/watch?v=Tet_mr6uCvw
+  - title: Supermarket Simulator But in VR!? (Mini-Market Simulator)
+    channel: Camodo Gaming
+    url: https://www.youtube.com/watch?v=wTl6eQKcZlo
+added_by: bot
+discovered_via: https://github.com/D-Rey86/SupermarketSimulatorVR
+last_checked: "2026-12-18"

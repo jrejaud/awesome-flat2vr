@@ -1,0 +1,33 @@
+name: Guns-of-Eschaton-VR
+games:
+  - Guns of Eschaton
+category: mod
+authors:
+  - name: helpimaghost
+    url: https://github.com/helpimaghost
+platform: pcvr
+controls: 6dof
+status: beta
+version: "0.6"
+version_date: "2026-12-17"
+download_url: https://github.com/helpimaghost/Guns-of-Eschaton-VR/releases/latest
+source_url: https://github.com/helpimaghost/Guns-of-Eschaton-VR
+license: unknown
+required_files: Guns of Eschaton installed
+known_bugs: []
+notes: Installer/launcher available from the repo's releases; 0.6 adds manual rifle reload, left-hand collision and wall grabbing.
+images:
+  - game: Guns of Eschaton
+    file: images/guns-of-eschaton-vr/guns-of-eschaton.jpg
+    credit: Guns of Eschaton store art
+    source_url: https://store.steampowered.com/app/3734220/
+reviews:
+  - title: "Guns Of Eschaton in VR with UEVR! #6DoF #MotionControls #roomscale"
+    channel: Paradise Decay
+    url: https://www.youtube.com/watch?v=sR3mhhXJywc
+  - title: Guns Of Eschaton VR
+    channel: help im a ghost
+    url: https://www.youtube.com/watch?v=9mqUErlRDYw
+added_by: bot
+discovered_via: https://github.com/helpimaghost/Guns-of-Eschaton-VR
+last_checked: "2026-12-18"

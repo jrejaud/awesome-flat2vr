@@ -1,0 +1,27 @@
+name: HOTD Scarlet Dawn VR
+games:
+  - "House of the Dead: Scarlet Dawn"
+category: profile
+authors:
+  - name: zuagamer-hash
+    url: https://github.com/zuagamer-hash
+platform: pcvr
+controls: 6dof
+status: stable
+version: "v1.0.0"
+version_date: "2026-12-17"
+download_url: https://github.com/zuagamer-hash/hotd-scarlet-dawn-vr/releases/latest
+source_url: https://github.com/zuagamer-hash/hotd-scarlet-dawn-vr
+license: unknown
+required_files: "Own copy of the House of the Dead: Scarlet Dawn arcade PC game folder (containing AMDaemon and Hodzero); SteamVR and Microsoft .NET 6 Desktop Runtime"
+known_bugs: []
+notes: Light-gun VR via UEVR with a native plugin, drag-and-drop installer, graphics presets and bindings for Steam Frame, Quest, Index and Vive controllers.
+images:
+  - game: "House of the Dead: Scarlet Dawn"
+    file: images/hotd-scarlet-dawn-vr/house-of-the-dead-scarlet-dawn.jpg
+    credit: "House of the Dead: Scarlet Dawn grid by hlebushek (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/367077
+reviews: []
+added_by: bot
+discovered_via: https://github.com/zuagamer-hash/hotd-scarlet-dawn-vr
+last_checked: "2026-12-18"

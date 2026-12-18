@@ -1,0 +1,35 @@
+name: HPVR
+games:
+  - House Party
+category: mod
+authors:
+  - name: CamelCaseName
+    url: https://github.com/CamelCaseName
+platform: pcvr
+controls: 6dof
+status: alpha
+version: "0.0.0"
+version_date: "2026-10-18"
+download_url: https://github.com/CamelCaseName/HPVR/releases/latest
+source_url: https://github.com/CamelCaseName/HPVR
+license: BSD-3-Clause
+required_files: House Party (Steam) with MelonLoader 0.7.3 installed
+known_bugs:
+  - Release 0.0.0 is stated to be worse than the last working state
+  - Several features are still in progress (punching, dropdowns, sliders, grab registration)
+notes: Built on MelonLoader with modified SteamVR/Unity XR; the README says you need to build the mod DLL yourself.
+images:
+  - game: House Party
+    file: images/hpvr/house-party.jpg
+    credit: House Party grid by DreadThrash (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/839971
+reviews:
+  - title: Torturing my mini-friends in horrible ways in Takelings House Party VR Multiplayer
+    channel: WhackyCast
+    url: https://www.youtube.com/watch?v=TeDaFz-7_Kg
+  - title: COOKING ALIVE TINY PEOPLE - Takelings House Party VR (Funny Moments)
+    channel: Fudgy
+    url: https://www.youtube.com/watch?v=1NIwOed4A6I
+added_by: bot
+discovered_via: https://github.com/CamelCaseName/HPVR
+last_checked: "2026-12-18"

@@ -1,0 +1,30 @@
+name: Dimobox HR Recompilated
+games:
+  - Hard Reset Redux
+category: mod
+authors:
+  - name: Dimobox-official
+    url: https://github.com/Dimobox-official
+platform: pcvr
+headsets:
+  - Quest 3
+controls: 6dof
+status: alpha
+version: "original-mods-v0.6.3"
+version_date: "2026-12-17"
+download_url: https://github.com/Dimobox-official/Dimobox-HR-recompilated/releases/latest
+source_url: https://github.com/Dimobox-official/Dimobox-HR-recompilated
+license: unknown
+required_files: Steam version of Hard Reset Redux (GOG not supported in 0.6.3)
+known_bugs:
+  - Physical headset not tested; verified only in software VR tests
+notes: Windows x64 mod with OpenXR VR via Quest Link or SteamVR; also ships Android recompilation builds.
+images:
+  - game: Hard Reset Redux
+    file: images/dimobox-hr-recompilated/hard-reset-redux.png
+    credit: Hard Reset Redux grid by QuiGonJinnah (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/32325
+reviews: []
+added_by: bot
+discovered_via: https://github.com/Dimobox-official/Dimobox-HR-recompilated
+last_checked: "2026-12-18"

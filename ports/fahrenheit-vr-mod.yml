@@ -1,0 +1,29 @@
+name: Fahrenheit VR Mod
+games:
+  - "Fahrenheit: Indigo Prophecy Remastered"
+category: mod
+authors:
+  - name: adore11s
+    url: https://github.com/adore11s
+platform: pcvr
+controls: mixed
+status: alpha
+version: "v0.1.0"
+version_date: "2026-12-17"
+download_url: https://github.com/adore11s/Fahrenheit-VR-Mod/releases/latest
+source_url: https://github.com/adore11s/Fahrenheit-VR-Mod
+license: MIT
+required_files: "Fahrenheit: Indigo Prophecy Remastered (PC), Steam or GOG version"
+known_bugs:
+  - Play-testing release; expect bugs and it hasn't been played through the whole game
+  - First person and motion controls are still being tuned
+notes: Native stereo rendering with 6DoF head tracking via OpenXR, optional first-person view with motion-controller arms and finger detection.
+images:
+  - game: "Fahrenheit: Indigo Prophecy Remastered"
+    file: images/fahrenheit-vr-mod/fahrenheit-indigo-prophecy-remastered.png
+    credit: "Fahrenheit: Indigo Prophecy Remastered grid by Luckspeare (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/184823
+reviews: []
+added_by: bot
+discovered_via: https://github.com/adore11s/Fahrenheit-VR-Mod
+last_checked: "2026-12-18"

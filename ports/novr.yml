@@ -8,8 +8,8 @@ authors:
 platform: pcvr
 controls: 6dof
 status: beta
-version: "0.4.4"
-version_date: "2026-09-09"
+version: "0.5.0"
+version_date: "2026-12-18"
 download_url: https://github.com/InfernoSuperNova/novr/releases/latest
 source_url: https://github.com/InfernoSuperNova/novr
 homepage: https://discord.gg/JAmpFqEDVW
@@ -31,4 +31,4 @@ reviews:
     url: https://www.youtube.com/watch?v=IDMlU4DRcRI
 added_by: bot
 discovered_via: https://github.com/InfernoSuperNova/novr
-last_checked: "2026-10-09"
+last_checked: "2026-12-18"

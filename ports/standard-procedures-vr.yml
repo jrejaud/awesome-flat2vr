@@ -1,0 +1,35 @@
+name: Standard-Procedures-VR
+games:
+  - Standard Procedures
+category: mod
+authors:
+  - name: mapi11
+    url: https://github.com/mapi11
+platform: pcvr
+headsets:
+  - Quest 3
+controls: 6dof
+status: stable
+version: "v1.0"
+version_date: "2026-12-17"
+download_url: https://github.com/mapi11/Standard-Procedures-VR/releases/latest
+source_url: https://github.com/mapi11/Standard-Procedures-VR
+license: MIT
+required_files: Steam copy of Standard Procedures (extract the mod into a separate copy of the game)
+known_bugs: []
+notes: Tested on Quest 3 with Virtual Desktop/VDXR; other headsets unverified.
+images:
+  - game: Standard Procedures
+    file: images/standard-procedures-vr/standard-procedures.png
+    credit: Standard Procedures grid by Comrade_angel (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/591424
+reviews:
+  - title: "VR SOP Training: Standard Operating Procedures in Virtual Reality for Exxaro Belfast"
+    channel: The Boiler Room TBR
+    url: https://www.youtube.com/watch?v=fNaI6PUe3uM
+  - title: VR Offshore Standard helideck procedures
+    channel: VR Offshore AS
+    url: https://www.youtube.com/watch?v=O0E2f-9v5NM
+added_by: bot
+discovered_via: https://github.com/mapi11/Standard-Procedures-VR
+last_checked: "2026-12-18"

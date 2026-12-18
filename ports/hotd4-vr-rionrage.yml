@@ -1,0 +1,30 @@
+name: HOTD4-VR-RionRage
+games:
+  - The House of the Dead 4
+category: source-port
+authors:
+  - name: zuagamer-hash
+    url: https://github.com/zuagamer-hash
+platform: standalone
+headsets:
+  - Steam Frame
+  - Quest 3
+controls: 6dof
+status: stable
+version: "v0.9"
+version_date: "2026-12-18"
+download_url: https://github.com/zuagamer-hash/HOTD4-VR-RionRage/releases/latest
+source_url: https://github.com/zuagamer-hash/HOTD4-VR-RionRage
+license: MIT
+required_files: Own copy of the arcade game (elf, fs and drv folders; hod4M.elf with the specific SHA-256 listed in the README)
+known_bugs: []
+notes: Modded build of the lindbergh-recomp-ports native HOTD4 VR port, adding stereo 3D tuning, a mod menu, auto reload and crash fixes.
+images:
+  - game: The House of the Dead 4
+    file: images/hotd4-vr-rionrage/the-house-of-the-dead-4.png
+    credit: The House Of The Dead 4 grid by Jib (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/79987
+reviews: []
+added_by: bot
+discovered_via: https://github.com/zuagamer-hash/HOTD4-VR-RionRage
+last_checked: "2026-12-18"

@@ -10,8 +10,8 @@ headsets:
   - Pico 4
 controls: 6dof
 status: alpha
-version: "v0.1.7.87"
-version_date: "2026-12-16"
+version: "v0.1.7.89"
+version_date: "2026-12-17"
 download_url: https://github.com/crovercandlelight/ReStoryVR/releases/latest
 source_url: https://github.com/crovercandlelight/ReStoryVR
 license: unknown
@@ -26,4 +26,4 @@ images:
 reviews: []
 added_by: bot
 discovered_via: https://github.com/crovercandlelight/ReStoryVR
-last_checked: "2026-12-17"
+last_checked: "2026-12-18"
