@@ -1,0 +1,30 @@
+name: PotionVR
+games:
+  - A Place for Every Potion
+category: mod
+authors:
+  - name: JaXt0r
+    url: https://github.com/JaXt0r
+platform: pcvr
+headsets:
+  - Quest 2
+controls: 6dof
+status: alpha
+version: "v0.1.0"
+version_date: "2026-12-18"
+download_url: https://github.com/JaXt0r/potion-vr/releases/latest
+source_url: https://github.com/JaXt0r/potion-vr
+license: MIT
+required_files: Steam version of A Place for Every Potion, MelonLoader 0.7.x, Unity OpenXR plugin, and an OpenXR runtime
+known_bugs:
+  - Co-op mod status text isn't visible in the headset, and its text boxes need the keyboard
+notes: Unofficial MelonLoader mod using Unity's OpenXR plugin; works on Windows or Linux with Proton.
+images:
+  - game: A Place for Every Potion
+    file: images/potionvr/a-place-for-every-potion.jpg
+    credit: A Place for Every Potion store art
+    source_url: https://store.steampowered.com/app/5189500/
+reviews: []
+added_by: bot
+discovered_via: https://github.com/JaXt0r/potion-vr
+last_checked: "2026-12-19"

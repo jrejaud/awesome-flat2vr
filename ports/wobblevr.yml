@@ -1,0 +1,29 @@
+name: WobbleVR
+games:
+  - Wobbledogs
+category: mod
+authors:
+  - name: PieniekPL
+    url: https://github.com/PieniekPL
+platform: pcvr
+headsets:
+  - Quest 3
+controls: 6dof
+status: alpha
+version: "v0.1.0"
+version_date: "2026-12-18"
+download_url: https://github.com/PieniekPL/WobbleVR/releases/latest
+source_url: https://github.com/PieniekPL/WobbleVR
+license: MIT
+required_files: Wobbledogs (Steam)
+known_bugs: []
+notes: Tested on Linux (Proton + WiVRn, Quest 3); Windows SteamVR is untested.
+images:
+  - game: Wobbledogs
+    file: images/wobblevr/wobbledogs.jpg
+    credit: Wobbledogs store art
+    source_url: https://store.steampowered.com/app/1424330/
+reviews: []
+added_by: bot
+discovered_via: https://github.com/PieniekPL/WobbleVR
+last_checked: "2026-12-19"

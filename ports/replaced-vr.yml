@@ -1,0 +1,30 @@
+name: REPLACED VR
+games:
+  - REPLACED
+category: mod
+authors:
+  - name: King-EJ
+    url: https://github.com/King-EJ
+platform: pcvr
+controls: mixed
+status: alpha
+version: "v0.1.11"
+version_date: "2026-12-18"
+download_url: https://github.com/King-EJ/REPLACED-VR/releases/latest
+source_url: https://github.com/King-EJ/REPLACED-VR
+license: unknown
+required_files: REPLACED installed on PC (unzip mod into game folder)
+known_bugs: []
+notes: Only tested with Virtual Desktop XR; offers a 3D pop-out diorama view and a game camera view, with a gamepad-only mode.
+images:
+  - game: REPLACED
+    file: images/replaced-vr/replaced.png
+    credit: REPLACED grid by ko-fi.com/vietnick (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/191953
+reviews:
+  - title: REPLACED VR
+    channel: KingVR_PC
+    url: https://www.youtube.com/watch?v=hztZovZYa5c
+added_by: bot
+discovered_via: https://github.com/King-EJ/REPLACED-VR
+last_checked: "2026-12-19"

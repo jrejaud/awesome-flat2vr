@@ -10,8 +10,8 @@ headsets:
   - PS VR2
 controls: gamepad
 status: alpha
-version: "v69"
-version_date: "2026-12-12"
+version: "v265"
+version_date: "2026-12-18"
 download_url: https://github.com/jokinclown1/gta6-vr-mod/releases/latest
 source_url: https://github.com/jokinclown1/gta6-vr-mod
 license: MIT
@@ -30,4 +30,4 @@ images:
 reviews: []
 added_by: bot
 discovered_via: https://github.com/jokinclown1/gta6-vr-mod
-last_checked: "2026-12-12"
+last_checked: "2026-12-19"

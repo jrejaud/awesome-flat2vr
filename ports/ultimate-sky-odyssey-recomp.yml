@@ -1,0 +1,35 @@
+name: Ultimate Sky Odyssey Recomp
+games:
+  - Sky Odyssey
+category: source-port
+authors:
+  - name: CorrieDivitt
+    url: https://github.com/CorrieDivitt
+platform: pcvr
+headsets:
+  - Steam Frame
+controls: mixed
+status: beta
+version: "v0.1.0-beta"
+version_date: "2026-12-18"
+download_url: https://github.com/CorrieDivitt/Ultimate-Sky-Odyssey-recomp/releases/latest
+source_url: https://github.com/CorrieDivitt/Ultimate-Sky-Odyssey-recomp
+license: MIT
+required_files: Your own USA Sky Odyssey (SLUS-20134) disc image as a single .iso (MD5 c2c0bc4a5bd51cef46d7aafb1386530f)
+known_bugs: []
+notes: Recompiled PS2 game with a custom Vulkan renderer; runs flat or in VR via SteamVR, with gamepad, keyboard and HOTAS support.
+images:
+  - game: Sky Odyssey
+    file: images/ultimate-sky-odyssey-recomp/sky-odyssey.png
+    credit: Sky Odyssey grid by Furtive (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/316130
+reviews:
+  - title: Windows Mixed Reality + No Man's Sky VR = The Perfect Match?? Samsung Odyssey No Mans Sky Gameplay
+    channel: Man Vs VR
+    url: https://www.youtube.com/watch?v=xztPiNz_yhI
+  - title: Ultimate Sky Odyssey Recompilation beta preview
+    channel: IIDXBoss
+    url: https://www.youtube.com/watch?v=N18HQ3VZGoA
+added_by: bot
+discovered_via: https://github.com/CorrieDivitt/Ultimate-Sky-Odyssey-recomp
+last_checked: "2026-12-19"

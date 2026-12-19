@@ -1,0 +1,33 @@
+name: The Hong Kong Massacre VR
+games:
+  - The Hong Kong Massacre
+category: mod
+authors:
+  - name: King-EJ
+    url: https://github.com/King-EJ
+platform: pcvr
+controls: 6dof
+status: alpha
+version: "0.1.6"
+version_date: "2026-12-18"
+download_url: https://github.com/King-EJ/The-Hong-Kong-Massacre-VR/releases/latest
+source_url: https://github.com/King-EJ/The-Hong-Kong-Massacre-VR
+license: unknown
+required_files: The Hong Kong Massacre (PC)
+known_bugs: []
+notes: Uses Astien's OpenXR bridge; only tested with Virtual Desktop XR; first/third person views and dual-wield gun aiming.
+images:
+  - game: The Hong Kong Massacre
+    file: images/the-hong-kong-massacre-vr/the-hong-kong-massacre.png
+    credit: The Hong Kong Massacre grid by Purgenta (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/286986
+reviews:
+  - title: The Hong Kong Massacre VR Performance / New VR Mod with 1st Person and 6DOF Motion Controls / PCVR
+    channel: NotAGameAddict
+    url: https://www.youtube.com/watch?v=0lOe3lwVLL8
+  - title: John Woo's Hard Boiled in VR - The Hong Kong Massacre VR Mod - 1st or 3rd POV, 6DOF Weapons, DW
+    channel: FastLawyer
+    url: https://www.youtube.com/watch?v=om3iGeTE0Nk
+added_by: bot
+discovered_via: https://github.com/King-EJ/The-Hong-Kong-Massacre-VR
+last_checked: "2026-12-19"

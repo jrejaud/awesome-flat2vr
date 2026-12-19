@@ -1,0 +1,27 @@
+name: HELLPOINT VR
+games:
+  - HELLPOINT
+category: mod
+authors:
+  - name: King-EJ
+    url: https://github.com/King-EJ
+platform: pcvr
+controls: 6dof
+status: alpha
+version: "HELLPOINT_VR"
+version_date: "2026-12-19"
+download_url: https://github.com/King-EJ/HELLPOINT-VR/releases/latest
+source_url: https://github.com/King-EJ/HELLPOINT-VR
+license: unknown
+required_files: HELLPOINT game installed (Steam)
+known_bugs: []
+notes: WIP v0.1.13 using BepInEx 6 IL2CPP and Astien's OpenXR bridge; only tested with Virtual Desktop; add -force-d3d11 to launch options.
+images:
+  - game: HELLPOINT
+    file: images/hellpoint-vr/hellpoint.jpg
+    credit: Hellpoint grid by Luckspeare (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/477412
+reviews: []
+added_by: bot
+discovered_via: https://github.com/King-EJ/HELLPOINT-VR
+last_checked: "2026-12-19"

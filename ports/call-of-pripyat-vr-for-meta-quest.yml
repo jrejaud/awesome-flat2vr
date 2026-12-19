@@ -1,0 +1,31 @@
+name: Call of Pripyat VR for Meta Quest
+games:
+  - "S.T.A.L.K.E.R.: Call of Pripyat"
+category: source-port
+authors:
+  - name: zondy1i
+    url: https://github.com/zondy1i
+platform: standalone
+headsets:
+  - Quest 3S
+controls: 6dof
+status: alpha
+version: "v0.1.0-alpha.1"
+version_date: "2026-12-18"
+download_url: https://github.com/zondy1i/stalker-cop-vr-quest/releases/latest
+source_url: https://github.com/zondy1i/stalker-cop-vr-quest
+license: unknown
+required_files: Original PC installation of S.T.A.L.K.E.R. Call of Pripyat 1.6.02, copied to the Quest
+known_bugs:
+  - A magazine dropped on the ground can't be picked up again
+  - With certain rendering settings, water is visible only in the left eye
+notes: Installed as an APK via SideQuest; tested on Quest 3S only.
+images:
+  - game: "S.T.A.L.K.E.R.: Call of Pripyat"
+    file: images/call-of-pripyat-vr-for-meta-quest/s-t-a-l-k-e-r-call-of-pripyat.png
+    credit: "S.T.A.L.K.E.R.: Call of Pripyat grid by QuiGonJinnah (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/26921
+reviews: []
+added_by: bot
+discovered_via: https://github.com/zondy1i/stalker-cop-vr-quest
+last_checked: "2026-12-19"

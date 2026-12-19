@@ -1,0 +1,30 @@
+name: No Plates VR
+games:
+  - No Plates
+category: mod
+authors:
+  - name: technewsguy
+    url: https://github.com/technewsguy
+platform: both
+headsets:
+  - Quest
+  - Bigscreen Beyond 2
+controls: gamepad
+status: stable
+version: "v1.0"
+version_date: "2026-12-18"
+download_url: https://github.com/technewsguy/noplates-vr/releases/latest
+source_url: https://github.com/technewsguy/noplates-vr
+license: unknown
+required_files: No Plates demo from Imphenzia's site (downloaded by get_game.py)
+known_bugs: []
+notes: WebXR on Windows PC VR and Quest; native OpenXR launcher for Linux/SteamOS.
+images:
+  - game: No Plates
+    file: images/no-plates-vr/no-plates.jpg
+    credit: NO PLATES store art
+    source_url: https://store.steampowered.com/app/5539470/
+reviews: []
+added_by: bot
+discovered_via: https://github.com/technewsguy/noplates-vr
+last_checked: "2026-12-19"

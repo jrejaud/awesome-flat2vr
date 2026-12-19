@@ -1357,8 +1357,8 @@
     "platform": "pcvr",
     "controls": "gamepad",
     "status": "alpha",
-    "version": "v0.2.06",
-    "version_date": "2026-12-04",
+    "version": "v0.2.08",
+    "version_date": "2026-12-18",
     "download_url": "https://github.com/evertec82/AstroHybrid-VR/releases/latest",
     "source_url": "https://github.com/evertec82/AstroHybrid-VR",
     "license": "GPL-2.0",
@@ -1387,7 +1387,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/evertec82/AstroHybrid-VR",
-    "last_checked": "2026-12-05"
+    "last_checked": "2026-12-19"
   },
   {
     "slug": "astroquest",
@@ -3774,6 +3774,49 @@
     "last_checked": "2026-12-15"
   },
   {
+    "slug": "call-of-pripyat-vr-for-meta-quest",
+    "name": "Call of Pripyat VR for Meta Quest",
+    "games": [
+      "S.T.A.L.K.E.R.: Call of Pripyat"
+    ],
+    "category": "source-port",
+    "authors": [
+      {
+        "name": "zondy1i",
+        "url": "https://github.com/zondy1i"
+      }
+    ],
+    "platform": "standalone",
+    "headsets": [
+      "Quest 3S"
+    ],
+    "controls": "6dof",
+    "status": "alpha",
+    "version": "v0.1.0-alpha.1",
+    "version_date": "2026-12-18",
+    "download_url": "https://github.com/zondy1i/stalker-cop-vr-quest/releases/latest",
+    "source_url": "https://github.com/zondy1i/stalker-cop-vr-quest",
+    "license": "unknown",
+    "required_files": "Original PC installation of S.T.A.L.K.E.R. Call of Pripyat 1.6.02, copied to the Quest",
+    "known_bugs": [
+      "A magazine dropped on the ground can't be picked up again",
+      "With certain rendering settings, water is visible only in the left eye"
+    ],
+    "notes": "Installed as an APK via SideQuest; tested on Quest 3S only.",
+    "images": [
+      {
+        "game": "S.T.A.L.K.E.R.: Call of Pripyat",
+        "file": "images/call-of-pripyat-vr-for-meta-quest/s-t-a-l-k-e-r-call-of-pripyat.png",
+        "credit": "S.T.A.L.K.E.R.: Call of Pripyat grid by QuiGonJinnah (SteamGridDB)",
+        "source_url": "https://www.steamgriddb.com/grid/26921"
+      }
+    ],
+    "reviews": [],
+    "added_by": "bot",
+    "discovered_via": "https://github.com/zondy1i/stalker-cop-vr-quest",
+    "last_checked": "2026-12-19"
+  },
+  {
     "slug": "call-of-pripyat-vr",
     "name": "Call of Pripyat VR",
     "games": [
@@ -5038,8 +5081,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "beta",
-    "version": "0.3.0",
-    "version_date": "2026-12-12",
+    "version": "0.3.1.5",
+    "version_date": "2026-12-18",
     "download_url": "https://github.com/dariulone/cyberpunk-vr-port/releases/latest",
     "source_url": "https://github.com/dariulone/cyberpunk-vr-port",
     "license": "MIT",
@@ -5068,7 +5111,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://gist.github.com/elliotttate/7109af484e6f2c45792b1727841760bb",
-    "last_checked": "2026-12-14"
+    "last_checked": "2026-12-19"
   },
   {
     "slug": "d2r-vr-unleashed",
@@ -5289,8 +5332,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "alpha",
-    "version": "b600",
-    "version_date": "2026-12-18",
+    "version": "b608",
+    "version_date": "2026-12-19",
     "download_url": "https://github.com/jrubimf/DarkProjectVR/releases/latest",
     "source_url": "https://github.com/jrubimf/DarkProjectVR",
     "license": "unknown",
@@ -5327,7 +5370,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://discord.gg/flat2vr",
-    "last_checked": "2026-12-18"
+    "last_checked": "2026-12-19"
   },
   {
     "slug": "darkwatch-darker-vr",
@@ -5396,8 +5439,8 @@
     ],
     "controls": "6dof",
     "status": "alpha",
-    "version": "v0.1.2",
-    "version_date": "2026-12-17",
+    "version": "v0.1.3",
+    "version_date": "2026-12-18",
     "download_url": "https://github.com/Joe975/dawn-of-war-4-vr/releases/latest",
     "source_url": "https://github.com/Joe975/dawn-of-war-4-vr",
     "license": "unknown",
@@ -5419,7 +5462,7 @@
     "reviews": [],
     "added_by": "bot",
     "discovered_via": "https://github.com/Joe975/dawn-of-war-4-vr",
-    "last_checked": "2026-12-18"
+    "last_checked": "2026-12-19"
   },
   {
     "slug": "dddavr",
@@ -6308,8 +6351,8 @@
     ],
     "controls": "mixed",
     "status": "alpha",
-    "version": "v1.6.0",
-    "version_date": "2026-12-15",
+    "version": "v1.7.1",
+    "version_date": "2026-12-18",
     "download_url": "https://github.com/ecke101/dirttown-vr-mod/releases/latest",
     "source_url": "https://github.com/ecke101/dirttown-vr-mod",
     "license": "MIT",
@@ -6331,7 +6374,7 @@
     "reviews": [],
     "added_by": "bot",
     "discovered_via": "https://github.com/ecke101/dirttown-vr-mod",
-    "last_checked": "2026-12-15"
+    "last_checked": "2026-12-19"
   },
   {
     "slug": "dirt-town-vr",
@@ -6353,8 +6396,8 @@
     ],
     "controls": "gamepad",
     "status": "beta",
-    "version": "v1.1.1",
-    "version_date": "2026-12-18",
+    "version": "v1.1.2",
+    "version_date": "2026-12-19",
     "download_url": "https://github.com/Laffer/DirtTownVR/releases/latest",
     "source_url": "https://github.com/Laffer/DirtTownVR",
     "license": "unknown",
@@ -6383,7 +6426,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/Laffer/DirtTownVR",
-    "last_checked": "2026-12-18"
+    "last_checked": "2026-12-19"
   },
   {
     "slug": "dirt2vr",
@@ -7967,8 +8010,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "alpha",
-    "version": "v0.9.6",
-    "version_date": "2026-10-26",
+    "version": "v0.9.8",
+    "version_date": "2026-12-18",
     "download_url": "https://github.com/evertec82/Farpoint/releases/latest",
     "source_url": "https://github.com/evertec82/Farpoint",
     "license": "GPL-2.0",
@@ -8001,7 +8044,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/evertec82/Farpoint",
-    "last_checked": "2026-10-28"
+    "last_checked": "2026-12-19"
   },
   {
     "slug": "fear2vr",
@@ -9519,8 +9562,8 @@
     ],
     "controls": "6dof",
     "status": "beta",
-    "version": "v0.6.3",
-    "version_date": "2026-12-17",
+    "version": "v0.6.4",
+    "version_date": "2026-12-18",
     "download_url": "https://github.com/MrSco/goldeneye-vr/releases/latest",
     "source_url": "https://github.com/MrSco/goldeneye-vr",
     "homepage": "https://goldeneyevr.com",
@@ -9550,7 +9593,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/mrsco/goldeneye-vr",
-    "last_checked": "2026-12-18"
+    "last_checked": "2026-12-19"
   },
   {
     "slug": "gothic-ii-gold-vr",
@@ -10050,8 +10093,8 @@
     ],
     "controls": "mixed",
     "status": "beta",
-    "version": "v0.9.6",
-    "version_date": "2026-12-12",
+    "version": "v0.9.7",
+    "version_date": "2026-12-19",
     "download_url": "https://github.com/matt-pulsipher/GT3-revisited/releases/latest",
     "source_url": "https://github.com/matt-pulsipher/GT3-revisited",
     "license": "MIT",
@@ -10080,7 +10123,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://discord.gg/flat2vr",
-    "last_checked": "2026-12-14"
+    "last_checked": "2026-12-19"
   },
   {
     "slug": "gt4-revisited",
@@ -10101,8 +10144,8 @@
     ],
     "controls": "gamepad",
     "status": "alpha",
-    "version": "v0.2.1",
-    "version_date": "2026-12-12",
+    "version": "v0.2.2",
+    "version_date": "2026-12-19",
     "download_url": "https://github.com/matt-pulsipher/GT4-revisited/releases/latest",
     "source_url": "https://github.com/matt-pulsipher/GT4-revisited",
     "license": "MIT",
@@ -10131,7 +10174,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://discord.gg/flat2vr",
-    "last_checked": "2026-12-14"
+    "last_checked": "2026-12-19"
   },
   {
     "slug": "gt4-vr",
@@ -10416,8 +10459,8 @@
     ],
     "controls": "gamepad",
     "status": "alpha",
-    "version": "v69",
-    "version_date": "2026-12-12",
+    "version": "v265",
+    "version_date": "2026-12-18",
     "download_url": "https://github.com/jokinclown1/gta6-vr-mod/releases/latest",
     "source_url": "https://github.com/jokinclown1/gta6-vr-mod",
     "license": "MIT",
@@ -10440,7 +10483,7 @@
     "reviews": [],
     "added_by": "bot",
     "discovered_via": "https://github.com/jokinclown1/gta6-vr-mod",
-    "last_checked": "2026-12-12"
+    "last_checked": "2026-12-19"
   },
   {
     "slug": "gtavxr-coopvxr",
@@ -11475,6 +11518,43 @@
     "added_by": "bot",
     "discovered_via": "https://github.com/adore11s/Heavy-Rain-VR-Mod",
     "last_checked": "2026-11-25"
+  },
+  {
+    "slug": "hellpoint-vr",
+    "name": "HELLPOINT VR",
+    "games": [
+      "HELLPOINT"
+    ],
+    "category": "mod",
+    "authors": [
+      {
+        "name": "King-EJ",
+        "url": "https://github.com/King-EJ"
+      }
+    ],
+    "platform": "pcvr",
+    "controls": "6dof",
+    "status": "alpha",
+    "version": "HELLPOINT_VR",
+    "version_date": "2026-12-19",
+    "download_url": "https://github.com/King-EJ/HELLPOINT-VR/releases/latest",
+    "source_url": "https://github.com/King-EJ/HELLPOINT-VR",
+    "license": "unknown",
+    "required_files": "HELLPOINT game installed (Steam)",
+    "known_bugs": [],
+    "notes": "WIP v0.1.13 using BepInEx 6 IL2CPP and Astien's OpenXR bridge; only tested with Virtual Desktop; add -force-d3d11 to launch options.",
+    "images": [
+      {
+        "game": "HELLPOINT",
+        "file": "images/hellpoint-vr/hellpoint.jpg",
+        "credit": "Hellpoint grid by Luckspeare (SteamGridDB)",
+        "source_url": "https://www.steamgriddb.com/grid/477412"
+      }
+    ],
+    "reviews": [],
+    "added_by": "bot",
+    "discovered_via": "https://github.com/King-EJ/HELLPOINT-VR",
+    "last_checked": "2026-12-19"
   },
   {
     "slug": "herdling-vr",
@@ -15069,8 +15149,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "beta",
-    "version": "v0.1.0-beta.9",
-    "version_date": "2026-12-17",
+    "version": "v0.1.0-beta.10",
+    "version_date": "2026-12-19",
     "download_url": "https://github.com/D-Rey86/Metro2033ReduxVR/releases/latest",
     "source_url": "https://github.com/D-Rey86/Metro2033ReduxVR",
     "license": "GPL-3.0",
@@ -15099,7 +15179,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/D-Rey86/Metro2033ReduxVR",
-    "last_checked": "2026-12-17"
+    "last_checked": "2026-12-19"
   },
   {
     "slug": "metroidprimeportvr-primedgun-v2",
@@ -16524,6 +16604,47 @@
     "last_checked": "2026-12-09"
   },
   {
+    "slug": "no-plates-vr",
+    "name": "No Plates VR",
+    "games": [
+      "No Plates"
+    ],
+    "category": "mod",
+    "authors": [
+      {
+        "name": "technewsguy",
+        "url": "https://github.com/technewsguy"
+      }
+    ],
+    "platform": "both",
+    "headsets": [
+      "Quest",
+      "Bigscreen Beyond 2"
+    ],
+    "controls": "gamepad",
+    "status": "stable",
+    "version": "v1.0",
+    "version_date": "2026-12-18",
+    "download_url": "https://github.com/technewsguy/noplates-vr/releases/latest",
+    "source_url": "https://github.com/technewsguy/noplates-vr",
+    "license": "unknown",
+    "required_files": "No Plates demo from Imphenzia's site (downloaded by get_game.py)",
+    "known_bugs": [],
+    "notes": "WebXR on Windows PC VR and Quest; native OpenXR launcher for Linux/SteamOS.",
+    "images": [
+      {
+        "game": "No Plates",
+        "file": "images/no-plates-vr/no-plates.jpg",
+        "credit": "NO PLATES store art",
+        "source_url": "https://store.steampowered.com/app/5539470/"
+      }
+    ],
+    "reviews": [],
+    "added_by": "bot",
+    "discovered_via": "https://github.com/technewsguy/noplates-vr",
+    "last_checked": "2026-12-19"
+  },
+  {
     "slug": "nolf2-r-e-a-l-mod",
     "name": "NOLF2 R.E.A.L. mod",
     "games": [
@@ -16624,8 +16745,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "beta",
-    "version": "0.5.0",
-    "version_date": "2026-12-18",
+    "version": "0.5.2",
+    "version_date": "2026-12-19",
     "download_url": "https://github.com/InfernoSuperNova/novr/releases/latest",
     "source_url": "https://github.com/InfernoSuperNova/novr",
     "homepage": "https://discord.gg/JAmpFqEDVW",
@@ -16655,7 +16776,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/InfernoSuperNova/novr",
-    "last_checked": "2026-12-18"
+    "last_checked": "2026-12-19"
   },
   {
     "slug": "nslt-vr",
@@ -16756,8 +16877,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "alpha",
-    "version": "v0.1.0",
-    "version_date": "2026-12-11",
+    "version": "v0.2.0",
+    "version_date": "2026-12-18",
     "download_url": "https://github.com/ObeseCatLord/Onirism-VR/releases/latest",
     "source_url": "https://github.com/ObeseCatLord/Onirism-VR",
     "license": "unknown",
@@ -16781,7 +16902,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/ObeseCatLord/Onirism-VR",
-    "last_checked": "2026-12-11"
+    "last_checked": "2026-12-19"
   },
   {
     "slug": "oot-vr",
@@ -16828,6 +16949,58 @@
     "added_by": "bot",
     "discovered_via": "https://github.com/gibranfelix/oot-vr",
     "last_checked": "2026-11-16"
+  },
+  {
+    "slug": "open-ac",
+    "name": "open-ac",
+    "games": [
+      "Assetto Corsa"
+    ],
+    "category": "source-port",
+    "authors": [
+      {
+        "name": "rhythmerc",
+        "url": "https://github.com/rhythmerc"
+      }
+    ],
+    "platform": "standalone",
+    "headsets": [
+      "Quest 3"
+    ],
+    "controls": "mixed",
+    "status": "alpha",
+    "version": "v0.3.0",
+    "version_date": "2026-12-19",
+    "download_url": "https://github.com/rhythmerc/open-ac/releases/latest",
+    "source_url": "https://github.com/rhythmerc/open-ac",
+    "homepage": "https://sidequestvr.com/app/65899",
+    "license": "unknown",
+    "required_files": "Original Assetto Corsa (Steam app 244210) cars, tracks and base files, via Steam login on the headset or the PC manager app.",
+    "known_bugs": [],
+    "notes": "Independent alpha, not an official Assetto Corsa release; supports unencrypted AC car/track mods and private multiplayer.",
+    "images": [
+      {
+        "game": "Assetto Corsa",
+        "file": "images/open-ac/assetto-corsa.png",
+        "credit": "Assetto Corsa grid by VX11L (SteamGridDB)",
+        "source_url": "https://www.steamgriddb.com/grid/854488"
+      }
+    ],
+    "reviews": [
+      {
+        "title": "How to Play Assetto Corsa in VR with the Meta Quest 3 or Quest 2!",
+        "channel": "The SimRacing Shaolin Student",
+        "url": "https://www.youtube.com/watch?v=qYTaEmQ-T2U"
+      },
+      {
+        "title": "How to Play Assetto Corsa in VR with the Oculus Quest 2!",
+        "channel": "Really Loaded",
+        "url": "https://www.youtube.com/watch?v=0UEbkyUF3wk"
+      }
+    ],
+    "added_by": "bot",
+    "discovered_via": "https://sidequestvr.com/app/65899",
+    "last_checked": "2026-12-19"
   },
   {
     "slug": "openarena-vr",
@@ -18405,6 +18578,48 @@
     "last_checked": "2026-12-18"
   },
   {
+    "slug": "potionvr",
+    "name": "PotionVR",
+    "games": [
+      "A Place for Every Potion"
+    ],
+    "category": "mod",
+    "authors": [
+      {
+        "name": "JaXt0r",
+        "url": "https://github.com/JaXt0r"
+      }
+    ],
+    "platform": "pcvr",
+    "headsets": [
+      "Quest 2"
+    ],
+    "controls": "6dof",
+    "status": "alpha",
+    "version": "v0.1.0",
+    "version_date": "2026-12-18",
+    "download_url": "https://github.com/JaXt0r/potion-vr/releases/latest",
+    "source_url": "https://github.com/JaXt0r/potion-vr",
+    "license": "MIT",
+    "required_files": "Steam version of A Place for Every Potion, MelonLoader 0.7.x, Unity OpenXR plugin, and an OpenXR runtime",
+    "known_bugs": [
+      "Co-op mod status text isn't visible in the headset, and its text boxes need the keyboard"
+    ],
+    "notes": "Unofficial MelonLoader mod using Unity's OpenXR plugin; works on Windows or Linux with Proton.",
+    "images": [
+      {
+        "game": "A Place for Every Potion",
+        "file": "images/potionvr/a-place-for-every-potion.jpg",
+        "credit": "A Place for Every Potion store art",
+        "source_url": "https://store.steampowered.com/app/5189500/"
+      }
+    ],
+    "reviews": [],
+    "added_by": "bot",
+    "discovered_via": "https://github.com/JaXt0r/potion-vr",
+    "last_checked": "2026-12-19"
+  },
+  {
     "slug": "power-moon-vr",
     "name": "Power Moon VR",
     "games": [
@@ -19187,8 +19402,8 @@
     ],
     "controls": "6dof",
     "status": "stable",
-    "version": "v1.1.0",
-    "version_date": "2026-11-16",
+    "version": "v1.2.0-beta11",
+    "version_date": "2026-12-15",
     "download_url": "https://github.com/vittorioromeo/quakevr/releases/latest",
     "source_url": "https://github.com/vittorioromeo/quakevr",
     "license": "GPL-2.0",
@@ -19217,7 +19432,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/vittorioromeo/quakevr",
-    "last_checked": "2026-11-20"
+    "last_checked": "2026-12-19"
   },
   {
     "slug": "quake2quest",
@@ -20909,6 +21124,49 @@
     "last_checked": "2026-10-11"
   },
   {
+    "slug": "replaced-vr",
+    "name": "REPLACED VR",
+    "games": [
+      "REPLACED"
+    ],
+    "category": "mod",
+    "authors": [
+      {
+        "name": "King-EJ",
+        "url": "https://github.com/King-EJ"
+      }
+    ],
+    "platform": "pcvr",
+    "controls": "mixed",
+    "status": "alpha",
+    "version": "v0.1.11",
+    "version_date": "2026-12-18",
+    "download_url": "https://github.com/King-EJ/REPLACED-VR/releases/latest",
+    "source_url": "https://github.com/King-EJ/REPLACED-VR",
+    "license": "unknown",
+    "required_files": "REPLACED installed on PC (unzip mod into game folder)",
+    "known_bugs": [],
+    "notes": "Only tested with Virtual Desktop XR; offers a 3D pop-out diorama view and a game camera view, with a gamepad-only mode.",
+    "images": [
+      {
+        "game": "REPLACED",
+        "file": "images/replaced-vr/replaced.png",
+        "credit": "REPLACED grid by ko-fi.com/vietnick (SteamGridDB)",
+        "source_url": "https://www.steamgriddb.com/grid/191953"
+      }
+    ],
+    "reviews": [
+      {
+        "title": "REPLACED VR",
+        "channel": "KingVR_PC",
+        "url": "https://www.youtube.com/watch?v=hztZovZYa5c"
+      }
+    ],
+    "added_by": "bot",
+    "discovered_via": "https://github.com/King-EJ/REPLACED-VR",
+    "last_checked": "2026-12-19"
+  },
+  {
     "slug": "resident-evil-code-veronica-x-vr",
     "name": "Resident Evil Code Veronica X VR",
     "games": [
@@ -21105,8 +21363,8 @@
     ],
     "controls": "6dof",
     "status": "alpha",
-    "version": "v0.1.7.89",
-    "version_date": "2026-12-17",
+    "version": "v0.1.7.95",
+    "version_date": "2026-12-18",
     "download_url": "https://github.com/crovercandlelight/ReStoryVR/releases/latest",
     "source_url": "https://github.com/crovercandlelight/ReStoryVR",
     "license": "unknown",
@@ -21124,7 +21382,7 @@
     "reviews": [],
     "added_by": "bot",
     "discovered_via": "https://github.com/crovercandlelight/ReStoryVR",
-    "last_checked": "2026-12-18"
+    "last_checked": "2026-12-19"
   },
   {
     "slug": "retrospace-vr-mod",
@@ -21332,8 +21590,8 @@
     ],
     "controls": "6dof",
     "status": "alpha",
-    "version": "build-325",
-    "version_date": "2026-12-06",
+    "version": "build-328",
+    "version_date": "2026-12-19",
     "download_url": "https://github.com/Cesarus85/ringfall-mjolnir-vr/releases/latest",
     "source_url": "https://github.com/Cesarus85/ringfall-mjolnir-vr",
     "license": "CC0-1.0",
@@ -21351,7 +21609,7 @@
     "reviews": [],
     "added_by": "bot",
     "discovered_via": "https://github.com/Cesarus85/ringfall-mjolnir-vr",
-    "last_checked": "2026-12-07"
+    "last_checked": "2026-12-19"
   },
   {
     "slug": "road-rash-jailbreak-vr",
@@ -23883,8 +24141,8 @@
     ],
     "controls": "6dof",
     "status": "stable",
-    "version": "v1.0",
-    "version_date": "2026-12-17",
+    "version": "v1.0.1",
+    "version_date": "2026-12-18",
     "download_url": "https://github.com/mapi11/Standard-Procedures-VR/releases/latest",
     "source_url": "https://github.com/mapi11/Standard-Procedures-VR",
     "license": "MIT",
@@ -23913,7 +24171,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/mapi11/Standard-Procedures-VR",
-    "last_checked": "2026-12-18"
+    "last_checked": "2026-12-19"
   },
   {
     "slug": "stanley-vr",
@@ -25172,8 +25430,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "beta",
-    "version": "installer-1.1.14",
-    "version_date": "2026-12-13",
+    "version": "installer-1.1.14-bl3-20261218b",
+    "version_date": "2026-12-18",
     "download_url": "https://github.com/trilex07/TrilexModInstaller/releases/latest",
     "source_url": "https://github.com/trilex07/TrilexModInstaller",
     "license": "unknown",
@@ -25202,7 +25460,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://discord.gg/flat2vr",
-    "last_checked": "2026-12-14"
+    "last_checked": "2026-12-19"
   },
   {
     "slug": "the-evil-within-2-vr",
@@ -25294,6 +25552,54 @@
     "added_by": "bot",
     "discovered_via": "https://github.com/TefMeister/the-evil-within-vr",
     "last_checked": "2026-10-28"
+  },
+  {
+    "slug": "the-hong-kong-massacre-vr",
+    "name": "The Hong Kong Massacre VR",
+    "games": [
+      "The Hong Kong Massacre"
+    ],
+    "category": "mod",
+    "authors": [
+      {
+        "name": "King-EJ",
+        "url": "https://github.com/King-EJ"
+      }
+    ],
+    "platform": "pcvr",
+    "controls": "6dof",
+    "status": "alpha",
+    "version": "0.1.6",
+    "version_date": "2026-12-18",
+    "download_url": "https://github.com/King-EJ/The-Hong-Kong-Massacre-VR/releases/latest",
+    "source_url": "https://github.com/King-EJ/The-Hong-Kong-Massacre-VR",
+    "license": "unknown",
+    "required_files": "The Hong Kong Massacre (PC)",
+    "known_bugs": [],
+    "notes": "Uses Astien's OpenXR bridge; only tested with Virtual Desktop XR; first/third person views and dual-wield gun aiming.",
+    "images": [
+      {
+        "game": "The Hong Kong Massacre",
+        "file": "images/the-hong-kong-massacre-vr/the-hong-kong-massacre.png",
+        "credit": "The Hong Kong Massacre grid by Purgenta (SteamGridDB)",
+        "source_url": "https://www.steamgriddb.com/grid/286986"
+      }
+    ],
+    "reviews": [
+      {
+        "title": "The Hong Kong Massacre VR Performance / New VR Mod with 1st Person and 6DOF Motion Controls / PCVR",
+        "channel": "NotAGameAddict",
+        "url": "https://www.youtube.com/watch?v=0lOe3lwVLL8"
+      },
+      {
+        "title": "John Woo's Hard Boiled in VR - The Hong Kong Massacre VR Mod - 1st or 3rd POV, 6DOF Weapons, DW",
+        "channel": "FastLawyer",
+        "url": "https://www.youtube.com/watch?v=om3iGeTE0Nk"
+      }
+    ],
+    "added_by": "bot",
+    "discovered_via": "https://github.com/King-EJ/The-Hong-Kong-Massacre-VR",
+    "last_checked": "2026-12-19"
   },
   {
     "slug": "the-house-of-the-dead-2-vr",
@@ -25907,8 +26213,8 @@
     ],
     "controls": "6dof",
     "status": "alpha",
-    "version": "quest-v0.3.110",
-    "version_date": "2026-11-27",
+    "version": "quest-v0.3.111",
+    "version_date": "2026-12-18",
     "download_url": "https://github.com/Yurgil/timesplitters-future-perfect-quest3/releases/latest",
     "source_url": "https://github.com/Yurgil/timesplitters-future-perfect-quest3",
     "license": "GPL-3.0",
@@ -25941,7 +26247,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://questports.vercel.app/ports/timesplitters-future-perfect-vr",
-    "last_checked": "2026-12-12"
+    "last_checked": "2026-12-19"
   },
   {
     "slug": "titanfall-2-vr-mod",
@@ -26259,8 +26565,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "alpha",
-    "version": "v0.3.6",
-    "version_date": "2026-12-17",
+    "version": "v0.4.0",
+    "version_date": "2026-12-19",
     "download_url": "https://github.com/endynamoo/tsushimavr/releases/latest",
     "source_url": "https://github.com/endynamoo/tsushimavr",
     "license": "MIT",
@@ -26289,7 +26595,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/endynamoo/tsushimavr",
-    "last_checked": "2026-12-18"
+    "last_checked": "2026-12-19"
   },
   {
     "slug": "turbo-overkill-vr-mod",
@@ -26580,6 +26886,57 @@
     "added_by": "bot",
     "discovered_via": "https://www.youtube.com/watch?v=fM4sg9DeTUM",
     "last_checked": "2026-12-06"
+  },
+  {
+    "slug": "ultimate-sky-odyssey-recomp",
+    "name": "Ultimate Sky Odyssey Recomp",
+    "games": [
+      "Sky Odyssey"
+    ],
+    "category": "source-port",
+    "authors": [
+      {
+        "name": "CorrieDivitt",
+        "url": "https://github.com/CorrieDivitt"
+      }
+    ],
+    "platform": "pcvr",
+    "headsets": [
+      "Steam Frame"
+    ],
+    "controls": "mixed",
+    "status": "beta",
+    "version": "v0.1.0-beta",
+    "version_date": "2026-12-18",
+    "download_url": "https://github.com/CorrieDivitt/Ultimate-Sky-Odyssey-recomp/releases/latest",
+    "source_url": "https://github.com/CorrieDivitt/Ultimate-Sky-Odyssey-recomp",
+    "license": "MIT",
+    "required_files": "Your own USA Sky Odyssey (SLUS-20134) disc image as a single .iso (MD5 c2c0bc4a5bd51cef46d7aafb1386530f)",
+    "known_bugs": [],
+    "notes": "Recompiled PS2 game with a custom Vulkan renderer; runs flat or in VR via SteamVR, with gamepad, keyboard and HOTAS support.",
+    "images": [
+      {
+        "game": "Sky Odyssey",
+        "file": "images/ultimate-sky-odyssey-recomp/sky-odyssey.png",
+        "credit": "Sky Odyssey grid by Furtive (SteamGridDB)",
+        "source_url": "https://www.steamgriddb.com/grid/316130"
+      }
+    ],
+    "reviews": [
+      {
+        "title": "Windows Mixed Reality + No Man's Sky VR = The Perfect Match?? Samsung Odyssey No Mans Sky Gameplay",
+        "channel": "Man Vs VR",
+        "url": "https://www.youtube.com/watch?v=xztPiNz_yhI"
+      },
+      {
+        "title": "Ultimate Sky Odyssey Recompilation beta preview",
+        "channel": "IIDXBoss",
+        "url": "https://www.youtube.com/watch?v=N18HQ3VZGoA"
+      }
+    ],
+    "added_by": "bot",
+    "discovered_via": "https://github.com/CorrieDivitt/Ultimate-Sky-Odyssey-recomp",
+    "last_checked": "2026-12-19"
   },
   {
     "slug": "umavr",
@@ -28482,8 +28839,8 @@
     ],
     "controls": "6dof",
     "status": "alpha",
-    "version": "0.97.367-pre-alpha",
-    "version_date": "2026-12-16",
+    "version": "v0.97.396-pre-alpha",
+    "version_date": "2026-12-18",
     "download_url": "https://github.com/CastleTroy28/Witcher3VR/releases/latest",
     "source_url": "https://github.com/CastleTroy28/Witcher3VR",
     "license": "proprietary",
@@ -28516,7 +28873,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/CastleTroy28/Witcher3VR",
-    "last_checked": "2026-12-17"
+    "last_checked": "2026-12-19"
   },
   {
     "slug": "withering-realms-vr",
@@ -28554,6 +28911,46 @@
     "added_by": "bot",
     "discovered_via": "https://github.com/King-EJ/Withering-Realms-VR",
     "last_checked": "2026-11-09"
+  },
+  {
+    "slug": "wobblevr",
+    "name": "WobbleVR",
+    "games": [
+      "Wobbledogs"
+    ],
+    "category": "mod",
+    "authors": [
+      {
+        "name": "PieniekPL",
+        "url": "https://github.com/PieniekPL"
+      }
+    ],
+    "platform": "pcvr",
+    "headsets": [
+      "Quest 3"
+    ],
+    "controls": "6dof",
+    "status": "alpha",
+    "version": "v0.1.0",
+    "version_date": "2026-12-18",
+    "download_url": "https://github.com/PieniekPL/WobbleVR/releases/latest",
+    "source_url": "https://github.com/PieniekPL/WobbleVR",
+    "license": "MIT",
+    "required_files": "Wobbledogs (Steam)",
+    "known_bugs": [],
+    "notes": "Tested on Linux (Proton + WiVRn, Quest 3); Windows SteamVR is untested.",
+    "images": [
+      {
+        "game": "Wobbledogs",
+        "file": "images/wobblevr/wobbledogs.jpg",
+        "credit": "Wobbledogs store art",
+        "source_url": "https://store.steampowered.com/app/1424330/"
+      }
+    ],
+    "reviews": [],
+    "added_by": "bot",
+    "discovered_via": "https://github.com/PieniekPL/WobbleVR",
+    "last_checked": "2026-12-19"
   },
   {
     "slug": "wolfenstein-vr",

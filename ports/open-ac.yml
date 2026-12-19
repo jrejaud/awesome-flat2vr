@@ -1,0 +1,36 @@
+name: open-ac
+games:
+  - Assetto Corsa
+category: source-port
+authors:
+  - name: rhythmerc
+    url: https://github.com/rhythmerc
+platform: standalone
+headsets:
+  - Quest 3
+controls: mixed
+status: alpha
+version: "v0.3.0"
+version_date: "2026-12-19"
+download_url: https://github.com/rhythmerc/open-ac/releases/latest
+source_url: https://github.com/rhythmerc/open-ac
+homepage: https://sidequestvr.com/app/65899
+license: unknown
+required_files: Original Assetto Corsa (Steam app 244210) cars, tracks and base files, via Steam login on the headset or the PC manager app.
+known_bugs: []
+notes: Independent alpha, not an official Assetto Corsa release; supports unencrypted AC car/track mods and private multiplayer.
+images:
+  - game: Assetto Corsa
+    file: images/open-ac/assetto-corsa.png
+    credit: Assetto Corsa grid by VX11L (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/854488
+reviews:
+  - title: How to Play Assetto Corsa in VR with the Meta Quest 3 or Quest 2!
+    channel: The SimRacing Shaolin Student
+    url: https://www.youtube.com/watch?v=qYTaEmQ-T2U
+  - title: How to Play Assetto Corsa in VR with the Oculus Quest 2!
+    channel: Really Loaded
+    url: https://www.youtube.com/watch?v=0UEbkyUF3wk
+added_by: bot
+discovered_via: https://sidequestvr.com/app/65899
+last_checked: "2026-12-19"
