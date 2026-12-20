@@ -1,0 +1,33 @@
+name: TrackMania Turbo Full VR Mod
+games:
+  - Trackmania Turbo
+category: mod
+authors:
+  - name: galolonca
+    url: https://github.com/galolonca
+platform: pcvr
+controls: 6dof
+status: stable
+version: "v1.0.0"
+version_date: "2026-12-19"
+download_url: https://github.com/galolonca/TrackMania-turbo-full-vr-mod/releases/latest
+source_url: https://github.com/galolonca/TrackMania-turbo-full-vr-mod
+license: MIT
+required_files: Trackmania Turbo (PC)
+known_bugs: []
+notes: 32-bit d3d11.dll proxy using OpenXR that suppresses the built-in restricted VR mode and unlocks the whole game, with a virtual steering wheel and 3D HUD.
+images:
+  - game: Trackmania Turbo
+    file: images/trackmania-turbo-full-vr-mod/trackmania-turbo.png
+    credit: Trackmania Turbo grid by BasedPaste (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/638873
+reviews:
+  - title: "Trackmania Turbo VR gameplay #1"
+    channel: tatwo
+    url: https://www.youtube.com/watch?v=B4vDLjJs628
+  - title: Trackmania Turbo with Enable VR mod
+    channel: hypernucle
+    url: https://www.youtube.com/watch?v=VYC4QxAXTHw
+added_by: bot
+discovered_via: https://github.com/galolonca/TrackMania-turbo-full-vr-mod
+last_checked: "2026-12-20"

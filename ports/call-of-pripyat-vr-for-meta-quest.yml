@@ -10,8 +10,8 @@ headsets:
   - Quest 3S
 controls: 6dof
 status: alpha
-version: "v0.1.0-alpha.1"
-version_date: "2026-12-18"
+version: "v0.1.0-alpha.2"
+version_date: "2026-12-19"
 download_url: https://github.com/zondy1i/stalker-cop-vr-quest/releases/latest
 source_url: https://github.com/zondy1i/stalker-cop-vr-quest
 license: unknown
@@ -28,4 +28,4 @@ images:
 reviews: []
 added_by: bot
 discovered_via: https://github.com/zondy1i/stalker-cop-vr-quest
-last_checked: "2026-12-19"
+last_checked: "2026-12-20"

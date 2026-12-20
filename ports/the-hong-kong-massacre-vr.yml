@@ -8,7 +8,7 @@ authors:
 platform: pcvr
 controls: 6dof
 status: alpha
-version: "0.1.6"
+version: "TheHongKongMassacreVR"
 version_date: "2026-12-18"
 download_url: https://github.com/King-EJ/The-Hong-Kong-Massacre-VR/releases/latest
 source_url: https://github.com/King-EJ/The-Hong-Kong-Massacre-VR
@@ -30,4 +30,4 @@ reviews:
     url: https://www.youtube.com/watch?v=om3iGeTE0Nk
 added_by: bot
 discovered_via: https://github.com/King-EJ/The-Hong-Kong-Massacre-VR
-last_checked: "2026-12-19"
+last_checked: "2026-12-20"

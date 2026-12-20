@@ -1,0 +1,36 @@
+name: LegendsVR
+games:
+  - "Pokémon Legends: Arceus"
+  - "Pokémon Legends: Z-A"
+category: mod
+authors:
+  - name: MrWifi1143
+    url: https://github.com/MrWifi1143
+platform: pcvr
+controls: 6dof
+status: alpha
+version: "LegendsVR-v0.1.0-alpha"
+version_date: "2026-12-19"
+download_url: https://github.com/MrWifi1143/LegendsVR/releases/latest
+source_url: https://github.com/MrWifi1143/LegendsVR
+license: MIT
+required_files: "LZ&A Recomp (Legends: Arceus 1.5.0 / Legends: Z-A 1.4.0 or newer) with your own game files"
+known_bugs:
+  - Tested only with a simulated headset (Monado); comfort and controller feel untested on a real headset
+notes: Runtime OpenXR plugin for the LZ&A Recomp; Windows, Linux and experimental arm64 (Steam Frame) builds.
+images:
+  - game: "Pokémon Legends: Arceus"
+    file: images/legendsvr/pokemon-legends-arceus.png
+    credit: "Pokémon Legends: Arceus grid by justinishere (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/423901
+  - game: "Pokémon Legends: Z-A"
+    file: images/legendsvr/pokemon-legends-z-a.png
+    credit: "Pokémon Legends: Z-A grid by Moosecarpone (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/885880
+reviews:
+  - title: "Pokemon Legends/VR Chat VOD: Some chill shiny hunting! Maybe VR Chat later?"
+    channel: Sennari Streams
+    url: https://www.youtube.com/watch?v=2Vz8pf0oxLA
+added_by: bot
+discovered_via: https://github.com/MrWifi1143/LegendsVR
+last_checked: "2026-12-20"

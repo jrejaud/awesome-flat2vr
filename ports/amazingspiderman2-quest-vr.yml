@@ -1,0 +1,32 @@
+name: AmazingSpiderMan2-Quest-VR
+games:
+  - The Amazing Spider-Man 2
+category: source-port
+authors:
+  - name: MeWhenINameMyself
+    url: https://github.com/MeWhenINameMyself
+platform: standalone
+headsets:
+  - Quest 3
+  - Quest 3S
+  - Quest 2
+  - Quest Pro
+controls: 6dof
+status: stable
+version: "v1.0.0"
+version_date: "2026-12-20"
+download_url: https://github.com/MeWhenINameMyself/AmazingSpiderMan2-Quest-VR/releases/latest
+source_url: https://github.com/MeWhenINameMyself/AmazingSpiderMan2-Quest-VR
+license: GPL-3.0
+required_files: Original Android game (Gameloft, 2014) as supported by RedMemories' TASM2 Revived
+known_bugs: []
+notes: Built on RedMemories' TASM2 Revived; first-person IK body, physics web swinging, and in-VR phone menu.
+images:
+  - game: The Amazing Spider-Man 2
+    file: images/amazingspiderman2-quest-vr/the-amazing-spider-man-2.png
+    credit: The Amazing Spider-Man 2 grid by fycher_ (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/193988
+reviews: []
+added_by: bot
+discovered_via: https://github.com/MeWhenINameMyself/AmazingSpiderMan2-Quest-VR
+last_checked: "2026-12-20"

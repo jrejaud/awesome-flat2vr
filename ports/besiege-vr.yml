@@ -1,0 +1,34 @@
+name: Besiege VR
+games:
+  - Besiege
+category: mod
+authors:
+  - name: anton-scholten
+    url: https://github.com/anton-scholten
+platform: pcvr
+controls: 6dof
+status: beta
+version: "v1.0"
+version_date: "2026-12-19"
+download_url: https://github.com/anton-scholten/Besiege-VR/releases/latest
+source_url: https://github.com/anton-scholten/Besiege-VR
+license: GPL-3.0
+required_files: Besiege (Steam, PC version)
+known_bugs:
+  - Windows build is untested
+notes: Uses UnityDoorstop and OpenXR via SteamVR; built and tested on Linux with an HP Reverb G2.
+images:
+  - game: Besiege
+    file: images/besiege-vr/besiege.jpg
+    credit: Besiege grid by Comcord (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/180916
+reviews:
+  - title: Besiege VR | Crafting Vehicles To Bring Destruction Upon My Foes!
+    channel: A Wolf in VR
+    url: https://www.youtube.com/watch?v=F9ZMCXi6-xk
+  - title: Besiege VR Review | The Best Physics Sandbox on Quest?
+    channel: Rhys Da King VR
+    url: https://www.youtube.com/watch?v=A7hs3wau0SA
+added_by: bot
+discovered_via: https://github.com/anton-scholten/Besiege-VR
+last_checked: "2026-12-20"

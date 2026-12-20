@@ -1,0 +1,30 @@
+name: Lost in Random VR
+games:
+  - Lost in Random
+category: mod
+authors:
+  - name: King-EJ
+    url: https://github.com/King-EJ
+platform: pcvr
+controls: mixed
+status: alpha
+version: "0.1.15"
+version_date: "2026-12-20"
+download_url: https://github.com/King-EJ/Lost-in-Random-VR/releases/latest
+source_url: https://github.com/King-EJ/Lost-in-Random-VR
+license: unknown
+required_files: Lost in Random (PC), with DRM removed/bypassed by the user
+known_bugs: []
+notes: BepInEx 6 IL2CPP mod using Astien's OpenXR bridge; only tested with Virtual Desktop; WIP.
+images:
+  - game: Lost in Random
+    file: images/lost-in-random-vr/lost-in-random.jpg
+    credit: Lost in Random (Wikipedia)
+    source_url: https://en.wikipedia.org/wiki/Lost_in_Random
+reviews:
+  - title: Lost in Random VR
+    channel: KingVR_PC
+    url: https://www.youtube.com/watch?v=9YfdZRUdQ5Q
+added_by: bot
+discovered_via: https://github.com/King-EJ/Lost-in-Random-VR
+last_checked: "2026-12-20"

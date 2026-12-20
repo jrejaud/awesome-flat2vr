@@ -11,8 +11,8 @@ headsets:
   - Quest 2
 controls: 6dof
 status: stable
-version: "v1.2.1"
-version_date: "2026-12-15"
+version: "v1.3.0"
+version_date: "2026-12-19"
 download_url: https://github.com/koolandfresh/TimeSplitters-2-VR/releases/latest
 source_url: https://github.com/koolandfresh/TimeSplitters-2-VR
 homepage: https://buymeacoffee.com/koolandfresh
@@ -35,4 +35,4 @@ reviews:
     url: https://www.youtube.com/watch?v=U1bmNRcr1hA
 added_by: bot
 discovered_via: https://github.com/koolandfresh/timesplitters-2-vr
-last_checked: "2026-12-17"
+last_checked: "2026-12-20"

@@ -1,0 +1,30 @@
+name: Dead Island VR
+games:
+  - Dead Island Definitive Edition
+category: mod
+authors:
+  - name: MrPants
+    url: https://www.patreon.com/MrPantsInUse/posts/dead-island-vr-1-178071734
+platform: pcvr
+controls: 6dof
+status: beta
+version: "unversioned"
+version_date: "2026-12-14"
+download_url: https://www.patreon.com/MrPantsInUse/posts/dead-island-vr-1-178071734
+source_url: https://www.patreon.com/MrPantsInUse/posts/dead-island-vr-1-178071734
+license: proprietary
+required_files: Dead Island Definitive Edition (Steam)
+known_bugs: []
+notes: Announced via Patreon post; video shows VR gameplay and a cheat menu.
+images:
+  - game: Dead Island Definitive Edition
+    file: images/dead-island-vr/dead-island-definitive-edition.jpg
+    credit: "Dead Island: Definitive Edition grid by FakeLebowski (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/345730
+reviews:
+  - title: Dead Island VR modded
+    channel: BLACKOUTMENACE100
+    url: https://www.youtube.com/watch?v=9S5sbL4EMi4
+added_by: bot
+discovered_via: https://discord.gg/flat2vr
+last_checked: "2026-12-20"

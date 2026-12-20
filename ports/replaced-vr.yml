@@ -8,7 +8,7 @@ authors:
 platform: pcvr
 controls: mixed
 status: alpha
-version: "v0.1.11"
+version: "REPLACED_VR"
 version_date: "2026-12-18"
 download_url: https://github.com/King-EJ/REPLACED-VR/releases/latest
 source_url: https://github.com/King-EJ/REPLACED-VR
@@ -27,4 +27,4 @@ reviews:
     url: https://www.youtube.com/watch?v=hztZovZYa5c
 added_by: bot
 discovered_via: https://github.com/King-EJ/REPLACED-VR
-last_checked: "2026-12-19"
+last_checked: "2026-12-20"

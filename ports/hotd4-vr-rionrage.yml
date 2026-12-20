@@ -11,8 +11,8 @@ headsets:
   - Quest 3
 controls: 6dof
 status: stable
-version: "v0.9"
-version_date: "2026-12-18"
+version: "v0.9.2"
+version_date: "2026-12-19"
 download_url: https://github.com/zuagamer-hash/HOTD4-VR-RionRage/releases/latest
 source_url: https://github.com/zuagamer-hash/HOTD4-VR-RionRage
 license: MIT
@@ -27,4 +27,4 @@ images:
 reviews: []
 added_by: bot
 discovered_via: https://github.com/zuagamer-hash/HOTD4-VR-RionRage
-last_checked: "2026-12-18"
+last_checked: "2026-12-20"
