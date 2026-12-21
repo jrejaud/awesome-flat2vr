@@ -10,8 +10,8 @@ headsets:
   - Quest 3
 controls: gamepad
 status: alpha
-version: "v0.1.0-alpha.2"
-version_date: "2026-12-12"
+version: "v0.2.0-alpha.1"
+version_date: "2026-12-21"
 download_url: https://github.com/mrpapa987/ffx-vr/releases/latest
 source_url: https://github.com/mrpapa987/ffx-vr
 license: MIT
@@ -26,4 +26,4 @@ images:
 reviews: []
 added_by: bot
 discovered_via: https://github.com/mrpapa987/ffx-vr
-last_checked: "2026-12-14"
+last_checked: "2026-12-21"

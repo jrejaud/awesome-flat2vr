@@ -1,0 +1,32 @@
+name: FC5VR
+games:
+  - Far Cry 5
+category: mod
+authors:
+  - name: NeonDev2
+    url: https://github.com/NeonDev2
+platform: pcvr
+status: alpha
+version: "mod-0.1.0-dev.354"
+version_date: "2026-12-20"
+download_url: https://github.com/NeonDev2/FC5VR-Releases/releases/latest
+source_url: https://github.com/NeonDev2/FC5VR-Releases
+license: unknown
+required_files: Far Cry 5 (PC)
+known_bugs: []
+notes: README says not to download yet; work in progress, distributed through a launcher.
+images:
+  - game: Far Cry 5
+    file: images/fc5vr/far-cry-5.png
+    credit: Far Cry 5 grid by VixiGamer (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/843431
+reviews:
+  - title: FAR CRY 5 VR is HERE Thanks to This NEW VR MOD // Quest 3 PCVR Gameplay
+    channel: Beardo Benjo
+    url: https://www.youtube.com/watch?v=VPN1wppEkB8
+  - title: Far Cry 5 VR (VVR) mod 1.0 release
+    channel: Vrmodsup
+    url: https://www.youtube.com/watch?v=A9M44PkZxKU
+added_by: bot
+discovered_via: https://github.com/NeonDev2/FC5VR-Releases
+last_checked: "2026-12-21"

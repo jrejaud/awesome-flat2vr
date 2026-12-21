@@ -8,8 +8,8 @@ authors:
 platform: pcvr
 controls: mixed
 status: alpha
-version: "v0.1.0"
-version_date: "2026-12-17"
+version: "v0.1.1"
+version_date: "2026-12-20"
 download_url: https://github.com/adore11s/Fahrenheit-VR-Mod/releases/latest
 source_url: https://github.com/adore11s/Fahrenheit-VR-Mod
 license: MIT
@@ -26,4 +26,4 @@ images:
 reviews: []
 added_by: bot
 discovered_via: https://github.com/adore11s/Fahrenheit-VR-Mod
-last_checked: "2026-12-18"
+last_checked: "2026-12-21"

@@ -8,8 +8,8 @@ authors:
 platform: pcvr
 controls: 6dof
 status: stable
-version: "v1.0.0"
-version_date: "2026-12-17"
+version: "v2.0.0"
+version_date: "2026-12-20"
 download_url: https://github.com/zuagamer-hash/hotd-scarlet-dawn-vr/releases/latest
 source_url: https://github.com/zuagamer-hash/hotd-scarlet-dawn-vr
 license: unknown
@@ -24,4 +24,4 @@ images:
 reviews: []
 added_by: bot
 discovered_via: https://github.com/zuagamer-hash/hotd-scarlet-dawn-vr
-last_checked: "2026-12-18"
+last_checked: "2026-12-21"

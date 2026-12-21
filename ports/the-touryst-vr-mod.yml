@@ -1,0 +1,30 @@
+name: The Touryst VR Mod
+games:
+  - The Touryst
+category: mod
+authors:
+  - name: Svveepa
+    url: https://github.com/Svveepa
+platform: pcvr
+headsets:
+  - Quest 3
+controls: 6dof
+status: stable
+version: "v1.0"
+version_date: "2026-12-21"
+download_url: https://github.com/Svveepa/The-Touryst-VR-Mod/releases/latest
+source_url: https://github.com/Svveepa/The-Touryst-VR-Mod
+license: unknown
+required_files: The Touryst for Windows (tested with the Steam version)
+known_bugs:
+  - In first person, the control panel of the lift in the mine occasionally does not respond; switch to Diorama to use it.
+notes: Offers a tabletop diorama view or first person, with OpenXR motion controls or gamepad support.
+images:
+  - game: The Touryst
+    file: images/the-touryst-vr-mod/the-touryst.png
+    credit: The Touryst grid by Rick Deckard (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/519588
+reviews: []
+added_by: bot
+discovered_via: https://github.com/Svveepa/The-Touryst-VR-Mod
+last_checked: "2026-12-21"

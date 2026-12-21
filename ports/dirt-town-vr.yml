@@ -11,8 +11,8 @@ headsets:
   - Pico 4
 controls: gamepad
 status: beta
-version: "v1.1.5"
-version_date: "2026-12-19"
+version: "v1.1.6"
+version_date: "2026-12-20"
 download_url: https://github.com/Laffer/DirtTownVR/releases/latest
 source_url: https://github.com/Laffer/DirtTownVR
 license: unknown
@@ -33,4 +33,4 @@ reviews:
     url: https://www.youtube.com/watch?v=ayVBaSN3nZQ
 added_by: bot
 discovered_via: https://github.com/Laffer/DirtTownVR
-last_checked: "2026-12-20"
+last_checked: "2026-12-21"

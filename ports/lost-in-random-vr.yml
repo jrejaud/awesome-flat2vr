@@ -8,7 +8,7 @@ authors:
 platform: pcvr
 controls: mixed
 status: alpha
-version: "0.1.15"
+version: "LostinRandomVR"
 version_date: "2026-12-20"
 download_url: https://github.com/King-EJ/Lost-in-Random-VR/releases/latest
 source_url: https://github.com/King-EJ/Lost-in-Random-VR
@@ -27,4 +27,4 @@ reviews:
     url: https://www.youtube.com/watch?v=9YfdZRUdQ5Q
 added_by: bot
 discovered_via: https://github.com/King-EJ/Lost-in-Random-VR
-last_checked: "2026-12-20"
+last_checked: "2026-12-21"

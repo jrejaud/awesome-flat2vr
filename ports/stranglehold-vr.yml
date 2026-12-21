@@ -1,0 +1,33 @@
+name: Stranglehold VR
+games:
+  - Stranglehold
+category: mod
+authors:
+  - name: MrSurviv0r
+    url: https://github.com/MrSurviv0r
+platform: pcvr
+controls: 6dof
+status: beta
+version: "0.8.51"
+version_date: "2026-12-20"
+download_url: https://github.com/MrSurviv0r/Stranglehold-VR/releases/latest
+source_url: https://github.com/MrSurviv0r/Stranglehold-VR
+license: unknown
+required_files: Original copy of Stranglehold (PC)
+known_bugs: []
+notes: Provides 6DOF motion controls, decoupled hands, holsters, melee and an optional AI texture upscaler.
+images:
+  - game: Stranglehold
+    file: images/stranglehold-vr/stranglehold.jpg
+    credit: Stranglehold (video game) (Wikipedia)
+    source_url: https://en.wikipedia.org/wiki/Stranglehold_(video_game)
+reviews:
+  - title: Stranglehold VR Mod RELEASED! Features, Settings & Gameplay
+    channel: MrSurviv0r
+    url: https://www.youtube.com/watch?v=5UYoUQpL8Lg
+  - title: Stranglehold 3D video 1 SBS VR Box google cardboard
+    channel: 3D VR TV PC Games Videos
+    url: https://www.youtube.com/watch?v=LpFUFryxsKs
+added_by: bot
+discovered_via: https://github.com/MrSurviv0r/Stranglehold-VR
+last_checked: "2026-12-21"

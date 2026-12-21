@@ -1,0 +1,34 @@
+name: Mechanicus VR
+games:
+  - "Warhammer 40,000: Mechanicus"
+category: mod
+authors:
+  - name: Joe975
+    url: https://github.com/Joe975
+platform: pcvr
+controls: mixed
+status: alpha
+version: "v0.0.2"
+version_date: "2026-12-20"
+download_url: https://github.com/Joe975/mechanicus-vr/releases/latest
+source_url: https://github.com/Joe975/mechanicus-vr
+license: MIT
+required_files: "Warhammer 40,000: Mechanicus on Steam (build 14431362)"
+known_bugs:
+  - Busy battles can run well below headset refresh rate
+  - Long battles can use increasing memory
+  - Quest support, other GPUs and other runtimes unverified
+  - Installer is unsigned and may be flagged by SmartScreen or antivirus
+notes: Seated tabletop VR with laser-pointer controllers for SteamVR/OpenXR; installer makes a separate VR copy using BepInEx.
+images:
+  - game: "Warhammer 40,000: Mechanicus"
+    file: images/mechanicus-vr/warhammer-40-000-mechanicus.png
+    credit: "Warhammer 40,000: Mechanicus grid by swagmaster9000 (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/657638
+reviews:
+  - title: Warhammer 40k Mechanicus + VRChat
+    channel: VoxDraco
+    url: https://www.youtube.com/watch?v=jKpeQZGsEF8
+added_by: bot
+discovered_via: https://github.com/Joe975/mechanicus-vr
+last_checked: "2026-12-21"

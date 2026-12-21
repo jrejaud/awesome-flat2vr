@@ -1,0 +1,29 @@
+name: TFOC-VR
+games:
+  - "Transformers: Fall of Cybertron"
+category: mod
+authors:
+  - name: liper76
+    url: https://github.com/liper76
+platform: pcvr
+headsets:
+  - Quest 3
+controls: 6dof
+status: beta
+version: "v0.4.1"
+version_date: "2026-12-21"
+download_url: https://github.com/liper76/TFOC-VR/releases/latest
+source_url: https://github.com/liper76/TFOC-VR
+license: unknown
+required_files: "Steam copy of Transformers: Fall of Cybertron (Binaries\\TFOC.exe) and an OpenXR runtime (SteamVR, Virtual Desktop, Meta Quest Link, etc.)"
+known_bugs: []
+notes: Includes crossplay multiplayer with flatscreen PC players, Boss Mode 1v4, voice chat and remote VR IK; the full campaign was played on Quest 3 via Virtual Desktop/OpenXR.
+images:
+  - game: "Transformers: Fall of Cybertron"
+    file: images/tfoc-vr/transformers-fall-of-cybertron.png
+    credit: "Transformers: Fall of Cybertron grid by CappDog (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/393715
+reviews: []
+added_by: bot
+discovered_via: https://github.com/liper76/TFOC-VR
+last_checked: "2026-12-21"

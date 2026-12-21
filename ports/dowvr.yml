@@ -10,8 +10,8 @@ headsets:
   - Quest 3
 controls: 6dof
 status: stable
-version: "v1.0.1"
-version_date: "2026-12-10"
+version: "v1.0.2"
+version_date: "2026-12-20"
 download_url: https://github.com/tyoripoko/DoWVR/releases/latest
 source_url: https://github.com/tyoripoko/DoWVR
 license: unknown
@@ -28,4 +28,4 @@ images:
 reviews: []
 added_by: bot
 discovered_via: https://github.com/tyoripoko/DoWVR
-last_checked: "2026-12-11"
+last_checked: "2026-12-21"

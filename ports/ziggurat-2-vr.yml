@@ -1,0 +1,32 @@
+name: Ziggurat 2 VR
+games:
+  - Ziggurat 2
+category: mod
+authors:
+  - name: WyldBitLabs
+    url: https://github.com/WyldBitLabs
+platform: pcvr
+headsets:
+  - Quest 3
+controls: 6dof
+status: alpha
+version: "v0.1.12"
+version_date: "2026-12-20"
+download_url: https://github.com/WyldBitLabs/Ziggurat-2-VR/releases/latest
+source_url: https://github.com/WyldBitLabs/Ziggurat-2-VR
+license: unknown
+required_files: Ziggurat 2 on Steam (build 21683138)
+known_bugs:
+  - Sleeve alignment can vary between weapons
+  - VR settings panel is in German
+  - Only tested with Quest 3 and Virtual Desktop XR; other setups untested
+notes: Test build using BepInEx; right-handed layout only; menus and intro display on a virtual screen.
+images:
+  - game: Ziggurat 2
+    file: images/ziggurat-2-vr/ziggurat-2.jpg
+    credit: Ziggurat 2 grid by GnomeSlice (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/282212
+reviews: []
+added_by: bot
+discovered_via: https://github.com/WyldBitLabs/Ziggurat-2-VR
+last_checked: "2026-12-21"

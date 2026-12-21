@@ -1775,8 +1775,8 @@
     ],
     "controls": "6dof",
     "status": "alpha",
-    "version": "v0.0.3",
-    "version_date": "2026-12-16",
+    "version": "v0.0.4-beta3",
+    "version_date": "2026-12-19",
     "download_url": "https://github.com/WeeklyTeen/Battlefield1-VR/releases/latest",
     "source_url": "https://github.com/WeeklyTeen/Battlefield1-VR",
     "license": "unknown",
@@ -1805,7 +1805,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/WeeklyTeen/Battlefield1-VR",
-    "last_checked": "2026-12-17"
+    "last_checked": "2026-12-21"
   },
   {
     "slug": "bc2vr",
@@ -1823,8 +1823,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "alpha",
-    "version": "v0.1.198",
-    "version_date": "2026-12-19",
+    "version": "v0.1.199",
+    "version_date": "2026-12-20",
     "download_url": "https://github.com/justiceofrip/BC2VR/releases/latest",
     "source_url": "https://github.com/justiceofrip/BC2VR",
     "license": "unknown",
@@ -1857,7 +1857,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/justiceofrip/BC2VR",
-    "last_checked": "2026-12-20"
+    "last_checked": "2026-12-21"
   },
   {
     "slug": "beat-for-speed-vr",
@@ -3372,8 +3372,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "alpha",
-    "version": "beta-1",
-    "version_date": "2026-12-18",
+    "version": "AI-Beta-1",
+    "version_date": "2026-12-20",
     "download_url": "https://github.com/CaptainBrannigan/Breakpoint-VR/releases/latest",
     "source_url": "https://github.com/CaptainBrannigan/Breakpoint-VR",
     "license": "unknown",
@@ -3400,7 +3400,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/CaptainBrannigan/Breakpoint-VR",
-    "last_checked": "2026-12-18"
+    "last_checked": "2026-12-21"
   },
   {
     "slug": "brick-buddies-vr",
@@ -3845,8 +3845,8 @@
     "platform": "pcvr",
     "controls": "mixed",
     "status": "stable",
-    "version": "v1.8",
-    "version_date": "2026-12-14",
+    "version": "v1.9",
+    "version_date": "2026-12-20",
     "download_url": "https://github.com/spartaque12/c12-recomp/releases/latest",
     "source_url": "https://github.com/spartaque12/c12-recomp",
     "license": "unknown",
@@ -3864,7 +3864,7 @@
     "reviews": [],
     "added_by": "bot",
     "discovered_via": "https://github.com/spartaque12/c12-recomp",
-    "last_checked": "2026-12-15"
+    "last_checked": "2026-12-21"
   },
   {
     "slug": "call-of-pripyat-vr-for-meta-quest",
@@ -3885,8 +3885,8 @@
     ],
     "controls": "6dof",
     "status": "alpha",
-    "version": "v0.1.0-alpha.2",
-    "version_date": "2026-12-19",
+    "version": "v0.1.0-alpha.3",
+    "version_date": "2026-12-20",
     "download_url": "https://github.com/zondy1i/stalker-cop-vr-quest/releases/latest",
     "source_url": "https://github.com/zondy1i/stalker-cop-vr-quest",
     "license": "unknown",
@@ -3907,7 +3907,7 @@
     "reviews": [],
     "added_by": "bot",
     "discovered_via": "https://github.com/zondy1i/stalker-cop-vr-quest",
-    "last_checked": "2026-12-20"
+    "last_checked": "2026-12-21"
   },
   {
     "slug": "call-of-pripyat-vr",
@@ -4378,8 +4378,8 @@
     ],
     "controls": "6dof",
     "status": "alpha",
-    "version": "v0.1.0",
-    "version_date": "2026-12-16",
+    "version": "v0.2.0",
+    "version_date": "2026-12-20",
     "download_url": "https://github.com/plaidpants/CogsVR/releases/latest",
     "source_url": "https://github.com/plaidpants/CogsVR",
     "license": "MIT",
@@ -4397,7 +4397,7 @@
     "reviews": [],
     "added_by": "bot",
     "discovered_via": "https://sidequestvr.com/app/65773",
-    "last_checked": "2026-12-18"
+    "last_checked": "2026-12-21"
   },
   {
     "slug": "cold-rails-vr",
@@ -5275,8 +5275,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "beta",
-    "version": "v0.233.0",
-    "version_date": "2026-12-16",
+    "version": "v0.233.1",
+    "version_date": "2026-12-20",
     "download_url": "https://github.com/natpoh/diablo2-vr-port/releases/latest",
     "source_url": "https://github.com/natpoh/diablo2-vr-port",
     "homepage": "https://bodywalkvr.com/mods/d2r-vr",
@@ -5306,7 +5306,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/natpoh/diablo2-vr-port",
-    "last_checked": "2026-12-17"
+    "last_checked": "2026-12-21"
   },
   {
     "slug": "daggerfall-unity-vr-quest-3",
@@ -5532,8 +5532,8 @@
     ],
     "controls": "6dof",
     "status": "alpha",
-    "version": "v0.1.3",
-    "version_date": "2026-12-18",
+    "version": "v0.1.4",
+    "version_date": "2026-12-20",
     "download_url": "https://github.com/Joe975/dawn-of-war-4-vr/releases/latest",
     "source_url": "https://github.com/Joe975/dawn-of-war-4-vr",
     "license": "unknown",
@@ -5555,7 +5555,7 @@
     "reviews": [],
     "added_by": "bot",
     "discovered_via": "https://github.com/Joe975/dawn-of-war-4-vr",
-    "last_checked": "2026-12-19"
+    "last_checked": "2026-12-21"
   },
   {
     "slug": "dddavr",
@@ -6395,8 +6395,8 @@
     ],
     "controls": "6dof",
     "status": "alpha",
-    "version": "original-mods-v0.6.3",
-    "version_date": "2026-12-17",
+    "version": "original-mods-v0.6.6",
+    "version_date": "2026-12-20",
     "download_url": "https://github.com/Dimobox-official/Dimobox-HR-recompilated/releases/latest",
     "source_url": "https://github.com/Dimobox-official/Dimobox-HR-recompilated",
     "license": "unknown",
@@ -6416,7 +6416,7 @@
     "reviews": [],
     "added_by": "bot",
     "discovered_via": "https://github.com/Dimobox-official/Dimobox-HR-recompilated",
-    "last_checked": "2026-12-18"
+    "last_checked": "2026-12-21"
   },
   {
     "slug": "dino-crisis-vr",
@@ -6487,8 +6487,8 @@
     ],
     "controls": "mixed",
     "status": "alpha",
-    "version": "v1.7.1",
-    "version_date": "2026-12-18",
+    "version": "v1.8.0",
+    "version_date": "2026-12-20",
     "download_url": "https://github.com/ecke101/dirttown-vr-mod/releases/latest",
     "source_url": "https://github.com/ecke101/dirttown-vr-mod",
     "license": "MIT",
@@ -6510,7 +6510,7 @@
     "reviews": [],
     "added_by": "bot",
     "discovered_via": "https://github.com/ecke101/dirttown-vr-mod",
-    "last_checked": "2026-12-19"
+    "last_checked": "2026-12-21"
   },
   {
     "slug": "dirt-town-vr",
@@ -6532,8 +6532,8 @@
     ],
     "controls": "gamepad",
     "status": "beta",
-    "version": "v1.1.5",
-    "version_date": "2026-12-19",
+    "version": "v1.1.6",
+    "version_date": "2026-12-20",
     "download_url": "https://github.com/Laffer/DirtTownVR/releases/latest",
     "source_url": "https://github.com/Laffer/DirtTownVR",
     "license": "unknown",
@@ -6562,7 +6562,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/Laffer/DirtTownVR",
-    "last_checked": "2026-12-20"
+    "last_checked": "2026-12-21"
   },
   {
     "slug": "dirt2vr",
@@ -6634,8 +6634,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "beta",
-    "version": "v1782",
-    "version_date": "2026-12-18",
+    "version": "v1786",
+    "version_date": "2026-12-20",
     "download_url": "https://github.com/Hollownett/dishonored2-vr/releases/latest",
     "source_url": "https://github.com/Hollownett/dishonored2-vr",
     "license": "unknown",
@@ -6666,7 +6666,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/Hollownett/dishonored2-vr",
-    "last_checked": "2026-12-18"
+    "last_checked": "2026-12-21"
   },
   {
     "slug": "disney-dreamlight-valley-vr",
@@ -6824,8 +6824,8 @@
     ],
     "controls": "6dof",
     "status": "stable",
-    "version": "v1.0.1",
-    "version_date": "2026-12-10",
+    "version": "v1.0.2",
+    "version_date": "2026-12-20",
     "download_url": "https://github.com/tyoripoko/DoWVR/releases/latest",
     "source_url": "https://github.com/tyoripoko/DoWVR",
     "license": "unknown",
@@ -6846,7 +6846,7 @@
     "reviews": [],
     "added_by": "bot",
     "discovered_via": "https://github.com/tyoripoko/DoWVR",
-    "last_checked": "2026-12-11"
+    "last_checked": "2026-12-21"
   },
   {
     "slug": "dr-robotniks-ring-racers-vr",
@@ -7872,8 +7872,8 @@
     "platform": "pcvr",
     "controls": "mixed",
     "status": "alpha",
-    "version": "v0.1.0",
-    "version_date": "2026-12-17",
+    "version": "v0.1.1",
+    "version_date": "2026-12-20",
     "download_url": "https://github.com/adore11s/Fahrenheit-VR-Mod/releases/latest",
     "source_url": "https://github.com/adore11s/Fahrenheit-VR-Mod",
     "license": "MIT",
@@ -7894,7 +7894,7 @@
     "reviews": [],
     "added_by": "bot",
     "discovered_via": "https://github.com/adore11s/Fahrenheit-VR-Mod",
-    "last_checked": "2026-12-18"
+    "last_checked": "2026-12-21"
   },
   {
     "slug": "far-changing-tides-vr",
@@ -8183,6 +8183,53 @@
     "last_checked": "2026-12-20"
   },
   {
+    "slug": "fc5vr",
+    "name": "FC5VR",
+    "games": [
+      "Far Cry 5"
+    ],
+    "category": "mod",
+    "authors": [
+      {
+        "name": "NeonDev2",
+        "url": "https://github.com/NeonDev2"
+      }
+    ],
+    "platform": "pcvr",
+    "status": "alpha",
+    "version": "mod-0.1.0-dev.354",
+    "version_date": "2026-12-20",
+    "download_url": "https://github.com/NeonDev2/FC5VR-Releases/releases/latest",
+    "source_url": "https://github.com/NeonDev2/FC5VR-Releases",
+    "license": "unknown",
+    "required_files": "Far Cry 5 (PC)",
+    "known_bugs": [],
+    "notes": "README says not to download yet; work in progress, distributed through a launcher.",
+    "images": [
+      {
+        "game": "Far Cry 5",
+        "file": "images/fc5vr/far-cry-5.png",
+        "credit": "Far Cry 5 grid by VixiGamer (SteamGridDB)",
+        "source_url": "https://www.steamgriddb.com/grid/843431"
+      }
+    ],
+    "reviews": [
+      {
+        "title": "FAR CRY 5 VR is HERE Thanks to This NEW VR MOD // Quest 3 PCVR Gameplay",
+        "channel": "Beardo Benjo",
+        "url": "https://www.youtube.com/watch?v=VPN1wppEkB8"
+      },
+      {
+        "title": "Far Cry 5 VR (VVR) mod 1.0 release",
+        "channel": "Vrmodsup",
+        "url": "https://www.youtube.com/watch?v=A9M44PkZxKU"
+      }
+    ],
+    "added_by": "bot",
+    "discovered_via": "https://github.com/NeonDev2/FC5VR-Releases",
+    "last_checked": "2026-12-21"
+  },
+  {
     "slug": "fear2vr",
     "name": "FEAR2VR",
     "games": [
@@ -8282,8 +8329,8 @@
     ],
     "controls": "gamepad",
     "status": "alpha",
-    "version": "v0.1.0-alpha.2",
-    "version_date": "2026-12-12",
+    "version": "v0.2.0-alpha.1",
+    "version_date": "2026-12-21",
     "download_url": "https://github.com/mrpapa987/ffx-vr/releases/latest",
     "source_url": "https://github.com/mrpapa987/ffx-vr",
     "license": "MIT",
@@ -8301,7 +8348,7 @@
     "reviews": [],
     "added_by": "bot",
     "discovered_via": "https://github.com/mrpapa987/ffx-vr",
-    "last_checked": "2026-12-14"
+    "last_checked": "2026-12-21"
   },
   {
     "slug": "final-fantasy-xiii-trilogy-vr",
@@ -9487,8 +9534,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "alpha",
-    "version": "v0.70.0-beta",
-    "version_date": "2026-12-17",
+    "version": "v0.75.0-beta",
+    "version_date": "2026-12-21",
     "download_url": "https://github.com/Firejumper93/GhostReconWildlandsVR/releases/latest",
     "source_url": "https://github.com/Firejumper93/GhostReconWildlandsVR",
     "license": "unknown",
@@ -9520,7 +9567,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/Firejumper93/GhostReconWildlandsVR",
-    "last_checked": "2026-12-18"
+    "last_checked": "2026-12-21"
   },
   {
     "slug": "gloomhavenvr",
@@ -10044,8 +10091,8 @@
     ],
     "controls": "6dof",
     "status": "beta",
-    "version": "v1.2.0",
-    "version_date": "2026-12-16",
+    "version": "v1.3.0",
+    "version_date": "2026-12-20",
     "download_url": "https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc/releases/latest",
     "source_url": "https://github.com/dubrovskiy-yevhen-stakelogic/gt-2-pc",
     "homepage": "https://discord.gg/G5DdNQ9fD",
@@ -10075,7 +10122,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://questports.vercel.app/ports/gran-turismo-2-vr",
-    "last_checked": "2026-12-17"
+    "last_checked": "2026-12-21"
   },
   {
     "slug": "granblue-fantasy-relink-vr",
@@ -12135,8 +12182,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "stable",
-    "version": "v1.0.0",
-    "version_date": "2026-12-17",
+    "version": "v2.0.0",
+    "version_date": "2026-12-20",
     "download_url": "https://github.com/zuagamer-hash/hotd-scarlet-dawn-vr/releases/latest",
     "source_url": "https://github.com/zuagamer-hash/hotd-scarlet-dawn-vr",
     "license": "unknown",
@@ -12154,7 +12201,7 @@
     "reviews": [],
     "added_by": "bot",
     "discovered_via": "https://github.com/zuagamer-hash/hotd-scarlet-dawn-vr",
-    "last_checked": "2026-12-18"
+    "last_checked": "2026-12-21"
   },
   {
     "slug": "hotd4-vr-rionrage",
@@ -12407,8 +12454,8 @@
     ],
     "controls": "6dof",
     "status": "alpha",
-    "version": "v0.1.3-alpha",
-    "version_date": "2026-12-17",
+    "version": "v0.2",
+    "version_date": "2026-12-20",
     "download_url": "https://github.com/Homflattovr/HSFVR/releases/latest",
     "source_url": "https://github.com/Homflattovr/HSFVR",
     "license": "MIT",
@@ -12439,7 +12486,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/Homflattovr/HSFVR",
-    "last_checked": "2026-12-18"
+    "last_checked": "2026-12-21"
   },
   {
     "slug": "hytale-vr-injector",
@@ -12546,8 +12593,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "stable",
-    "version": "v1.0.1",
-    "version_date": "2026-11-11",
+    "version": "v1.0.2",
+    "version_date": "2026-12-21",
     "download_url": "https://github.com/D-Rey86/IKnowAGuyVR/releases/latest",
     "source_url": "https://github.com/D-Rey86/IKnowAGuyVR",
     "license": "MIT",
@@ -12565,7 +12612,7 @@
     "reviews": [],
     "added_by": "bot",
     "discovered_via": "https://github.com/D-Rey86/IKnowAGuyVR",
-    "last_checked": "2026-11-11"
+    "last_checked": "2026-12-21"
   },
   {
     "slug": "idols-of-ash-vr",
@@ -14525,7 +14572,7 @@
     "platform": "pcvr",
     "controls": "mixed",
     "status": "alpha",
-    "version": "0.1.15",
+    "version": "LostinRandomVR",
     "version_date": "2026-12-20",
     "download_url": "https://github.com/King-EJ/Lost-in-Random-VR/releases/latest",
     "source_url": "https://github.com/King-EJ/Lost-in-Random-VR",
@@ -14550,7 +14597,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/King-EJ/Lost-in-Random-VR",
-    "last_checked": "2026-12-20"
+    "last_checked": "2026-12-21"
   },
   {
     "slug": "lost-planet-3-vr",
@@ -14571,8 +14618,8 @@
     ],
     "controls": "6dof",
     "status": "beta",
-    "version": "v0.9.6",
-    "version_date": "2026-12-19",
+    "version": "v0.9.6.1",
+    "version_date": "2026-12-20",
     "download_url": "https://github.com/BenjaminDotzauert/lost-planet-3-vr/releases/latest",
     "source_url": "https://github.com/BenjaminDotzauert/lost-planet-3-vr",
     "homepage": "https://benjamindotzauert.github.io/lost-planet-3-vr/",
@@ -14599,7 +14646,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/BenjaminDotzauert/lost-planet-3-vr",
-    "last_checked": "2026-12-20"
+    "last_checked": "2026-12-21"
   },
   {
     "slug": "lous-lagoon-vr",
@@ -15096,6 +15143,54 @@
     "added_by": "bot",
     "discovered_via": "https://questports.vercel.app/ports/max-payne-vr",
     "last_checked": "2026-10-28"
+  },
+  {
+    "slug": "mechanicus-vr",
+    "name": "Mechanicus VR",
+    "games": [
+      "Warhammer 40,000: Mechanicus"
+    ],
+    "category": "mod",
+    "authors": [
+      {
+        "name": "Joe975",
+        "url": "https://github.com/Joe975"
+      }
+    ],
+    "platform": "pcvr",
+    "controls": "mixed",
+    "status": "alpha",
+    "version": "v0.0.2",
+    "version_date": "2026-12-20",
+    "download_url": "https://github.com/Joe975/mechanicus-vr/releases/latest",
+    "source_url": "https://github.com/Joe975/mechanicus-vr",
+    "license": "MIT",
+    "required_files": "Warhammer 40,000: Mechanicus on Steam (build 14431362)",
+    "known_bugs": [
+      "Busy battles can run well below headset refresh rate",
+      "Long battles can use increasing memory",
+      "Quest support, other GPUs and other runtimes unverified",
+      "Installer is unsigned and may be flagged by SmartScreen or antivirus"
+    ],
+    "notes": "Seated tabletop VR with laser-pointer controllers for SteamVR/OpenXR; installer makes a separate VR copy using BepInEx.",
+    "images": [
+      {
+        "game": "Warhammer 40,000: Mechanicus",
+        "file": "images/mechanicus-vr/warhammer-40-000-mechanicus.png",
+        "credit": "Warhammer 40,000: Mechanicus grid by swagmaster9000 (SteamGridDB)",
+        "source_url": "https://www.steamgriddb.com/grid/657638"
+      }
+    ],
+    "reviews": [
+      {
+        "title": "Warhammer 40k Mechanicus + VRChat",
+        "channel": "VoxDraco",
+        "url": "https://www.youtube.com/watch?v=jKpeQZGsEF8"
+      }
+    ],
+    "added_by": "bot",
+    "discovered_via": "https://github.com/Joe975/mechanicus-vr",
+    "last_checked": "2026-12-21"
   },
   {
     "slug": "megaman64recompiledvr",
@@ -17968,8 +18063,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "beta",
-    "version": "v0.9.9",
-    "version_date": "2026-12-20",
+    "version": "v0.9.10",
+    "version_date": "2026-12-21",
     "download_url": "https://github.com/Technoidvr/cod-mw2-remastered-vr-mod-optimisation/releases/latest",
     "source_url": "https://github.com/Technoidvr/cod-mw2-remastered-vr-mod-optimisation",
     "license": "GPL-3.0",
@@ -17998,7 +18093,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/Technoidvr/cod-mw2-remastered-vr-mod-optimisation",
-    "last_checked": "2026-12-20"
+    "last_checked": "2026-12-21"
   },
   {
     "slug": "overlord",
@@ -19633,8 +19728,8 @@
     ],
     "controls": "6dof",
     "status": "stable",
-    "version": "v1.2.0-beta12",
-    "version_date": "2026-12-20",
+    "version": "v1.2.0-beta14",
+    "version_date": "2026-12-21",
     "download_url": "https://github.com/vittorioromeo/quakevr/releases/latest",
     "source_url": "https://github.com/vittorioromeo/quakevr",
     "license": "GPL-2.0",
@@ -19663,7 +19758,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/vittorioromeo/quakevr",
-    "last_checked": "2026-12-20"
+    "last_checked": "2026-12-21"
   },
   {
     "slug": "quake2quest",
@@ -22993,8 +23088,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "alpha",
-    "version": "r543-launcher-1.2.31",
-    "version_date": "2026-12-15",
+    "version": "r555-launcher-1.2.36",
+    "version_date": "2026-12-20",
     "download_url": "https://github.com/Monsterdeadwood/SiegeVR/releases/latest",
     "source_url": "https://github.com/Monsterdeadwood/SiegeVR",
     "license": "unknown",
@@ -23023,7 +23118,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/Monsterdeadwood/SiegeVR",
-    "last_checked": "2026-12-16"
+    "last_checked": "2026-12-21"
   },
   {
     "slug": "signalis-vr",
@@ -23937,6 +24032,57 @@
     "last_checked": "2026-10-09"
   },
   {
+    "slug": "sotc-vr",
+    "name": "sotc-vr",
+    "games": [
+      "Shadow of the Colossus"
+    ],
+    "category": "mod",
+    "authors": [
+      {
+        "name": "Vocyn",
+        "url": "https://github.com/Vocyn"
+      }
+    ],
+    "platform": "pcvr",
+    "headsets": [
+      "Quest 3"
+    ],
+    "controls": "6dof",
+    "status": "alpha",
+    "version": "v0.1.3-alpha",
+    "version_date": "2026-12-21",
+    "download_url": "https://github.com/Vocyn/sotc-vr/releases/latest",
+    "source_url": "https://github.com/Vocyn/sotc-vr",
+    "license": "GPL-3.0",
+    "required_files": "Own Shadow of the Colossus PS2 USA disc (SCUS-97472) image and the ShadowOfTheColossusPC port version 1.2.38 exactly",
+    "known_bugs": [],
+    "notes": "Source-only mod; install.cmd builds the VR game from the user's own disc via the port. Tested by one person on Quest 3 via Virtual Desktop.",
+    "images": [
+      {
+        "game": "Shadow of the Colossus",
+        "file": "images/sotc-vr/shadow-of-the-colossus.png",
+        "credit": "Shadow of the Colossus grid by LetPassionGuideMe (SteamGridDB)",
+        "source_url": "https://www.steamgriddb.com/grid/559689"
+      }
+    ],
+    "reviews": [
+      {
+        "title": "Shadow of the Colossus but in VR... | Quest 2",
+        "channel": "Obscure Nerd",
+        "url": "https://www.youtube.com/watch?v=_nonHyxyZw4"
+      },
+      {
+        "title": "Shadow of the Colossus VR Performance / New Playstation 3 Emulation VR mod / Quest 3 + RTX 4080 S",
+        "channel": "NotAGameAddict",
+        "url": "https://www.youtube.com/watch?v=yQ_hp4t9iM8"
+      }
+    ],
+    "added_by": "bot",
+    "discovered_via": "https://github.com/Vocyn/sotc-vr",
+    "last_checked": "2026-12-21"
+  },
+  {
     "slug": "sourcevr",
     "name": "SourceVR",
     "games": [
@@ -24126,8 +24272,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "alpha",
-    "version": "v1.0.3",
-    "version_date": "2026-12-16",
+    "version": "v1.0.4",
+    "version_date": "2026-12-20",
     "download_url": "https://github.com/Joe975/space-marine-2-vr/releases/latest",
     "source_url": "https://github.com/Joe975/space-marine-2-vr",
     "license": "unknown",
@@ -24163,7 +24309,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/Joe975/space-marine-2-vr",
-    "last_checked": "2026-12-17"
+    "last_checked": "2026-12-21"
   },
   {
     "slug": "specopsthelinevr",
@@ -24372,8 +24518,8 @@
     ],
     "controls": "6dof",
     "status": "stable",
-    "version": "v1.0.2",
-    "version_date": "2026-12-19",
+    "version": "v1.0.3",
+    "version_date": "2026-12-20",
     "download_url": "https://github.com/mapi11/Standard-Procedures-VR/releases/latest",
     "source_url": "https://github.com/mapi11/Standard-Procedures-VR",
     "license": "MIT",
@@ -24402,7 +24548,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/mapi11/Standard-Procedures-VR",
-    "last_checked": "2026-12-20"
+    "last_checked": "2026-12-21"
   },
   {
     "slug": "stanley-vr",
@@ -24784,6 +24930,54 @@
     "added_by": "bot",
     "discovered_via": "https://questports.vercel.app/ports/starship-vr",
     "last_checked": "2026-12-10"
+  },
+  {
+    "slug": "stranglehold-vr",
+    "name": "Stranglehold VR",
+    "games": [
+      "Stranglehold"
+    ],
+    "category": "mod",
+    "authors": [
+      {
+        "name": "MrSurviv0r",
+        "url": "https://github.com/MrSurviv0r"
+      }
+    ],
+    "platform": "pcvr",
+    "controls": "6dof",
+    "status": "beta",
+    "version": "0.8.51",
+    "version_date": "2026-12-20",
+    "download_url": "https://github.com/MrSurviv0r/Stranglehold-VR/releases/latest",
+    "source_url": "https://github.com/MrSurviv0r/Stranglehold-VR",
+    "license": "unknown",
+    "required_files": "Original copy of Stranglehold (PC)",
+    "known_bugs": [],
+    "notes": "Provides 6DOF motion controls, decoupled hands, holsters, melee and an optional AI texture upscaler.",
+    "images": [
+      {
+        "game": "Stranglehold",
+        "file": "images/stranglehold-vr/stranglehold.jpg",
+        "credit": "Stranglehold (video game) (Wikipedia)",
+        "source_url": "https://en.wikipedia.org/wiki/Stranglehold_(video_game)"
+      }
+    ],
+    "reviews": [
+      {
+        "title": "Stranglehold VR Mod RELEASED! Features, Settings & Gameplay",
+        "channel": "MrSurviv0r",
+        "url": "https://www.youtube.com/watch?v=5UYoUQpL8Lg"
+      },
+      {
+        "title": "Stranglehold 3D video 1 SBS VR Box google cardboard",
+        "channel": "3D VR TV PC Games Videos",
+        "url": "https://www.youtube.com/watch?v=LpFUFryxsKs"
+      }
+    ],
+    "added_by": "bot",
+    "discovered_via": "https://github.com/MrSurviv0r/Stranglehold-VR",
+    "last_checked": "2026-12-21"
   },
   {
     "slug": "stunt-race-fx-pc",
@@ -25555,6 +25749,46 @@
     "last_checked": "2026-10-30"
   },
   {
+    "slug": "tfoc-vr",
+    "name": "TFOC-VR",
+    "games": [
+      "Transformers: Fall of Cybertron"
+    ],
+    "category": "mod",
+    "authors": [
+      {
+        "name": "liper76",
+        "url": "https://github.com/liper76"
+      }
+    ],
+    "platform": "pcvr",
+    "headsets": [
+      "Quest 3"
+    ],
+    "controls": "6dof",
+    "status": "beta",
+    "version": "v0.4.1",
+    "version_date": "2026-12-21",
+    "download_url": "https://github.com/liper76/TFOC-VR/releases/latest",
+    "source_url": "https://github.com/liper76/TFOC-VR",
+    "license": "unknown",
+    "required_files": "Steam copy of Transformers: Fall of Cybertron (Binaries\\TFOC.exe) and an OpenXR runtime (SteamVR, Virtual Desktop, Meta Quest Link, etc.)",
+    "known_bugs": [],
+    "notes": "Includes crossplay multiplayer with flatscreen PC players, Boss Mode 1v4, voice chat and remote VR IK; the full campaign was played on Quest 3 via Virtual Desktop/OpenXR.",
+    "images": [
+      {
+        "game": "Transformers: Fall of Cybertron",
+        "file": "images/tfoc-vr/transformers-fall-of-cybertron.png",
+        "credit": "Transformers: Fall of Cybertron grid by CappDog (SteamGridDB)",
+        "source_url": "https://www.steamgriddb.com/grid/393715"
+      }
+    ],
+    "reviews": [],
+    "added_by": "bot",
+    "discovered_via": "https://github.com/liper76/TFOC-VR",
+    "last_checked": "2026-12-21"
+  },
+  {
     "slug": "the-coin-game-vr-motion-controls",
     "name": "The Coin Game VR Motion Controls",
     "games": [
@@ -25661,8 +25895,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "beta",
-    "version": "installer-1.1.14-bl3-20261218b",
-    "version_date": "2026-12-18",
+    "version": "installer-1.1.15",
+    "version_date": "2026-12-20",
     "download_url": "https://github.com/trilex07/TrilexModInstaller/releases/latest",
     "source_url": "https://github.com/trilex07/TrilexModInstaller",
     "license": "unknown",
@@ -25691,7 +25925,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://discord.gg/flat2vr",
-    "last_checked": "2026-12-19"
+    "last_checked": "2026-12-21"
   },
   {
     "slug": "the-evil-within-2-vr",
@@ -26055,8 +26289,8 @@
     "platform": "pcvr",
     "controls": "6dof",
     "status": "alpha",
-    "version": "v0.4.1",
-    "version_date": "2026-12-10",
+    "version": "v1.0.0",
+    "version_date": "2026-12-20",
     "download_url": "https://github.com/GetTheNya/ThePlanetVRafter/releases/latest",
     "source_url": "https://github.com/GetTheNya/ThePlanetVRafter",
     "license": "MIT",
@@ -26074,7 +26308,7 @@
     "reviews": [],
     "added_by": "bot",
     "discovered_via": "https://github.com/GetTheNya/ThePlanetVRafter",
-    "last_checked": "2026-12-11"
+    "last_checked": "2026-12-21"
   },
   {
     "slug": "the-precinct-vr",
@@ -26123,6 +26357,48 @@
     "added_by": "bot",
     "discovered_via": "https://github.com/King-EJ/The-Precinct-VR",
     "last_checked": "2026-10-19"
+  },
+  {
+    "slug": "the-touryst-vr-mod",
+    "name": "The Touryst VR Mod",
+    "games": [
+      "The Touryst"
+    ],
+    "category": "mod",
+    "authors": [
+      {
+        "name": "Svveepa",
+        "url": "https://github.com/Svveepa"
+      }
+    ],
+    "platform": "pcvr",
+    "headsets": [
+      "Quest 3"
+    ],
+    "controls": "6dof",
+    "status": "stable",
+    "version": "v1.0",
+    "version_date": "2026-12-21",
+    "download_url": "https://github.com/Svveepa/The-Touryst-VR-Mod/releases/latest",
+    "source_url": "https://github.com/Svveepa/The-Touryst-VR-Mod",
+    "license": "unknown",
+    "required_files": "The Touryst for Windows (tested with the Steam version)",
+    "known_bugs": [
+      "In first person, the control panel of the lift in the mine occasionally does not respond; switch to Diorama to use it."
+    ],
+    "notes": "Offers a tabletop diorama view or first person, with OpenXR motion controls or gamepad support.",
+    "images": [
+      {
+        "game": "The Touryst",
+        "file": "images/the-touryst-vr-mod/the-touryst.png",
+        "credit": "The Touryst grid by Rick Deckard (SteamGridDB)",
+        "source_url": "https://www.steamgriddb.com/grid/519588"
+      }
+    ],
+    "reviews": [],
+    "added_by": "bot",
+    "discovered_via": "https://github.com/Svveepa/The-Touryst-VR-Mod",
+    "last_checked": "2026-12-21"
   },
   {
     "slug": "the-witcher-3-vr",
@@ -26191,8 +26467,8 @@
     "platform": "pcvr",
     "controls": "gamepad",
     "status": "alpha",
-    "version": "v0.0.91",
-    "version_date": "2026-11-29",
+    "version": "v0.0.92",
+    "version_date": "2026-12-20",
     "download_url": "https://github.com/Hoshi82/TheCoinGameVR/releases/latest",
     "source_url": "https://github.com/Hoshi82/TheCoinGameVR",
     "license": "MIT",
@@ -26218,7 +26494,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/Hoshi82/TheCoinGameVR",
-    "last_checked": "2026-11-30"
+    "last_checked": "2026-12-21"
   },
   {
     "slug": "thewill-fallout-3-vr",
@@ -27185,8 +27461,8 @@
     ],
     "controls": "mixed",
     "status": "beta",
-    "version": "v0.2.1-beta",
-    "version_date": "2026-12-20",
+    "version": "v0.2.4-beta",
+    "version_date": "2026-12-21",
     "download_url": "https://github.com/CorrieDivitt/Ultimate-Sky-Odyssey-recomp/releases/latest",
     "source_url": "https://github.com/CorrieDivitt/Ultimate-Sky-Odyssey-recomp",
     "license": "MIT",
@@ -27215,7 +27491,7 @@
     ],
     "added_by": "bot",
     "discovered_via": "https://github.com/CorrieDivitt/Ultimate-Sky-Odyssey-recomp",
-    "last_checked": "2026-12-20"
+    "last_checked": "2026-12-21"
   },
   {
     "slug": "umavr",
@@ -29833,6 +30109,50 @@
     "added_by": "bot",
     "discovered_via": "https://github.com/King-EJ/Zero-To-South-VR",
     "last_checked": "2026-12-11"
+  },
+  {
+    "slug": "ziggurat-2-vr",
+    "name": "Ziggurat 2 VR",
+    "games": [
+      "Ziggurat 2"
+    ],
+    "category": "mod",
+    "authors": [
+      {
+        "name": "WyldBitLabs",
+        "url": "https://github.com/WyldBitLabs"
+      }
+    ],
+    "platform": "pcvr",
+    "headsets": [
+      "Quest 3"
+    ],
+    "controls": "6dof",
+    "status": "alpha",
+    "version": "v0.1.12",
+    "version_date": "2026-12-20",
+    "download_url": "https://github.com/WyldBitLabs/Ziggurat-2-VR/releases/latest",
+    "source_url": "https://github.com/WyldBitLabs/Ziggurat-2-VR",
+    "license": "unknown",
+    "required_files": "Ziggurat 2 on Steam (build 21683138)",
+    "known_bugs": [
+      "Sleeve alignment can vary between weapons",
+      "VR settings panel is in German",
+      "Only tested with Quest 3 and Virtual Desktop XR; other setups untested"
+    ],
+    "notes": "Test build using BepInEx; right-handed layout only; menus and intro display on a virtual screen.",
+    "images": [
+      {
+        "game": "Ziggurat 2",
+        "file": "images/ziggurat-2-vr/ziggurat-2.jpg",
+        "credit": "Ziggurat 2 grid by GnomeSlice (SteamGridDB)",
+        "source_url": "https://www.steamgriddb.com/grid/282212"
+      }
+    ],
+    "reviews": [],
+    "added_by": "bot",
+    "discovered_via": "https://github.com/WyldBitLabs/Ziggurat-2-VR",
+    "last_checked": "2026-12-21"
   },
   {
     "slug": "zorro-the-chronicles-vr",
