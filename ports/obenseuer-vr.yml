@@ -1,0 +1,30 @@
+name: Obenseuer VR
+games:
+  - Obenseuer
+category: mod
+authors:
+  - name: King-EJ
+    url: https://github.com/King-EJ
+platform: pcvr
+controls: mixed
+status: alpha
+version: "ObenseuerVR"
+version_date: "2026-12-22"
+download_url: https://github.com/King-EJ/Obenseuer-VR/releases/latest
+source_url: https://github.com/King-EJ/Obenseuer-VR
+license: unknown
+required_files: Obenseuer (PC, Unity)
+known_bugs: []
+notes: BepInEx 5 mod using Astien's OpenXR bridge; only tested with Virtual Desktop XR.
+images:
+  - game: Obenseuer
+    file: images/obenseuer-vr/obenseuer.jpg
+    credit: Obenseuer store art
+    source_url: https://store.steampowered.com/app/951240/
+reviews:
+  - title: Obenseuer VR
+    channel: KingVR_PC
+    url: https://www.youtube.com/watch?v=6fJakBVOsoI
+added_by: bot
+discovered_via: https://github.com/King-EJ/Obenseuer-VR
+last_checked: "2026-12-22"

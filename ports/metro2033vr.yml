@@ -1,0 +1,34 @@
+name: Metro2033VR
+games:
+  - Metro 2033 (2010)
+category: mod
+authors:
+  - name: Monsterdeadwood
+    url: https://github.com/Monsterdeadwood
+platform: pcvr
+controls: 6dof
+status: alpha
+version: "metro2033-vr-campaign-r9"
+version_date: "2026-12-22"
+download_url: https://github.com/Monsterdeadwood/Metro2033VR/releases/latest
+source_url: https://github.com/Monsterdeadwood/Metro2033VR
+license: unknown
+required_files: Original Metro 2033 (2010) PC installation
+known_bugs:
+  - Full-campaign and physical-headset testing are pending
+notes: Experimental OpenXR mod with tracked interaction, weapon holsters, telekinesis and PhysX experiments.
+images:
+  - game: Metro 2033 (2010)
+    file: images/metro2033vr/metro-2033.png
+    credit: Metro 2033 grid by Klumb3r (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/3054
+reviews:
+  - title: Metro 2033 Was MADE for VR!
+    channel: Beardo Benjo
+    url: https://www.youtube.com/watch?v=vI_ocEQ-hKI
+  - title: And Now Even Metro 2033 Redux Has Recieved The VR Treatment...Initial Impressions Anyone?
+    channel: TheReclusiveGamer
+    url: https://www.youtube.com/watch?v=99FBkiSXXm8
+added_by: bot
+discovered_via: https://github.com/Monsterdeadwood/Metro2033VR
+last_checked: "2026-12-22"

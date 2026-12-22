@@ -1,0 +1,34 @@
+name: "Crysis 2: VRevamp"
+games:
+  - Crysis 2
+category: mod
+authors:
+  - name: Monsterdeadwood
+    url: https://github.com/Monsterdeadwood
+platform: pcvr
+controls: 6dof
+status: alpha
+version: "c2vr-x64-preview-20261222"
+version_date: "2026-12-22"
+download_url: https://github.com/Monsterdeadwood/C2VR/releases/latest
+source_url: https://github.com/Monsterdeadwood/C2VR
+license: unknown
+required_files: Original Crysis 2 installed on PC (Crysis 2 Classic for the x64 preview)
+known_bugs:
+  - Store-specific and physical-headset checks are still ongoing
+notes: Offers an x64 preview build and a Classic DX11 R42 build; run RUN.bat with an OpenXR PC headset.
+images:
+  - game: Crysis 2
+    file: images/crysis-2-vrevamp/crysis-2.png
+    credit: Crysis 2 grid by Jesus (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/25842
+reviews:
+  - title: Crysis 2 - Maximum Edition VR Performance / New VR Mod with 6DOF Motion Controls / PCVR
+    channel: NotAGameAddict
+    url: https://www.youtube.com/watch?v=qolUcmw0tnI
+  - title: Crysis 2 - Maximum Edition VR Performance / New VR Mod with 6DOF Motion Controls / PCVR
+    channel: NotAGameAddict
+    url: https://www.youtube.com/watch?v=xDnO2x-q_gc
+added_by: bot
+discovered_via: https://github.com/Monsterdeadwood/C2VR
+last_checked: "2026-12-22"

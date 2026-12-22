@@ -1,0 +1,34 @@
+name: "Battlefield 3: VRevamp"
+games:
+  - Battlefield 3
+category: mod
+authors:
+  - name: Monsterdeadwood
+    url: https://github.com/Monsterdeadwood
+platform: pcvr
+controls: 6dof
+status: beta
+version: "bf3-vr-campaign-and-vu-r17"
+version_date: "2026-12-22"
+download_url: https://github.com/Monsterdeadwood/Battlefield-3-VRevamp/releases/latest
+source_url: https://github.com/Monsterdeadwood/Battlefield-3-VRevamp
+license: unknown
+required_files: Original Battlefield 3 on PC (1.6.0.0 via EA App for the campaign; Steam Premium build 27127625 with Venice Unleashed 21097 for PvP)
+known_bugs:
+  - Magnified scopes can still show parts of the weapon inside the lens.
+notes: Includes a single-player campaign OpenXR build and a Venice Unleashed PvP build with automatic ADS.
+images:
+  - game: Battlefield 3
+    file: images/battlefield-3-vrevamp/battlefield-3.png
+    credit: Battlefield 3 grid by KyleJCrb (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/77931
+reviews:
+  - title: Battlefield 3 VR Performance / New VR Mod with 6DOF Motion Controls / Quest 3 + RTX 4080 Super
+    channel: NotAGameAddict
+    url: https://www.youtube.com/watch?v=S7sCeje6nWI
+  - title: "Battlefield: Bad Company 2 VR Performance / New VR Mod with 6DOF Motion Controls / Quest 3 - PCVR"
+    channel: NotAGameAddict
+    url: https://www.youtube.com/watch?v=EvzOZ35dSdA
+added_by: bot
+discovered_via: https://github.com/Monsterdeadwood/Battlefield-3-VRevamp
+last_checked: "2026-12-22"

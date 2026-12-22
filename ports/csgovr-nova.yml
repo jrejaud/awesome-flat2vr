@@ -8,8 +8,8 @@ authors:
 platform: pcvr
 controls: 6dof
 status: beta
-version: "csgo-launcher-1.2.33"
-version_date: "2026-12-16"
+version: "csgo-vr-r71"
+version_date: "2026-12-22"
 download_url: https://github.com/Monsterdeadwood/CSGOVR/releases/latest
 source_url: https://github.com/Monsterdeadwood/CSGOVR
 license: unknown
@@ -24,4 +24,4 @@ images:
 reviews: []
 added_by: bot
 discovered_via: https://github.com/Monsterdeadwood/CSGOVR
-last_checked: "2026-12-17"
+last_checked: "2026-12-22"

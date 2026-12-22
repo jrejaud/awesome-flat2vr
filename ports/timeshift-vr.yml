@@ -1,0 +1,31 @@
+name: TimeShift VR
+games:
+  - TimeShift
+category: mod
+authors:
+  - name: Monsterdeadwood
+    url: https://github.com/Monsterdeadwood
+platform: pcvr
+controls: 6dof
+status: beta
+version: "timeshift-vr-r136"
+version_date: "2026-12-22"
+download_url: https://github.com/Monsterdeadwood/TimeShiftVR/releases/latest
+source_url: https://github.com/Monsterdeadwood/TimeShiftVR
+license: unknown
+required_files: Original TimeShift installed on PC (extract the mod folder beside the bin folder)
+known_bugs:
+  - Physical Steam Frame testing is pending; bindings were only checked in XR Sim
+notes: OpenXR mod with tracked weapons, two-handed aiming and controller-driven time powers; launched via RUN.bat.
+images:
+  - game: TimeShift
+    file: images/timeshift-vr/timeshift.jpg
+    credit: TimeShift grid by S1RBRAD3TH (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/296730
+reviews:
+  - title: TimeShift VR Performance / New VR Mod with 6DOF Motion Controls / Meta Quest 3 + RTX 4080 Super
+    channel: NotAGameAddict
+    url: https://www.youtube.com/watch?v=vT69Ak-W-xA
+added_by: bot
+discovered_via: https://github.com/Monsterdeadwood/TimeShiftVR
+last_checked: "2026-12-22"

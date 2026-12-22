@@ -1,0 +1,36 @@
+name: AloneInTheDark2008VR
+games:
+  - Alone in the Dark (2008)
+category: mod
+authors:
+  - name: Monsterdeadwood
+    url: https://github.com/Monsterdeadwood
+platform: pcvr
+headsets:
+  - Quest 3
+controls: 6dof
+status: alpha
+version: "aitd2008-vr-r24-meta-preview"
+version_date: "2026-12-22"
+download_url: https://github.com/Monsterdeadwood/AloneInTheDark2008VR/releases/latest
+source_url: https://github.com/Monsterdeadwood/AloneInTheDark2008VR
+license: unknown
+required_files: Supported GOG release of Alone in the Dark (2008), run once to create a save
+known_bugs:
+  - Preview sessions are limited to five minutes
+notes: Experimental PC VR mod with tracked items, wall contact and chair carry, used via Quest Link or Air Link.
+images:
+  - game: Alone in the Dark (2008)
+    file: images/aloneinthedark2008vr/alone-in-the-dark.png
+    credit: Alone in the Dark grid by tyler2448 (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/462560
+reviews:
+  - title: Alone in the Dark UEVR 1st Person VR with Motion Controls
+    channel: VRified Games
+    url: https://www.youtube.com/watch?v=ql_EZLMb_fc
+  - title: Alone in The Dark VR
+    channel: VRified Games
+    url: https://www.youtube.com/watch?v=ofbht90XNWI
+added_by: bot
+discovered_via: https://github.com/Monsterdeadwood/AloneInTheDark2008VR
+last_checked: "2026-12-22"

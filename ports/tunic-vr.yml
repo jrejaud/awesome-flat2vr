@@ -1,0 +1,30 @@
+name: TUNIC VR
+games:
+  - TUNIC
+category: mod
+authors:
+  - name: King-EJ
+    url: https://github.com/King-EJ
+platform: pcvr
+controls: mixed
+status: alpha
+version: "0.1.6"
+version_date: "2026-12-22"
+download_url: https://github.com/King-EJ/TUNIC-VR/releases/latest
+source_url: https://github.com/King-EJ/TUNIC-VR
+license: unknown
+required_files: TUNIC (PC)
+known_bugs: []
+notes: BepInEx 6 IL2CPP mod using Astien's OpenXR bridge; only tested with Virtual Desktop XR.
+images:
+  - game: TUNIC
+    file: images/tunic-vr/tunic.png
+    credit: Tunic grid by ManedCalico (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/286444
+reviews:
+  - title: TUNIC VR
+    channel: KingVR_PC
+    url: https://www.youtube.com/watch?v=sD3gnPqbVwk
+added_by: bot
+discovered_via: https://github.com/King-EJ/TUNIC-VR
+last_checked: "2026-12-22"
