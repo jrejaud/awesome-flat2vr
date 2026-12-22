@@ -7,7 +7,7 @@ authors:
     url: https://github.com/GetTheNya
 platform: pcvr
 controls: 6dof
-status: alpha
+status: stable
 version: "v1.0.0"
 version_date: "2026-12-20"
 download_url: https://github.com/GetTheNya/ThePlanetVRafter/releases/latest
@@ -21,7 +21,10 @@ images:
     file: images/the-planet-vrafter/the-planet-crafter.png
     credit: The Planet Crafter grid by Lone3cho (SteamGridDB)
     source_url: https://www.steamgriddb.com/grid/730531
-reviews: []
+reviews:
+  - title: "The Planet VRafter — Full 6DOF VR Mod for The Planet Crafter"
+    channel: GetTheNya
+    url: https://www.youtube.com/watch?v=nhfi-zwFjk0
 added_by: bot
 discovered_via: https://github.com/GetTheNya/ThePlanetVRafter
 last_checked: "2026-12-21"
