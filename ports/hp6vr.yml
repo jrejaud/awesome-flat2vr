@@ -1,0 +1,27 @@
+name: HP6VR
+games:
+  - Harry Potter and the Half-Blood Prince
+category: mod
+authors:
+  - name: tosawi16
+    url: https://github.com/tosawi16
+platform: pcvr
+controls: 6dof
+status: alpha
+version: "v0.1"
+version_date: "2026-12-23"
+download_url: https://github.com/tosawi16/HP6-VR/releases/latest
+source_url: https://github.com/tosawi16/HP6-VR
+license: unknown
+required_files: Harry Potter and the Half-Blood Prince (PC, 2009) installed, with the exact supported hp6.exe (5,054,644 bytes)
+known_bugs: []
+notes: Experimental SteamVR mod with first-person stereo view, wand spellcasting and hand-based potions; works only with one specific hp6.exe.
+images:
+  - game: Harry Potter and the Half-Blood Prince
+    file: images/hp6vr/harry-potter-and-the-half-blood-prince.png
+    credit: Harry Potter and the Half-Blood Prince grid by Kynd (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/226941
+reviews: []
+added_by: bot
+discovered_via: https://github.com/tosawi16/HP6-VR
+last_checked: "2026-12-23"

@@ -1,0 +1,34 @@
+name: AC2-VR-MOD
+games:
+  - Assassin's Creed II
+category: mod
+authors:
+  - name: H_ngamers
+    url: https://github.com/hngamers
+platform: pcvr
+headsets:
+  - Quest 3
+controls: 6dof
+status: beta
+version: "v3.1"
+version_date: "2026-12-23"
+download_url: https://github.com/hngamers/AC2-VR-MOD/releases/latest
+source_url: https://github.com/hngamers/AC2-VR-MOD
+homepage: https://hngamers.github.io/AC2-VR-MOD/
+license: unknown
+required_files: Assassin's Creed II (PC, Direct3D 9) installed
+known_bugs:
+  - Young Ezio hair fix in first person still needs a headset check
+notes: Native stereo OpenXR PC VR mod with tracked hands, hidden pistol and fist mechanics.
+images:
+  - game: Assassin's Creed II
+    file: images/ac2-vr-mod/assassin-s-creed-ii.png
+    credit: Assassin's Creed II grid by Orion1189 (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/794970
+reviews:
+  - title: Playing Assassin's Creed 2 in Virtual Reality!
+    channel: unTamed
+    url: https://www.youtube.com/watch?v=__2Pw-f4cs0
+added_by: bot
+discovered_via: https://github.com/hngamers/AC2-VR-MOD
+last_checked: "2026-12-23"

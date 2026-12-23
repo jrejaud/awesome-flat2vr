@@ -8,8 +8,8 @@ authors:
 platform: pcvr
 controls: 6dof
 status: alpha
-version: "v0.4.0"
-version_date: "2026-12-15"
+version: "v0.4.1"
+version_date: "2026-12-23"
 download_url: https://github.com/NathanKneT/CloudpunkVRevival/releases/latest
 source_url: https://github.com/NathanKneT/CloudpunkVRevival
 license: MIT
@@ -32,4 +32,4 @@ reviews:
     url: https://www.youtube.com/watch?v=T92e_QBP97c
 added_by: bot
 discovered_via: https://discord.gg/flat2vr
-last_checked: "2026-12-15"
+last_checked: "2026-12-23"

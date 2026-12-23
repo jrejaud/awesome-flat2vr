@@ -1,0 +1,27 @@
+name: Cozy Cleaner VR
+games:
+  - Cozy Cleaner
+category: mod
+authors:
+  - name: WyldBitLabs
+    url: https://github.com/WyldBitLabs
+platform: pcvr
+controls: 6dof
+status: beta
+version: "v0.2.1"
+version_date: "2026-12-23"
+download_url: https://github.com/WyldBitLabs/Cozy-Cleaner-VR/releases/latest
+source_url: https://github.com/WyldBitLabs/Cozy-Cleaner-VR
+license: unknown
+required_files: Cozy Cleaner on Steam (build 25719238), Windows x64, OpenXR headset with two motion controllers
+known_bugs: []
+notes: Free unofficial OpenXR mod that renders each room as a 3D tabletop diorama; shares the normal game save.
+images:
+  - game: Cozy Cleaner
+    file: images/cozy-cleaner-vr/cozy-cleaner.jpg
+    credit: Cozy Cleaner store art
+    source_url: https://store.steampowered.com/app/2742710/
+reviews: []
+added_by: bot
+discovered_via: https://github.com/WyldBitLabs/Cozy-Cleaner-VR
+last_checked: "2026-12-23"

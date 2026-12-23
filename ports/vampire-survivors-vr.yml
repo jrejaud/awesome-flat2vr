@@ -1,0 +1,35 @@
+name: Vampire Survivors VR
+games:
+  - Vampire Survivors
+category: mod
+authors:
+  - name: Laffer
+    url: https://github.com/Laffer
+platform: pcvr
+controls: mixed
+status: beta
+version: "v0.9.1"
+version_date: "2026-12-23"
+download_url: https://github.com/Laffer/VampireSurvivorsVR/releases/latest
+source_url: https://github.com/Laffer/VampireSurvivorsVR
+license: unknown
+required_files: Steam version of Vampire Survivors (made on 1.17.127)
+known_bugs:
+  - Damage numbers lie flat on the ground
+  - Solid scenery is inferred from the game's pictures, so walls are sometimes too low or a roof stands up
+notes: Table-top or first-person view with VR controllers, gamepad, keyboard/mouse and bHaptics support.
+images:
+  - game: Vampire Survivors
+    file: images/vampire-survivors-vr/vampire-survivors.png
+    credit: Vampire Survivors grid by Naymarak (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/360463
+reviews:
+  - title: Vampire Survivors VR | Yes, It's Real. This Addicting Rougelite Might Be The Coolest VR Port Ever!
+    channel: A Wolf in VR
+    url: https://www.youtube.com/watch?v=7wBHMU3O0Lw
+  - title: "Vampire Survivors VR Review on Meta Quest 3: Insanely Addictive VR"
+    channel: Gamertag VR
+    url: https://www.youtube.com/watch?v=6fRlXNBnZRU
+added_by: bot
+discovered_via: https://github.com/Laffer/VampireSurvivorsVR
+last_checked: "2026-12-23"

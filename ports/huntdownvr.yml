@@ -1,0 +1,27 @@
+name: HuntdownVR
+games:
+  - "Huntdown: Overtime"
+category: mod
+authors:
+  - name: Laffer
+    url: https://github.com/Laffer
+platform: pcvr
+controls: mixed
+status: beta
+version: "v0.3.3"
+version_date: "2026-12-22"
+download_url: https://github.com/Laffer/HuntdownVR/releases/latest
+source_url: https://github.com/Laffer/HuntdownVR
+license: unknown
+required_files: "Steam copy of Huntdown: Overtime"
+known_bugs: []
+notes: Layered stereo stage with depth, in-game VR settings menu, VR controllers acting as a gamepad, and bHaptics support.
+images:
+  - game: "Huntdown: Overtime"
+    file: images/huntdownvr/huntdown-overtime.jpg
+    credit: "HUNTDOWN: OVERTIME store art"
+    source_url: https://store.steampowered.com/app/2473350/
+reviews: []
+added_by: bot
+discovered_via: https://github.com/Laffer/HuntdownVR
+last_checked: "2026-12-23"

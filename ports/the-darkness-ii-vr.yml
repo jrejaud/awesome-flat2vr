@@ -8,8 +8,8 @@ authors:
 platform: pcvr
 controls: 6dof
 status: beta
-version: "installer-1.1.15-bl3-20261222"
-version_date: "2026-12-21"
+version: "installer-1.1.15-tps-20261222"
+version_date: "2026-12-22"
 download_url: https://github.com/trilex07/TrilexModInstaller/releases/latest
 source_url: https://github.com/trilex07/TrilexModInstaller
 license: unknown
@@ -30,4 +30,4 @@ reviews:
     url: https://www.youtube.com/watch?v=ux3NvpxTmDw
 added_by: bot
 discovered_via: https://discord.gg/flat2vr
-last_checked: "2026-12-22"
+last_checked: "2026-12-23"

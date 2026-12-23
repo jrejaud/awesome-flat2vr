@@ -1,0 +1,36 @@
+name: Rubicon Eyes
+games:
+  - "Armored Core VI: Fires of Rubicon"
+category: mod
+authors:
+  - name: endynamoo
+    url: https://github.com/endynamoo
+platform: pcvr
+controls: 6dof
+status: alpha
+version: "v0.1.0-rc1"
+version_date: "2026-12-23"
+download_url: https://github.com/endynamoo/rubiconvr/releases/latest
+source_url: https://github.com/endynamoo/rubiconvr
+license: MIT
+required_files: "Armored Core VI: Fires of Rubicon on PC"
+known_bugs:
+  - Expect crashes, freezes and a black headset in this release candidate
+  - Offline play only
+  - Installer is not signed, so Windows will warn before it starts
+notes: First-person head camera with 6DOF tracking and motion controls; four missions confirmed playable.
+images:
+  - game: "Armored Core VI: Fires of Rubicon"
+    file: images/rubicon-eyes/armored-core-vi-fires-of-rubicon.png
+    credit: "Armored Core VI: Fires of Rubicon grid by Naymarak (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/361913
+reviews:
+  - title: Armored Core VI Fires of Rubicon — Eyes On
+    channel: Red Drake
+    url: https://www.youtube.com/watch?v=NPz37UoJ6Dg
+  - title: "Armored Core 6 in VR: A Full Mission From Inside the Mech | Rubicon Eyes"
+    channel: endynamoo
+    url: https://www.youtube.com/watch?v=WuAktipH0Jk
+added_by: bot
+discovered_via: https://github.com/endynamoo/rubiconvr
+last_checked: "2026-12-23"

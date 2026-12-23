@@ -1,0 +1,30 @@
+name: Dread Templar VR
+games:
+  - Dread Templar
+category: mod
+authors:
+  - name: WyldBitLabs
+    url: https://github.com/WyldBitLabs
+platform: pcvr
+controls: 6dof
+status: beta
+version: "v0.3.4"
+version_date: "2026-12-23"
+download_url: https://github.com/WyldBitLabs/Dread-Templar-VR/releases/latest
+source_url: https://github.com/WyldBitLabs/Dread-Templar-VR
+license: unknown
+required_files: Dread Templar on Steam (build 10486300), Windows x64, OpenXR headset and two motion controllers
+known_bugs: []
+notes: BepInEx 5 based OpenXR mod with stereo rendering and independent dual-pistol aiming; targets Direct3D 11.
+images:
+  - game: Dread Templar
+    file: images/dread-templar-vr/dread-templar.jpg
+    credit: Dread Templar grid by CluckenDip (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/190173
+reviews:
+  - title: VR 360° Dread Templar 4K
+    channel: VR 360°
+    url: https://www.youtube.com/watch?v=gKS8SC9u7M4
+added_by: bot
+discovered_via: https://github.com/WyldBitLabs/Dread-Templar-VR
+last_checked: "2026-12-23"

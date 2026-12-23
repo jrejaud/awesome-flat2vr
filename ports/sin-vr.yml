@@ -1,0 +1,33 @@
+name: SiN VR
+games:
+  - "SiN Episodes: Emergence"
+category: mod
+authors:
+  - name: RototRobot
+    url: https://github.com/RototRobot
+platform: pcvr
+controls: 6dof
+status: stable
+version: "2.0.0"
+version_date: "2026-12-23"
+download_url: https://github.com/RototRobot/Sin-Episodes-VR-Port/releases/latest
+source_url: https://github.com/RototRobot/Sin-Episodes-VR-Port
+license: Apache-2.0
+required_files: "SiN Episodes: Emergence on Steam"
+known_bugs: []
+notes: Injected DLL with a DXVK fork; supports SteamVR/OpenXR and gamepad; unsigned, so Windows Smart App Control may block it.
+images:
+  - game: "SiN Episodes: Emergence"
+    file: images/sin-vr/sin-episodes-emergence.png
+    credit: "SiN Episodes: Emergence grid by BETAFIX (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/119517
+reviews:
+  - title: "SiN: Wages Of Sin VR Mod w. 6DOF + Download"
+    channel: Press start to begin
+    url: https://www.youtube.com/watch?v=c6mVa1vhZOQ
+  - title: "VR Mod For 'SiN Episodes: Emergence' With Perfect 6DOF + Download"
+    channel: Press start to begin
+    url: https://www.youtube.com/watch?v=a-kQjI86hn8
+added_by: bot
+discovered_via: https://github.com/RototRobot/Sin-Episodes-VR-Port
+last_checked: "2026-12-23"

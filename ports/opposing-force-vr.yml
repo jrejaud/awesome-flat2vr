@@ -1,0 +1,36 @@
+name: Opposing Force VR
+games:
+  - "Half-Life: Opposing Force"
+category: mod
+authors:
+  - name: inf-ee
+    url: https://github.com/inf-ee
+platform: pcvr
+controls: 6dof
+status: alpha
+version: "v0.1.0"
+version_date: "2026-12-22"
+download_url: https://github.com/inf-ee/Opposing-Force-VR/releases/latest
+source_url: https://github.com/inf-ee/Opposing-Force-VR
+license: unknown
+required_files: "Half-Life and Half-Life: Opposing Force owned on Steam"
+known_bugs:
+  - Not confirmed whether the whole campaign is playable
+  - Opposing Force weapons, allies and maps have had little testing
+  - Linux installer is experimental
+notes: "Based on the Blue Shift VR mod, which is itself ported from Max Makes Mods' Half-Life: VR Mod; includes a weapon wheel, sniper scope, night vision and a one-click installer for Windows and Linux."
+images:
+  - game: "Half-Life: Opposing Force"
+    file: images/opposing-force-vr/half-life-opposing-force.png
+    credit: "Half-Life: Opposing Force grid by Maxine (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/183442
+reviews:
+  - title: "HALF-LIFE: BLUE SHIFT & OPPOSING FORCE IN VR! | Half Life VR Mod + DLC Installation Tutorial"
+    channel: SweViver
+    url: https://www.youtube.com/watch?v=rUvwvqrFtE4
+  - title: Half-Life Opposing Force VR Oculus Quest Gameplay
+    channel: UploadVR
+    url: https://www.youtube.com/watch?v=tHEWPlnX5Aw
+added_by: bot
+discovered_via: https://github.com/inf-ee/Opposing-Force-VR
+last_checked: "2026-12-23"
