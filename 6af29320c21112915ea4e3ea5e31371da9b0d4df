@@ -1,0 +1,64 @@
+{
+  "schema": "trunk-push/1",
+  "verdict": "APPROVE",
+  "head": "6af29320c21112915ea4e3ea5e31371da9b0d4df",
+  "tree": "99fdfc99cb7f577ae44621832080195e6cf91374",
+  "base": "81056c857d97fcc9bb79abcf8e6e20c8fd5bd932",
+  "gate": {
+    "cmd": "npm run -s check:fast",
+    "skipped": false,
+    "exit": 0,
+    "outputSha256": "bdf1e7465d66cd2df8b10a3c84e8ba88fe4065535962b49279b9830381f1c108"
+  },
+  "review": {
+    "by": "harness gate review (claude -p, fresh context)",
+    "findings": [
+      "· round 1 (full): 2 new candidate(s), 2 dropped by the verifier"
+    ],
+    "report": {
+      "promptHash": "6c9bc873141b",
+      "round": 1,
+      "mode": "full",
+      "reviewMd": null,
+      "findings": [
+        {
+          "id": "Fb4bce3e5fe",
+          "round": 1,
+          "tier": "dropped",
+          "pass": "bugs",
+          "severity": "low",
+          "file": "scripts/discover/run.mjs",
+          "line": 57,
+          "summary": "The default budget went from 16 to 45 minutes, which is longer than the Daemon runner's 25-minute kill. Any run not started through daily-detached.sh can now be killed partway through. Ports it found by then are marked `added` in seen.json but never committed, so they are lost for good.",
+          "class": "seen-state-committed-before-publish",
+          "verified": false,
+          "outcome": null
+        },
+        {
+          "id": "F74a38f5b2f",
+          "round": 1,
+          "tier": "dropped",
+          "pass": "bugs",
+          "severity": "low",
+          "file": "scripts/discover/run.mjs",
+          "line": 57,
+          "summary": "The default time budget went from 16 to 45 minutes, but no test checks the default or the cut-off that uses it. A change back, or a broken limit (for example a NaN budget that never stops the run), would pass CI.",
+          "class": "untested-changed-behaviour",
+          "verified": false,
+          "outcome": null
+        }
+      ]
+    },
+    "reused": {
+      "from": "trunk-push review --staged",
+      "tree": "99fdfc99cb7f577ae44621832080195e6cf91374",
+      "at": "2026-12-28T08:31:32.747Z"
+    }
+  },
+  "risk": {
+    "class": "normal",
+    "paths": []
+  },
+  "approval": null,
+  "at": "2026-12-28T08:31:53.893Z"
+}
