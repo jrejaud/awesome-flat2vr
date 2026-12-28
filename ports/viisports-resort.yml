@@ -1,0 +1,36 @@
+name: ViiSports Resort
+games:
+  - Wii Sports Resort
+category: source-port
+authors:
+  - name: meponderR
+    url: https://github.com/meponderR
+platform: both
+controls: 6dof
+status: beta
+version: "v0.1.0"
+version_date: "2026-12-27"
+download_url: https://github.com/meponderR/ViiSportsResort/releases/latest
+source_url: https://github.com/meponderR/ViiSportsResort
+homepage: https://meponderr.github.io/ViiSportsResort/
+license: GPL-3.0
+required_files: Your own Wii Sports Resort disc image (PAL RZTP01, Rev 0) plus your Wii's two font files
+known_bugs:
+  - Skydiving, Pickup Game and Island Flyover can cause strong nausea
+  - On Quest, several sports run below 60 fps
+notes: Static recompilation (Vulkan/OpenXR, not an emulator); code written entirely by AI; includes a Windows desktop builder that can also install the Quest app.
+images:
+  - game: Wii Sports Resort
+    file: images/viisports-resort/wii-sports-resort.png
+    credit: Wii Sports Resort grid by mitchstar3 (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/26224
+reviews:
+  - title: Making Wii Sports Resort in VR!
+    channel: Sharp Vortex Games
+    url: https://www.youtube.com/watch?v=gknxRxkcXPg
+  - title: Playing Wii Sports Resort in VR
+    channel: Rizibility
+    url: https://www.youtube.com/watch?v=2H_Zyu-zyHI
+added_by: bot
+discovered_via: https://github.com/meponderR/ViiSportsResort
+last_checked: "2026-12-27"

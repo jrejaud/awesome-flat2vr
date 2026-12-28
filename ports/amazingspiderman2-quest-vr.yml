@@ -13,8 +13,8 @@ headsets:
   - Quest Pro
 controls: 6dof
 status: stable
-version: "v1.0.0"
-version_date: "2026-12-20"
+version: "v1.0.4"
+version_date: "2026-12-27"
 download_url: https://github.com/MeWhenINameMyself/AmazingSpiderMan2-Quest-VR/releases/latest
 source_url: https://github.com/MeWhenINameMyself/AmazingSpiderMan2-Quest-VR
 license: GPL-3.0
@@ -29,4 +29,4 @@ images:
 reviews: []
 added_by: bot
 discovered_via: https://github.com/MeWhenINameMyself/AmazingSpiderMan2-Quest-VR
-last_checked: "2026-12-20"
+last_checked: "2026-12-27"

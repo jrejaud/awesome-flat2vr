@@ -1,0 +1,33 @@
+name: tf2vr-linux
+games:
+  - Titanfall 2
+category: mod
+authors:
+  - name: GREYBE4RD
+    url: https://github.com/GREYBE4RD
+platform: pcvr
+controls: 6dof
+status: stable
+version: "v1.1.0"
+version_date: "2026-12-22"
+download_url: https://github.com/GREYBE4RD/tf2vr-linux/releases/latest
+source_url: https://github.com/GREYBE4RD/tf2vr-linux
+license: MIT
+required_files: Titanfall 2 on Steam or the EA app, Proton with VR support, and a VR runtime (SteamVR, WiVRn or Monado)
+known_bugs: []
+notes: Linux installer and launcher for CircuitLord's Titanfall 2 VR mod. It runs the mod in a separate TF2VR profile and doesn't work on ARM devices such as the standalone Steam Frame.
+images:
+  - game: Titanfall 2
+    file: images/tf2vr-linux/titanfall-2.png
+    credit: Titanfall 2 grid by apfelspeier (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/711753
+reviews:
+  - title: Titanfall 2 VR - The Best VR Game of 2026
+    channel: Beardo Benjo
+    url: https://www.youtube.com/watch?v=j1SJ1bysKi4
+  - title: So I Tried 'TITANFALL 2 VR'...
+    channel: Kevduit
+    url: https://www.youtube.com/watch?v=2iovUD2awlY
+added_by: bot
+discovered_via: https://github.com/GREYBE4RD/tf2vr-linux
+last_checked: "2026-12-23"

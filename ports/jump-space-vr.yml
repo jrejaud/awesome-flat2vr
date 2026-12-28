@@ -1,0 +1,38 @@
+name: Jump Space VR
+games:
+  - Jump Space
+category: mod
+authors:
+  - name: KyleBuildsAI
+    url: https://github.com/KyleBuildsAI
+platform: pcvr
+headsets:
+  - Quest 3
+  - Quest 3S
+  - Quest 2
+  - Quest Pro
+controls: 6dof
+status: beta
+version: "v0.12.1"
+version_date: "2026-10-26"
+download_url: https://github.com/KyleBuildsAI/jump-space-vr/releases/latest/download/JumpSpaceVR.zip
+source_url: https://github.com/KyleBuildsAI/jump-space-vr
+license: MIT
+required_files: Jump Space (Steam)
+known_bugs: []
+notes: Early access; works with any OpenXR runtime, one-click Install.bat installer.
+images:
+  - game: Jump Space
+    file: images/jump-space-vr/jump-space.png
+    credit: Jump Space grid by Rumik (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/691449
+reviews:
+  - title: 500 km Straight Down! 🌍 Space Jump | VR  8K 360°
+    channel: Lime360VR
+    url: https://www.youtube.com/watch?v=cBE5pSIRIGs
+  - title: Jump Space VR Mod Online MP Test w. 6DOF Motion Controls + Download
+    channel: Press start to begin
+    url: https://www.youtube.com/watch?v=SFjZLRDXAkk
+added_by: bot
+discovered_via: https://github.com/KyleBuildsAI/jump-space-vr
+last_checked: "2026-12-27"

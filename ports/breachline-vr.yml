@@ -1,0 +1,31 @@
+name: Breachline VR
+games:
+  - "Call of Duty: Modern Warfare 2 Campaign Remastered"
+category: mod
+authors:
+  - name: adnaneserrai
+    url: https://github.com/adnaneserrai
+platform: pcvr
+headsets:
+  - Quest 3S
+controls: 6dof
+status: alpha
+version: "v1.0.0"
+version_date: "2026-12-26"
+download_url: https://github.com/adnaneserrai/Breachline-VR/releases/latest
+source_url: https://github.com/adnaneserrai/Breachline-VR
+license: GPL-3.0
+required_files: "Call of Duty: Modern Warfare 2 Campaign Remastered build 1.1.2.1279292 (MW2CR.exe 14,803,528 bytes)"
+known_bugs:
+  - Locked at 36 fps on Quest Link until restart because Link re-enables Spacewarp
+  - Changing anti-aliasing during a mission can crash the game
+notes: Only works with game build 1.1.2.1279292; optional NVIDIA DLSS must be built by the user.
+images:
+  - game: "Call of Duty: Modern Warfare 2 Campaign Remastered"
+    file: images/breachline-vr/call-of-duty-modern-warfare-2-campaign-remastered.png
+    credit: "Call of Duty: Modern Warfare 2 - Campaign Remastered grid by BruhShashumga (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/274425
+reviews: []
+added_by: bot
+discovered_via: https://github.com/adnaneserrai/Breachline-VR
+last_checked: "2026-12-27"

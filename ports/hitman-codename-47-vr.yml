@@ -1,0 +1,30 @@
+name: "Hitman: Codename 47 VR"
+games:
+  - "Hitman: Codename 47"
+category: mod
+authors:
+  - name: andreystashev
+    url: https://github.com/andreystashev
+platform: pcvr
+controls: 6dof
+status: alpha
+version: "v0.1.4"
+version_date: "2026-12-26"
+download_url: https://github.com/andreystashev/hitman-codename-47-vr/releases/latest
+source_url: https://github.com/andreystashev/hitman-codename-47-vr
+license: MIT
+required_files: "Installed GOG or Steam copy of Hitman: Codename 47 (2000)"
+known_bugs: []
+notes: Preview release; physical headset validation of every campaign branch and connection mode is still in progress.
+images:
+  - game: "Hitman: Codename 47"
+    file: images/hitman-codename-47-vr/hitman-codename-47.jpg
+    credit: "Hitman: Codename 47 grid by FakeLebowski (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/353110
+reviews:
+  - title: "Hitman: Codename 47 VR Mod | Public Preview & Download"
+    channel: Andrey Nicolaevich
+    url: https://www.youtube.com/watch?v=gcol-txJZDk
+added_by: bot
+discovered_via: https://github.com/andreystashev/hitman-codename-47-vr
+last_checked: "2026-12-27"

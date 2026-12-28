@@ -8,8 +8,8 @@ authors:
 platform: pcvr
 controls: 6dof
 status: stable
-version: "v1.0.0"
-version_date: "2026-12-20"
+version: "v1.0.1"
+version_date: "2026-12-23"
 download_url: https://github.com/GetTheNya/ThePlanetVRafter/releases/latest
 source_url: https://github.com/GetTheNya/ThePlanetVRafter
 license: MIT
@@ -27,4 +27,4 @@ reviews:
     url: https://www.youtube.com/watch?v=nhfi-zwFjk0
 added_by: bot
 discovered_via: https://github.com/GetTheNya/ThePlanetVRafter
-last_checked: "2026-12-21"
+last_checked: "2026-12-27"

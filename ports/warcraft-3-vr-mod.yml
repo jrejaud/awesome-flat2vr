@@ -1,0 +1,32 @@
+name: Warcraft 3 VR Mod
+games:
+  - "Warcraft III: Reign of Chaos"
+  - "Warcraft III: The Frozen Throne"
+category: mod
+authors:
+  - name: NeuroLoc
+    url: https://github.com/NeuroLoc
+platform: pcvr
+controls: 6dof
+status: stable
+version: "v1.0.1"
+version_date: "2026-12-27"
+download_url: https://github.com/NeuroLoc/Warcraft-3-VR-Mod/releases/latest
+source_url: https://github.com/NeuroLoc/Warcraft-3-VR-Mod
+license: unknown
+required_files: Warcraft III Legacy (TFT) 1.29.2 installed
+known_bugs: []
+notes: Single-player focused; controller ray for commanding troops, race-specific controller models, cutscenes on a depth screen.
+images:
+  - game: "Warcraft III: Reign of Chaos"
+    file: images/warcraft-3-vr-mod/warcraft-iii-reign-of-chaos.png
+    credit: "Warcraft III: Reign of Chaos grid by ABH20 (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/505469
+  - game: "Warcraft III: The Frozen Throne"
+    file: images/warcraft-3-vr-mod/warcraft-iii-the-frozen-throne.png
+    credit: "Warcraft III: The Frozen Throne grid by Maxine (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/178638
+reviews: []
+added_by: bot
+discovered_via: https://github.com/NeuroLoc/Warcraft-3-VR-Mod
+last_checked: "2026-12-27"

@@ -8,8 +8,8 @@ authors:
 platform: pcvr
 controls: 6dof
 status: beta
-version: "0.8.51"
-version_date: "2026-12-20"
+version: "0.8.95"
+version_date: "2026-12-23"
 download_url: https://github.com/MrSurviv0r/Stranglehold-VR/releases/latest
 source_url: https://github.com/MrSurviv0r/Stranglehold-VR
 license: unknown
@@ -30,4 +30,4 @@ reviews:
     url: https://www.youtube.com/watch?v=LpFUFryxsKs
 added_by: bot
 discovered_via: https://github.com/MrSurviv0r/Stranglehold-VR
-last_checked: "2026-12-21"
+last_checked: "2026-12-27"

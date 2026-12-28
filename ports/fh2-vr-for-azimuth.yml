@@ -1,0 +1,35 @@
+name: FH2 VR for Azimuth
+games:
+  - Forza Horizon 2
+category: mod
+authors:
+  - name: vaibhavsahukar
+    url: https://github.com/vaibhavsahukar
+platform: pcvr
+headsets:
+  - Quest 2
+controls: mixed
+status: alpha
+version: "v1.0"
+version_date: "2026-12-23"
+download_url: https://github.com/vaibhavsahukar/fh2-azimuth-vr/releases/latest
+source_url: https://github.com/vaibhavsahukar/fh2-azimuth-vr
+license: MIT
+required_files: Forza Horizon 2 (Xbox One build 1.0.0.64) running in Azimuth 1.0.4 on PC; Meta Quest Link or Air Link
+known_bugs:
+  - Headset picture has frozen several times over Quest Link; cause unknown
+  - Alternate-eye rendering (stereo=alt) can cause shimmer on fast nearby objects
+  - Fixes for misplaced lamp lights, name tags and tunnels not yet confirmed in headset
+  - Cabin shadows can look jagged
+  - Getting in and out through the door and VR multiplayer not built
+  - Packaged release only tested against stand-ins, not the real game
+notes: Early experimental mod that injects a DLL into the game running in the Azimuth launcher, adding stereo 3D, head tracking and hand steering via OpenXR.
+images:
+  - game: Forza Horizon 2
+    file: images/fh2-vr-for-azimuth/forza-horizon-2.png
+    credit: Forza Horizon 2 grid by fycher_ (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/261352
+reviews: []
+added_by: bot
+discovered_via: https://github.com/vaibhavsahukar/fh2-azimuth-vr
+last_checked: "2026-12-23"

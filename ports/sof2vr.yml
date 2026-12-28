@@ -1,0 +1,33 @@
+name: SoF2VR
+games:
+  - "Soldier of Fortune II: Double Helix"
+category: mod
+authors:
+  - name: SkarKasm
+    url: https://github.com/SkarKasm
+platform: pcvr
+controls: 6dof
+status: alpha
+version: "v2026.11.17-r1"
+version_date: "2026-11-17"
+download_url: https://github.com/SkarKasm/SoF2VR/releases/latest
+source_url: https://github.com/SkarKasm/SoF2VR
+license: unknown
+required_files: "GOG Soldier of Fortune II: Double Helix single-player, version 1.03"
+known_bugs: []
+notes: Experimental development preview using an x86 OpenGL proxy with an x64 OpenXR helper; tested with Quest Link and SteamVR as the OpenXR runtime.
+images:
+  - game: "Soldier of Fortune II: Double Helix"
+    file: images/sof2vr/soldier-of-fortune-ii-double-helix.png
+    credit: "Soldier of Fortune II: Double Helix - Gold Edition grid by Boba jazz (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/131414
+reviews:
+  - title: Soldier of Fortune 2 in VR! | SoF2 VR Mod Announcement
+    channel: Mr.SkarKasm
+    url: https://www.youtube.com/watch?v=fGntuWmmHe8
+  - title: Huge Modding Update | SoF2 VR, C&C Renegade & MGSV Overhaul
+    channel: Mr.SkarKasm
+    url: https://www.youtube.com/watch?v=Ou5lEkCy1JI
+added_by: bot
+discovered_via: https://github.com/SkarKasm/SoF2VR
+last_checked: "2026-12-23"

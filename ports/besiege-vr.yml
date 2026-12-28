@@ -8,8 +8,8 @@ authors:
 platform: pcvr
 controls: 6dof
 status: beta
-version: "v1.0"
-version_date: "2026-12-19"
+version: "v1.1"
+version_date: "2026-12-23"
 download_url: https://github.com/anton-scholten/Besiege-VR/releases/latest
 source_url: https://github.com/anton-scholten/Besiege-VR
 license: GPL-3.0
@@ -31,4 +31,4 @@ reviews:
     url: https://www.youtube.com/watch?v=A7hs3wau0SA
 added_by: bot
 discovered_via: https://github.com/anton-scholten/Besiege-VR
-last_checked: "2026-12-20"
+last_checked: "2026-12-27"

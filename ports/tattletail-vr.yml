@@ -1,0 +1,41 @@
+name: Tattletail VR
+games:
+  - Tattletail
+category: source-port
+authors:
+  - name: Charliebear31
+    url: https://github.com/Charliebear31
+platform: standalone
+headsets:
+  - Quest 2
+  - Quest 3
+  - Quest 3S
+controls: 6dof
+status: alpha
+version: "v0.3"
+version_date: "2026-12-27"
+download_url: https://github.com/Charliebear31/tattletail-vr-quest/releases/latest
+source_url: https://github.com/Charliebear31/tattletail-vr-quest
+license: unknown
+required_files: Own copy of Tattletail on PC; converted to Quest-loadable files with the included converter (AssetRipper).
+known_bugs:
+  - House levels run below the headset's 72 Hz
+  - Only the first levels have been played through by the automated test
+  - Lighting and brightness are not matched to the PC game
+  - An error the PC game would log and ignore can stop this port
+notes: Unofficial fan port, early debug-signed test build made with AI help.
+images:
+  - game: Tattletail
+    file: images/tattletail-vr/tattletail.png
+    credit: Tattletail grid by Monack (SteamGridDB)
+    source_url: https://www.steamgriddb.com/grid/797989
+reviews:
+  - title: Tattletail VR is not scary at all....
+    channel: EddieVR
+    url: https://www.youtube.com/watch?v=i69E9_jHLQg
+  - title: Playing Tattletail in way's i never expected - Tattletail VR
+    channel: Drabbit
+    url: https://www.youtube.com/watch?v=789KXIGnZkk
+added_by: bot
+discovered_via: https://github.com/Charliebear31/tattletail-vr-quest
+last_checked: "2026-12-27"

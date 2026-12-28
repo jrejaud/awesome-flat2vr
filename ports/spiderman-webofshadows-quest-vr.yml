@@ -1,0 +1,32 @@
+name: SpiderMan-WebOfShadows-Quest-VR
+games:
+  - "Spider-Man: Web of Shadows"
+category: source-port
+authors:
+  - name: MeWhenINameMyself
+    url: https://github.com/MeWhenINameMyself
+platform: both
+headsets:
+  - Meta Quest
+controls: 6dof
+status: alpha
+version: "v0.1.1"
+version_date: "2026-12-27"
+download_url: https://github.com/MeWhenINameMyself/SpiderMan-WebOfShadows-Quest-VR/releases/latest
+source_url: https://github.com/MeWhenINameMyself/SpiderMan-WebOfShadows-Quest-VR
+license: unknown
+required_files: "Xbox 360 copy of Spider-Man: Web of Shadows (2008)"
+known_bugs:
+  - Quest standalone performance is poor and untested on real hardware; not recommended
+  - May not start, run slowly, or crash
+  - Not every mission has been played to the end in VR
+notes: Launcher self-updates from release page; full source code promised with the full release.
+images:
+  - game: "Spider-Man: Web of Shadows"
+    file: images/spiderman-webofshadows-quest-vr/spider-man-web-of-shadows.png
+    credit: "Spider-Man: Web of Shadows grid by SithDarthVader (SteamGridDB)"
+    source_url: https://www.steamgriddb.com/grid/644605
+reviews: []
+added_by: bot
+discovered_via: https://github.com/MeWhenINameMyself/SpiderMan-WebOfShadows-Quest-VR
+last_checked: "2026-12-27"

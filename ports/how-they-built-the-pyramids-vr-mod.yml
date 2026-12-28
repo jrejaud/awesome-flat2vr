@@ -1,0 +1,35 @@
+name: How They Built the Pyramids VR Mod
+games:
+  - How They Built the Pyramids
+category: mod
+authors:
+  - name: Marcus Jegszent (VRgamingworld)
+    url: https://github.com/marcusjegszent
+platform: pcvr
+headsets:
+  - Quest 3
+controls: 6dof
+status: alpha
+version: "v0.2.3"
+version_date: "2026-12-26"
+download_url: https://github.com/marcusjegszent/how-they-built-the-pyramids-vr-mod/releases/latest
+source_url: https://github.com/marcusjegszent/how-they-built-the-pyramids-vr-mod
+homepage: https://vrgamingworld.de/?utm_source=github&utm_medium=referral&utm_content=how-they-built-the-pyramids-vr-mod
+license: MIT
+required_files: How They Built the Pyramids on Steam (tested with version 0.44.0)
+known_bugs:
+  - Co-op is untested
+  - Mod may break after a game update until a new version is released
+notes: BepInEx-based Unity OpenXR mod with installer; tested on Quest 3 via Virtual Desktop.
+images:
+  - game: How They Built the Pyramids
+    file: images/how-they-built-the-pyramids-vr-mod/how-they-built-the-pyramids.jpg
+    credit: How They Built the Pyramids store art
+    source_url: https://store.steampowered.com/app/5458210/
+reviews:
+  - title: "How They Built the Pyramids in VR: Meine erste eigene VR-Mod (Quest 3)"
+    channel: vr-gamingworld
+    url: https://www.youtube.com/watch?v=phyS_ypzbGg
+added_by: bot
+discovered_via: https://github.com/marcusjegszent/how-they-built-the-pyramids-vr-mod
+last_checked: "2026-12-27"

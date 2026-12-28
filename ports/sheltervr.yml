@@ -1,0 +1,33 @@
+name: ShelterVR
+games:
+  - Shelter
+category: mod
+authors:
+  - name: smurren
+    url: https://github.com/smurren
+platform: pcvr
+controls: gamepad
+status: stable
+version: "v1.0.0"
+version_date: "2026-12-27"
+download_url: https://github.com/smurren/ShelterVR/releases/latest
+source_url: https://github.com/smurren/ShelterVR
+license: MIT
+required_files: Windows Steam version of Shelter (2013), build 2429448
+known_bugs: []
+notes: Third-person VR with SteamVR; supports all five campaign chapters and Nurture; tested on PS VR2 at 120 Hz.
+images:
+  - game: Shelter
+    file: images/sheltervr/shelter.jpg
+    credit: Shelter (video game) (Wikipedia)
+    source_url: https://en.wikipedia.org/wiki/Shelter_(video_game)
+reviews:
+  - title: Audica VR || Shelter by Porter Robinson & Madeon || Mixed Reality
+    channel: OtterWorldly
+    url: https://www.youtube.com/watch?v=nW2bSoia-S4
+  - title: TOXICTRATE | SHELTER VR CLUB
+    channel: SHELTERNET
+    url: https://www.youtube.com/watch?v=ddIeZLdlD0o
+added_by: bot
+discovered_via: https://github.com/smurren/ShelterVR
+last_checked: "2026-12-27"

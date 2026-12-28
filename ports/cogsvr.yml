@@ -13,8 +13,8 @@ headsets:
   - Quest Pro
 controls: 6dof
 status: alpha
-version: "v0.2.0"
-version_date: "2026-12-20"
+version: "v0.3.0"
+version_date: "2026-12-22"
 download_url: https://github.com/plaidpants/CogsVR/releases/latest
 source_url: https://github.com/plaidpants/CogsVR
 license: MIT
@@ -29,4 +29,4 @@ images:
 reviews: []
 added_by: bot
 discovered_via: https://sidequestvr.com/app/65773
-last_checked: "2026-12-21"
+last_checked: "2026-12-23"
