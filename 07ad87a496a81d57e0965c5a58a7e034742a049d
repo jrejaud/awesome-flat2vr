@@ -1,0 +1,147 @@
+{
+  "schema": "trunk-push/1",
+  "verdict": "APPROVE",
+  "head": "07ad87a496a81d57e0965c5a58a7e034742a049d",
+  "tree": "364a3446a8feea8bde43fe320e349257dbd5031b",
+  "base": "41aae159ec4cb669bb43ee6033f03ac7dfd719f9",
+  "gate": {
+    "cmd": "npm run -s check:fast",
+    "skipped": false,
+    "exit": 0,
+    "outputSha256": "c652fad045ee1f8bc0e24fb217b8403e3dd23b99cc3a03146c79ae90104bd51d"
+  },
+  "review": {
+    "by": "harness gate review (claude -p, fresh context)",
+    "findings": [
+      "· [advisory low] scripts/discover/run.mjs:481 lastRun() parses runs.jsonl newest-first inside a single try, so one unparseable line (e.g. a truncated last line) throws and returns null instead of skipping to the previous valid run, silently suppressing the two-runs-in-a-row source-failure alert for that run. (F68fb049f58)",
+      "· [advisory medium] scripts/discover/run.mjs:477 lastRun() treats the most recent non-dry entry in runs.jsonl as 'the previous run', but manual runs without --commit, or run with a narrower --sources list, are also appended there. A source that has failed on every cron run can therefore be judged a one-day blip, and Healthchecks gets a success ping instead of /fail. (F9c212c8c5d)",
+      "· [advisory low] scripts/discover/run.mjs:481 In lastRun(), one malformed newest line in runs.jsonl (for example a half-written append from a killed run) makes JSON.parse throw. The empty catch treats that as 'no history', so persistent source failures stop alerting without any error. (F543d4e1804)",
+      "· [advisory low] scripts/discover/run.mjs:294 The new step that re-validates entries after enrichment, marks a bad port invalid and deletes its images has no test. The new test file only checks validateEntry on hand-built objects, so if this block is removed or broken, a bad field fails the whole run again and nothing catches it. (F7cb2f00622)",
+      "· [advisory low] scripts/discover/run.mjs:469 The test checks persistentSourceFailures on its own, but nothing checks how main() uses it. lastRun() has to skip dry runs, read the run history before today's run is appended, and give up on a bad JSON line without crashing. Any of these can break without a test failing, for example by reading today's own entry or a dry run, which would make one-day blips fail the run or hide failures that repeat. (Fa2efe41227)",
+      "· round 1 (full): 8 new candidate(s), 3 dropped by the verifier"
+    ],
+    "report": {
+      "promptHash": "6c9bc873141b",
+      "round": 1,
+      "mode": "full",
+      "reviewMd": null,
+      "findings": [
+        {
+          "id": "F68fb049f58",
+          "round": 1,
+          "tier": "advisory",
+          "pass": "bugs",
+          "severity": "low",
+          "file": "scripts/discover/run.mjs",
+          "line": 481,
+          "summary": "lastRun() parses runs.jsonl newest-first inside a single try, so one unparseable line (e.g. a truncated last line) throws and returns null instead of skipping to the previous valid run, silently suppressing the two-runs-in-a-row source-failure alert for that run.",
+          "class": "swallowed-parse-error",
+          "verified": true,
+          "outcome": null
+        },
+        {
+          "id": "F9c212c8c5d",
+          "round": 1,
+          "tier": "advisory",
+          "pass": "bugs",
+          "severity": "medium",
+          "file": "scripts/discover/run.mjs",
+          "line": 477,
+          "summary": "lastRun() treats the most recent non-dry entry in runs.jsonl as 'the previous run', but manual runs without --commit, or run with a narrower --sources list, are also appended there. A source that has failed on every cron run can therefore be judged a one-day blip, and Healthchecks gets a success ping instead of /fail.",
+          "class": "alert-suppression-wrong-baseline",
+          "verified": true,
+          "outcome": null
+        },
+        {
+          "id": "F543d4e1804",
+          "round": 1,
+          "tier": "advisory",
+          "pass": "bugs",
+          "severity": "low",
+          "file": "scripts/discover/run.mjs",
+          "line": 481,
+          "summary": "In lastRun(), one malformed newest line in runs.jsonl (for example a half-written append from a killed run) makes JSON.parse throw. The empty catch treats that as 'no history', so persistent source failures stop alerting without any error.",
+          "class": "swallowed-error",
+          "verified": true,
+          "outcome": null
+        },
+        {
+          "id": "Fbfc88935f5",
+          "round": 1,
+          "tier": "dropped",
+          "pass": "bugs",
+          "severity": "low",
+          "file": "scripts/discover/daily-detached.sh",
+          "line": 51,
+          "summary": "Detaching daily.sh with setsid -f makes the cron card always report success. Failures in daily.sh before run.mjs starts (git fetch or checkout, npm ci, sourcing env) now produce no /fail ping and no non-zero exit. The only sign is a silent Healthchecks DOWN after its grace period, and a lock-skip also looks like success.",
+          "class": "swallowed-error",
+          "verified": false,
+          "outcome": null
+        },
+        {
+          "id": "F7cb2f00622",
+          "round": 1,
+          "tier": "advisory",
+          "pass": "bugs",
+          "severity": "low",
+          "file": "scripts/discover/run.mjs",
+          "line": 294,
+          "summary": "The new step that re-validates entries after enrichment, marks a bad port invalid and deletes its images has no test. The new test file only checks validateEntry on hand-built objects, so if this block is removed or broken, a bad field fails the whole run again and nothing catches it.",
+          "class": "untested-changed-path",
+          "verified": true,
+          "outcome": null
+        },
+        {
+          "id": "Fa2efe41227",
+          "round": 1,
+          "tier": "advisory",
+          "pass": "bugs",
+          "severity": "low",
+          "file": "scripts/discover/run.mjs",
+          "line": 469,
+          "summary": "The test checks persistentSourceFailures on its own, but nothing checks how main() uses it. lastRun() has to skip dry runs, read the run history before today's run is appended, and give up on a bad JSON line without crashing. Any of these can break without a test failing, for example by reading today's own entry or a dry run, which would make one-day blips fail the run or hide failures that repeat.",
+          "class": "tests-helper-not-wiring",
+          "verified": true,
+          "outcome": null
+        },
+        {
+          "id": "F99dd472d1e",
+          "round": 1,
+          "tier": "dropped",
+          "pass": "bugs",
+          "severity": "low",
+          "file": "scripts/enrich.mjs",
+          "line": 265,
+          "summary": "findReviews now drops videos with no channel before taking the top `max`, so a channel-less top result no longer costs a review. No test covers this order: putting .slice back before .filter would quietly return fewer reviews and the tests would still pass.",
+          "class": "untested-changed-path",
+          "verified": false,
+          "outcome": null
+        },
+        {
+          "id": "F31bf4a5b7f",
+          "round": 1,
+          "tier": "dropped",
+          "pass": "bugs",
+          "severity": "low",
+          "file": "test/run-robustness.test.ts",
+          "line": 259,
+          "summary": "The withRetry test never checks that onRetry fires with the error and attempt number, or that delayMs is actually waited. run.mjs relies on both to log the retry and to wait the 60 s before trying again.",
+          "class": "incomplete-assertion",
+          "verified": false,
+          "outcome": null
+        }
+      ]
+    },
+    "reused": {
+      "from": "trunk-push review --staged",
+      "tree": "364a3446a8feea8bde43fe320e349257dbd5031b",
+      "at": "2026-12-28T08:10:25.300Z"
+    }
+  },
+  "risk": {
+    "class": "normal",
+    "paths": []
+  },
+  "approval": null,
+  "at": "2026-12-28T08:10:56.789Z"
+}
