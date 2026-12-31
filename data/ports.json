@@ -23665,6 +23665,57 @@
     "last_checked": "2026-12-10"
   },
   {
+    "slug": "sheepdogvr",
+    "name": "SheepDogVR",
+    "games": [
+      "Sheep, Dog 'n' Wolf"
+    ],
+    "category": "source-port",
+    "authors": [
+      {
+        "name": "Belgium Video Gaming",
+        "url": "https://github.com/GuyVil1"
+      }
+    ],
+    "platform": "both",
+    "headsets": [
+      "Meta Quest 3S"
+    ],
+    "controls": "6dof",
+    "status": "stable",
+    "version": "v1.3.0",
+    "version_date": "2026-12-29",
+    "download_url": "https://github.com/GuyVil1/SheepDogVR/releases/latest",
+    "source_url": "https://github.com/GuyVil1/SheepDogVR",
+    "license": "MIT",
+    "required_files": "A compatible Joliet ISO or extracted files from an owned PAL PC copy of Sheep, Dog 'n' Wolf.",
+    "known_bugs": [],
+    "notes": "Free, unofficial VR adaptation based on Rewooled. Also known as Looney Tunes: Sheep Raider and Une faim de loup. Windows PCVR uses SteamVR and OpenXR. Standalone targets Meta Quest 3 and 3S, with hands-on testing on 3S. Includes the original campaign, optional PC-generated HD textures and selected Enhanced visuals. The MIT license covers the project's own code. PCVR installation guide (December 31, 2026) https://youtu.be/w0Nzwr7RoQA",
+    "images": [
+      {
+        "game": "Sheep, Dog 'n' Wolf",
+        "file": "images/sheepdogvr/sheepdogvr.jpg",
+        "credit": "Belgium Video Gaming — SheepDogVR promotional artwork using the project logo and a PCVR development capture",
+        "source_url": "https://github.com/GuyVil1/SheepDogVR"
+      }
+    ],
+    "reviews": [
+      {
+        "title": "SheepDogVR — Une Faim de Loup revient en réalité virtuelle | Trailer d’annonce",
+        "channel": "Belgium Video Gaming",
+        "url": "https://www.youtube.com/watch?v=iU4sEYVu5CE"
+      },
+      {
+        "title": "Une faim de loup renaît en VR ! | Sheep Dog 'n' Wolf VR – Gameplay & Enhanced Edition",
+        "channel": "Belgium Video Gaming",
+        "url": "https://www.youtube.com/watch?v=HUG5O-qFXJ4"
+      }
+    ],
+    "added_by": "human",
+    "discovered_via": "Belgium Video Gaming, project repository https://github.com/GuyVil1/SheepDogVR",
+    "last_checked": "2026-12-30"
+  },
+  {
     "slug": "sheltervr",
     "name": "ShelterVR",
     "games": [
